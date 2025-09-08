@@ -1,0 +1,1 @@
+https://hardairmagazine.com/ballistic-coefficients/

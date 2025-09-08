@@ -1,0 +1,3032 @@
+[
+	{
+		"id": "b3284259-e044-4668-b3ca-3fe21749d84d",
+		"displayName": "HORNADY 17 CAL 20 GR. V-MAX",
+		"boreDiameter": 0.172,
+		"g1": 0.18,
+		"g7": 0,
+		"weight": 20,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "e7257c82-8595-474f-ae06-9b478bd84575",
+		"displayName": "HORNADY 17 CAL 25 GR. HP",
+		"boreDiameter": 0.172,
+		"g1": 0.18,
+		"g7": 0,
+		"weight": 25,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "3d6372b1-d783-495a-862a-11edb7cbdf27",
+		"displayName": "HORNADY 17 CAL 25 GR. V-MAX",
+		"boreDiameter": 0.172,
+		"g1": 0.23,
+		"g7": 0,
+		"weight": 25,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "be5d3db0-ca83-4175-8c49-15767524ecbe",
+		"displayName": "HORNADY 20 CAL 24 GR. NTX",
+		"boreDiameter": 0.204,
+		"g1": 0.17,
+		"g7": 0,
+		"weight": 24,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "58fa4960-c7a4-4550-9500-4a02681ff566",
+		"displayName": "HORNADY 20 CAL 32 GR. V-MAX",
+		"boreDiameter": 0.204,
+		"g1": 0.21,
+		"g7": 0,
+		"weight": 32,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "e92a4dc6-dc41-424e-94b9-1b66d7a9924f",
+		"displayName": "HORNADY 20 CAL 40 GR. V-MAX",
+		"boreDiameter": 0.204,
+		"g1": 0.27,
+		"g7": 0,
+		"weight": 40,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "41cd35e6-22aa-4422-b332-f4f8d558c252",
+		"displayName": "HORNADY 20 CAL 45 GR. SP",
+		"boreDiameter": 0.204,
+		"g1": 0.24,
+		"g7": 0,
+		"weight": 45,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "e18d42e6-8b23-403f-be10-40fe400e0fd4",
+		"displayName": "HORNADY 5.45 CAL 60 GR. V-MAX",
+		"boreDiameter": 0.22,
+		"g1": 0.285,
+		"g7": 0,
+		"weight": 60,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "74d6227e-930a-4c3e-93a4-e90e43a0c3ba",
+		"displayName": "HORNADY 22 CAL 53GR CX - TAP",
+		"boreDiameter": 0.223,
+		"g1": 0.14,
+		"g7": 0,
+		"weight": 53,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "75311441-51e8-4484-934d-73082b159430",
+		"displayName": "HORNADY 22 CAL 35 GR. NTX",
+		"boreDiameter": 0.224,
+		"g1": 0.17,
+		"g7": 0,
+		"weight": 35,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "72f05b46-3090-468c-908b-70a3fd084935",
+		"displayName": "HORNADY 22 CAL 35 GR. V-MAX",
+		"boreDiameter": 0.224,
+		"g1": 0.1,
+		"g7": 0,
+		"weight": 35,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "b0e74998-d6f9-4143-b609-5ae9b9f87843",
+		"displayName": "HORNADY 22 CAL 40 GR. V-MAX",
+		"boreDiameter": 0.224,
+		"g1": 0.2,
+		"g7": 0,
+		"weight": 40,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "30682bde-0945-4ffd-86c1-6e89f0f8c386",
+		"displayName": "HORNADY 22 CAL 45 GR. HORNET",
+		"boreDiameter": 0.224,
+		"g1": 0.2,
+		"g7": 0,
+		"weight": 45,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "16ac60a0-be4d-46f4-8001-807f0a089525",
+		"displayName": "HORNADY 22 CAL 45 GR. HP BEE",
+		"boreDiameter": 0.224,
+		"g1": 0.1,
+		"g7": 0,
+		"weight": 45,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "b57d6556-b97b-48f9-bacc-d38dbd031796",
+		"displayName": "HORNADY 22 CAL 50 GR. GMX",
+		"boreDiameter": 0.224,
+		"g1": 0.21,
+		"g7": 0,
+		"weight": 50,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "073c9f7e-03c0-4f7b-80aa-ed2adee47715",
+		"displayName": "HORNADY 22 CAL 50 GR. SP",
+		"boreDiameter": 0.224,
+		"g1": 0.21,
+		"g7": 0,
+		"weight": 50,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "a5e1dee4-8268-454f-8a05-5aea4dbfd20d",
+		"displayName": "HORNADY 22 CAL 50 GR. SP SX",
+		"boreDiameter": 0.224,
+		"g1": 0.21,
+		"g7": 0,
+		"weight": 50,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "d7b42c98-eae8-4410-8529-b4f69474d29a",
+		"displayName": "HORNADY 22 CAL 50 GR. V-MAX",
+		"boreDiameter": 0.224,
+		"g1": 0.24,
+		"g7": 0,
+		"weight": 50,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "591d1beb-50a4-492c-9ca3-1435a09e5156",
+		"displayName": "HORNADY 22 CAL 52 GR. BTHP Match",
+		"boreDiameter": 0.224,
+		"g1": 0.22,
+		"g7": 0,
+		"weight": 52,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "083ca142-d461-4069-a4dc-17225b7a3419",
+		"displayName": "HORNADY 22 CAL 52 GR. ELD Match",
+		"boreDiameter": 0.224,
+		"g1": 0.24,
+		"g7": 0,
+		"weight": 52,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "2074a8aa-dc22-4d0a-baff-d9fdd3994346",
+		"displayName": "HORNADY 22 CAL 53 GR. HP Match",
+		"boreDiameter": 0.224,
+		"g1": 0.21,
+		"g7": 0,
+		"weight": 53,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "58976aa1-dd0b-43dc-a330-f377eb8b8c6f",
+		"displayName": "HORNADY 22 CAL 53 GR. V-MAX",
+		"boreDiameter": 0.224,
+		"g1": 0.29,
+		"g7": 0,
+		"weight": 53,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "0a0c227b-d2de-44eb-b362-813fc37244da",
+		"displayName": "HORNADY 22 CAL 55 GR. GMX",
+		"boreDiameter": 0.224,
+		"g1": 0.24,
+		"g7": 0,
+		"weight": 55,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "8f31a979-64d5-40e0-b5c4-8596fcbc351d",
+		"displayName": "HORNADY 22 CAL 55 GR. SP",
+		"boreDiameter": 0.224,
+		"g1": 0.23,
+		"g7": 0,
+		"weight": 55,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "843eddce-e7f4-4b27-b02e-7b0241e856c9",
+		"displayName": "HORNADY 22 CAL 55 GR. SP SX",
+		"boreDiameter": 0.224,
+		"g1": 0.23,
+		"g7": 0,
+		"weight": 55,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "d4ba1366-5c82-4cc8-b98c-1d66d4131a66",
+		"displayName": "HORNADY 22 CAL 55 GR. SP with cannelure",
+		"boreDiameter": 0.224,
+		"g1": 0.23,
+		"g7": 0,
+		"weight": 55,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "11149ba0-8647-43ab-a752-5c06076950e2",
+		"displayName": "HORNADY 22 CAL 55 GR. V-MAX",
+		"boreDiameter": 0.224,
+		"g1": 0.25,
+		"g7": 0,
+		"weight": 55,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "6b4d4710-6e41-477c-a0de-84eac977d606",
+		"displayName": "HORNADY 22 CAL 55 GR. V-MAX with Cannelure",
+		"boreDiameter": 0.224,
+		"g1": 0.25,
+		"g7": 0,
+		"weight": 55,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "9171ee8c-6d4e-4def-964e-9b864fc53cd3",
+		"displayName": "HORNADY 22 CAL 60 GR. HP",
+		"boreDiameter": 0.224,
+		"g1": 0.27,
+		"g7": 0,
+		"weight": 60,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "065afe25-1730-4b4a-a830-bec9843872cf",
+		"displayName": "HORNADY 22 CAL 60 GR. SP",
+		"boreDiameter": 0.224,
+		"g1": 0.26,
+		"g7": 0,
+		"weight": 60,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "94ab1c58-d87e-452b-b0ee-26dd760387b9",
+		"displayName": "HORNADY 22 CAL 60 GR. V-MAX",
+		"boreDiameter": 0.224,
+		"g1": 0.26,
+		"g7": 0,
+		"weight": 60,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "8c31123b-3286-46e5-92b3-db542def2a44",
+		"displayName": "HORNADY 22 CAL 62 GR. ELD-VT",
+		"boreDiameter": 0.224,
+		"g1": 0.395,
+		"g7": 0.199,
+		"weight": 62,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "532d4795-cd4b-4b3c-9901-b1a1346f3f99",
+		"displayName": "HORNADY 22 CAL 62 GR. FMJ",
+		"boreDiameter": 0.224,
+		"g1": 0.27,
+		"g7": 0,
+		"weight": 62,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "2fd8b1ba-cdcd-40d4-91a2-5ecc196edcb6",
+		"displayName": "HORNADY 22 CAL 68 GR. BTHP Match",
+		"boreDiameter": 0.224,
+		"g1": 0.35,
+		"g7": 0,
+		"weight": 68,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "6a56c88f-d80d-46cb-aa10-11cfe80aa4ef",
+		"displayName": "HORNADY 22 CAL 69 GR AEROMATCH",
+		"boreDiameter": 0.224,
+		"g1": 0.315,
+		"g7": 0.159,
+		"weight": 69,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "394482d2-a0c0-4eff-b547-a059afc6a5f7",
+		"displayName": "HORNADY 22 CAL 70 GR CX",
+		"boreDiameter": 0.224,
+		"g1": 0.392,
+		"g7": 0.197,
+		"weight": 70,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "2a2753c7-4047-41ad-a18d-ebb797089eb0",
+		"displayName": "HORNADY 22 CAL 70 GR. GMX",
+		"boreDiameter": 0.224,
+		"g1": 0.35,
+		"g7": 0,
+		"weight": 70,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "67211a59-d647-4e90-bb25-648ab5f1a5bd",
+		"displayName": "HORNADY 22 CAL 73 GR. ELD Match",
+		"boreDiameter": 0.224,
+		"g1": 0.398,
+		"g7": 0.2,
+		"weight": 73,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "6a16dee2-4fc3-4865-8beb-4c4e84e653b5",
+		"displayName": "HORNADY 22 CAL 75 GR. BTHP Match",
+		"boreDiameter": 0.224,
+		"g1": 0.39,
+		"g7": 0,
+		"weight": 75,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "380c5c8e-2662-43bb-9655-60b9c03eb7a6",
+		"displayName": "HORNADY 22 CAL 75 GR. ELD Match",
+		"boreDiameter": 0.224,
+		"g1": 0.467,
+		"g7": 0.235,
+		"weight": 75,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "99e7e852-506a-4623-98a9-712fffcfd823",
+		"displayName": "HORNADY 22 CAL 77 GR AEROMATCH",
+		"boreDiameter": 0.224,
+		"g1": 0.355,
+		"g7": 0.179,
+		"weight": 77,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "91dc6753-f3f1-425f-87f6-b7a89af54d5f",
+		"displayName": "HORNADY 22 CAL 80 GR. ELD Match",
+		"boreDiameter": 0.224,
+		"g1": 0.485,
+		"g7": 0.244,
+		"weight": 80,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "a7b12b22-46e7-4cee-8be9-d00b8f7781d1",
+		"displayName": "HORNADY 22 CAL 88 GR. ELD Match",
+		"boreDiameter": 0.224,
+		"g1": 0.545,
+		"g7": 0.274,
+		"weight": 88,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "e82b0c06-f1b0-48f6-9f0a-68ca0f85a3ed",
+		"displayName": "HORNADY 22 CAL 90 GR A-TIP",
+		"boreDiameter": 0.224,
+		"g1": 0.585,
+		"g7": 0.295,
+		"weight": 90,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "cf4ff5ab-93d2-4fa2-ae48-916ee3edd70a",
+		"displayName": "HORNADY 6 mm 103 GR ELD-X",
+		"boreDiameter": 0.243,
+		"g1": 0.512,
+		"g7": 0.258,
+		"weight": 103,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "75f69b79-3f8f-4ba3-bbc7-3dc90a52e03a",
+		"displayName": "HORNADY 6 mm 110 GR. A-TIP",
+		"boreDiameter": 0.243,
+		"g1": 0.604,
+		"g7": 0.304,
+		"weight": 110,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "9da1067a-f39b-4c93-9d36-b6b2990a6dc8",
+		"displayName": "HORNADY 6 mm 90 GR. ELD-X",
+		"boreDiameter": 0.243,
+		"g1": 0.41,
+		"g7": 0.206,
+		"weight": 90,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "6ef2d76f-c6b1-4e37-8d43-a9395d8fcfde",
+		"displayName": "HORNADY 6mm 100 GR. InterLock BTSP",
+		"boreDiameter": 0.243,
+		"g1": 0.4,
+		"g7": 0,
+		"weight": 100,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "34b58c99-6f04-484a-a056-7c3c077a2ddc",
+		"displayName": "HORNADY 6mm 105 GR AEROMATCH",
+		"boreDiameter": 0.243,
+		"g1": 0.536,
+		"g7": 0.275,
+		"weight": 105,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "8064d1af-821f-4167-98b3-161e5bb572dc",
+		"displayName": "HORNADY 6mm 105 GR. BTHP Match",
+		"boreDiameter": 0.243,
+		"g1": 0.53,
+		"g7": 0,
+		"weight": 105,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "d0082019-e89f-4ce9-8c2b-4e4cca6710fe",
+		"displayName": "HORNADY 6mm 108 GR. ELD Match",
+		"boreDiameter": 0.243,
+		"g1": 0.536,
+		"g7": 0.27,
+		"weight": 108,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "b4340f82-9703-4541-b239-ebe3da28954b",
+		"displayName": "HORNADY 6mm 58 GR. V-MAX",
+		"boreDiameter": 0.243,
+		"g1": 0.25,
+		"g7": 0,
+		"weight": 58,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "02c8dac3-815f-4f1c-9342-c01bcc2c7ecd",
+		"displayName": "HORNADY 6mm 65 GR. V-MAX",
+		"boreDiameter": 0.243,
+		"g1": 0.28,
+		"g7": 0,
+		"weight": 65,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "67bbdf9e-c85c-460a-bb32-2dbc42acc4a2",
+		"displayName": "HORNADY 6mm 75 GR. V-MAX",
+		"boreDiameter": 0.243,
+		"g1": 0.33,
+		"g7": 0,
+		"weight": 75,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "2f4f0c10-3b18-4ea6-9278-069d177e4453",
+		"displayName": "HORNADY 6mm 80 GR. CX",
+		"boreDiameter": 0.243,
+		"g1": 0.273,
+		"g7": 0,
+		"weight": 80,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "f437f2f3-e15e-4aca-83b3-522970d6a1e9",
+		"displayName": "HORNADY 6mm 80 GR. ELD-VT",
+		"boreDiameter": 0.243,
+		"g1": 0.41,
+		"g7": 0.206,
+		"weight": 80,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "aded90b9-ecf5-41de-9fbe-da49b0593b6a",
+		"displayName": "HORNADY 6mm 80 GR. GMX",
+		"boreDiameter": 0.243,
+		"g1": 0.3,
+		"g7": 0,
+		"weight": 80,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "f5545619-7679-4346-a994-37ae915f7fb8",
+		"displayName": "HORNADY 6mm 85 GR. InterBond",
+		"boreDiameter": 0.243,
+		"g1": 0.39,
+		"g7": 0,
+		"weight": 85,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "2d8e7abe-a60d-454c-ada7-d30848655bcc",
+		"displayName": "HORNADY 6mm 87 GR. BTHP",
+		"boreDiameter": 0.243,
+		"g1": 0.37,
+		"g7": 0,
+		"weight": 87,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "30a6b2b8-fa41-4a08-993b-96af8dc9f57f",
+		"displayName": "HORNADY 6mm 87 GR. SP",
+		"boreDiameter": 0.243,
+		"g1": 0.32,
+		"g7": 0,
+		"weight": 87,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "0b921721-1c86-4818-851d-9f5fa67d5344",
+		"displayName": "HORNADY 6mm 87 GR. V-MAX",
+		"boreDiameter": 0.243,
+		"g1": 0.4,
+		"g7": 0,
+		"weight": 87,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "f7c2ab76-6546-4513-bbe8-97d79a3d7f30",
+		"displayName": "HORNADY 6mm 90 GR. CX",
+		"boreDiameter": 0.243,
+		"g1": 0.418,
+		"g7": 0.21,
+		"weight": 90,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "052fcc37-5eb2-4bb9-a5a6-68448a2bebb3",
+		"displayName": "HORNADY 6mm 90 GR. GMX",
+		"boreDiameter": 0.243,
+		"g1": 0.422,
+		"g7": 0,
+		"weight": 90,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "04fc9570-cb0c-4728-b6c1-c4b3ed277a06",
+		"displayName": "HORNADY 6mm 95 GR. SST",
+		"boreDiameter": 0.243,
+		"g1": 0.35,
+		"g7": 0,
+		"weight": 95,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "90b0c92f-1d89-4323-aad4-c880d23b4b1e",
+		"displayName": "HORNADY 25 CAL 110 GR. ELD-X",
+		"boreDiameter": 0.257,
+		"g1": 0.465,
+		"g7": 0.234,
+		"weight": 110,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "d3219c11-887b-4172-865a-5ef6807e41b6",
+		"displayName": "HORNADY 25 CAL 110 GR. FTX",
+		"boreDiameter": 0.257,
+		"g1": 0.34,
+		"g7": 0,
+		"weight": 110,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "8ecbe3e5-edb6-4c3d-ae5b-9d7633b38b82",
+		"displayName": "HORNADY 25 CAL 110 GR. InterBond",
+		"boreDiameter": 0.257,
+		"g1": 0.39,
+		"g7": 0,
+		"weight": 110,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "893cc103-fcc2-437c-aea4-c88c65da0e3c",
+		"displayName": "HORNADY 25 CAL 117 GR. InterLock BTSP",
+		"boreDiameter": 0.257,
+		"g1": 0.39,
+		"g7": 0,
+		"weight": 117,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "b835e864-f11a-49b1-bcdb-051ef9abcd21",
+		"displayName": "HORNADY 25 CAL 117 GR. InterLock RN",
+		"boreDiameter": 0.257,
+		"g1": 0.24,
+		"g7": 0,
+		"weight": 117,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "12e84cbe-ddac-4d13-8b42-6b46ad9c7b63",
+		"displayName": "HORNADY 25 CAL 117 GR. SST",
+		"boreDiameter": 0.257,
+		"g1": 0.39,
+		"g7": 0,
+		"weight": 117,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "d63bc48a-42c6-449f-a1eb-980937521779",
+		"displayName": "HORNADY 25 CAL 128 GR. ELD-X",
+		"boreDiameter": 0.257,
+		"g1": 0.633,
+		"g7": 0.319,
+		"weight": 128,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "d6c31fff-3721-4dd5-ab54-b2fc37545c72",
+		"displayName": "HORNADY 25 CAL 134 GR ELD Match",
+		"boreDiameter": 0.257,
+		"g1": 0.645,
+		"g7": 0.325,
+		"weight": 134,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "08aae68f-8e40-415a-9c72-d99bbf4a92b0",
+		"displayName": "HORNADY 25 CAL 60 GR. FP",
+		"boreDiameter": 0.257,
+		"g1": 0.1,
+		"g7": 0,
+		"weight": 60,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "39fc6db4-db51-4c2c-a2eb-c86accd43177",
+		"displayName": "HORNADY 25 CAL 75 GR. V-MAX",
+		"boreDiameter": 0.257,
+		"g1": 0.29,
+		"g7": 0,
+		"weight": 75,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "acf09c73-8203-47ab-a7cb-7ee9abc3ab6c",
+		"displayName": "HORNADY 25 CAL 90 GR. CX",
+		"boreDiameter": 0.257,
+		"g1": 0.273,
+		"g7": 0,
+		"weight": 90,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "20c0add8-ae36-4ac2-bfc6-846999dcd706",
+		"displayName": "HORNADY 25 CAL 90 GR. GMX",
+		"boreDiameter": 0.257,
+		"g1": 0.29,
+		"g7": 0,
+		"weight": 90,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "484128e7-54ae-4ca2-be61-c451ed7ceba3",
+		"displayName": "HORNADY 6.5 mm 135 GR. A-TIP",
+		"boreDiameter": 0.264,
+		"g1": 0.637,
+		"g7": 0.321,
+		"weight": 135,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "1e16e5da-f6b7-4665-a0fd-e7209eea78a8",
+		"displayName": "HORNADY 6.5 mm 153 GR. A-TIP",
+		"boreDiameter": 0.264,
+		"g1": 0.704,
+		"g7": 0.355,
+		"weight": 153,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "83a36fae-d71e-4e1d-a231-3a151c29ede4",
+		"displayName": "HORNADY 6.5mm 100 GR. ELD Match",
+		"boreDiameter": 0.264,
+		"g1": 0.385,
+		"g7": 0.194,
+		"weight": 100,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "e73bb8fb-5c47-48fc-9463-eea827cf7545",
+		"displayName": "HORNADY 6.5mm 100 GR. ELD-VT",
+		"boreDiameter": 0.264,
+		"g1": 0.448,
+		"g7": 0.266,
+		"weight": 100,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "697cb66c-e88f-4548-8211-f43dd93b6f6d",
+		"displayName": "HORNADY 6.5mm 120 GR. CX",
+		"boreDiameter": 0.264,
+		"g1": 0.428,
+		"g7": 0.215,
+		"weight": 120,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "0fdd906d-9e2d-4c2a-82b7-6c9c4318fafc",
+		"displayName": "HORNADY 6.5mm 120 GR. ELD Match",
+		"boreDiameter": 0.264,
+		"g1": 0.486,
+		"g7": 0.245,
+		"weight": 120,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "346ef5ee-2219-4baa-bda5-477f23751863",
+		"displayName": "HORNADY 6.5mm 120 GR. GMX",
+		"boreDiameter": 0.264,
+		"g1": 0.45,
+		"g7": 0,
+		"weight": 120,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "bfbbc678-061a-4f7e-b817-dcb60801ad71",
+		"displayName": "HORNADY 6.5mm 123 GR. ELD Match",
+		"boreDiameter": 0.264,
+		"g1": 0.506,
+		"g7": 0.255,
+		"weight": 123,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "ca44914a-4294-4954-b424-1708d9eb22c4",
+		"displayName": "HORNADY 6.5mm 123 GR. SST",
+		"boreDiameter": 0.264,
+		"g1": 0.51,
+		"g7": 0,
+		"weight": 123,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "caece6e8-feba-41fe-8332-3e50f96ea336",
+		"displayName": "HORNADY 6.5mm 129 GR. InterBond",
+		"boreDiameter": 0.264,
+		"g1": 0.48,
+		"g7": 0,
+		"weight": 129,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "ee15aa07-fa69-4787-b8dc-5ba46b5f031d",
+		"displayName": "HORNADY 6.5mm 129 GR. InterLock SP",
+		"boreDiameter": 0.264,
+		"g1": 0.44,
+		"g7": 0,
+		"weight": 129,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "03ddecce-9a9c-40c9-9cf8-807d61e58a65",
+		"displayName": "HORNADY 6.5mm 129 GR. SST",
+		"boreDiameter": 0.264,
+		"g1": 0.48,
+		"g7": 0,
+		"weight": 129,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "cb432a25-736b-48f2-8ba3-5e8c4354ec92",
+		"displayName": "HORNADY 6.5mm 130 GR. CX",
+		"boreDiameter": 0.264,
+		"g1": 0.489,
+		"g7": 0.246,
+		"weight": 130,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "9d1cef85-62f4-437e-98fd-3030234eb0cb",
+		"displayName": "HORNADY 6.5mm 130 GR. ELD Match",
+		"boreDiameter": 0.264,
+		"g1": 0.554,
+		"g7": 0.279,
+		"weight": 130,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "6c130a2d-4b1d-4c09-8da1-9d38ebc7e626",
+		"displayName": "HORNADY 6.5mm 140 AEROMATCH",
+		"boreDiameter": 0.264,
+		"g1": 0.608,
+		"g7": 0.311,
+		"weight": 140,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "d05adb42-ca15-453a-9f64-1a1f7fa5b65d",
+		"displayName": "HORNADY 6.5mm 140 GR. BTHP Match",
+		"boreDiameter": 0.264,
+		"g1": 0.58,
+		"g7": 0,
+		"weight": 140,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "8de0ccd0-bbe6-4bb6-94bc-c260bfa5b867",
+		"displayName": "HORNADY 6.5mm 140 GR. CX",
+		"boreDiameter": 0.264,
+		"g1": 0.35,
+		"g7": 0,
+		"weight": 140,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "a779df56-ca9e-4bcd-bef9-d3825f2bde4e",
+		"displayName": "HORNADY 6.5mm 140 GR. ELD Match",
+		"boreDiameter": 0.264,
+		"g1": 0.646,
+		"g7": 0.326,
+		"weight": 140,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "327cca79-f44f-4aec-a2e3-64eb97d774ed",
+		"displayName": "HORNADY 6.5mm 140 GR. GMX",
+		"boreDiameter": 0.264,
+		"g1": 0.35,
+		"g7": 0,
+		"weight": 140,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "6c55f74b-28da-44ab-aa78-acff4f72a301",
+		"displayName": "HORNADY 6.5mm 140 GR. InterLock SP",
+		"boreDiameter": 0.264,
+		"g1": 0.46,
+		"g7": 0,
+		"weight": 140,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "3a99c1d4-6edb-4314-a996-07ef24a96e10",
+		"displayName": "HORNADY 6.5mm 140 GR. SST",
+		"boreDiameter": 0.264,
+		"g1": 0.52,
+		"g7": 0,
+		"weight": 140,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "8cf87dc8-e9f7-48ab-88d2-676db69bd332",
+		"displayName": "HORNADY 6.5mm 140 GR. TEST",
+		"boreDiameter": 0.264,
+		"g1": 0.52,
+		"g7": 0,
+		"weight": 140,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "f223852d-ae47-4571-81b3-f7bb538042ed",
+		"displayName": "HORNADY 6.5mm 143 GR. ELD-X",
+		"boreDiameter": 0.264,
+		"g1": 0.623,
+		"g7": 0.314,
+		"weight": 143,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "e565e60e-7b0f-40ff-bc73-0e8f6073ae91",
+		"displayName": "HORNADY 6.5mm 147 GR. ELD Match",
+		"boreDiameter": 0.264,
+		"g1": 0.697,
+		"g7": 0.351,
+		"weight": 147,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "c1e055da-38ca-4f2d-b822-9e64ab88b9ba",
+		"displayName": "HORNADY 6.5mm 160 GR. InterLock RN",
+		"boreDiameter": 0.264,
+		"g1": 0.28,
+		"g7": 0,
+		"weight": 160,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "d76f4bba-a08e-4aab-b84e-396fe470a8ea",
+		"displayName": "HORNADY 6.5mm 160 GR. RN",
+		"boreDiameter": 0.264,
+		"g1": 0.27,
+		"g7": 0,
+		"weight": 160,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "61d46d28-576b-4f57-8254-7787dd0b2f72",
+		"displayName": "HORNADY 6.5mm 90 GR CX",
+		"boreDiameter": 0.264,
+		"g1": 0.356,
+		"g7": 0.179,
+		"weight": 90,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "71e5a91d-c0ff-423b-8c59-34b0586f538c",
+		"displayName": "HORNADY 6.5mm 95 GR. V-MAX",
+		"boreDiameter": 0.264,
+		"g1": 0.36,
+		"g7": 0,
+		"weight": 95,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "c03167e3-e362-4707-8165-7232e191baab",
+		"displayName": "HORNADY 270 CAL 130 GR. CX",
+		"boreDiameter": 0.277,
+		"g1": 0.403,
+		"g7": 0.203,
+		"weight": 130,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "c49ef058-7b81-4aa0-9fc6-975dab6360a1",
+		"displayName": "HORNADY 270 CAL 130 GR. GMX",
+		"boreDiameter": 0.277,
+		"g1": 0.46,
+		"g7": 0,
+		"weight": 130,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "1d0571f9-0f4c-4178-b338-85a315b6ca02",
+		"displayName": "HORNADY 270 CAL 130 GR. InterBond",
+		"boreDiameter": 0.277,
+		"g1": 0.46,
+		"g7": 0,
+		"weight": 130,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "71c2e36f-1550-4b0b-a8cc-aa2518fc528d",
+		"displayName": "HORNADY 270 CAL 130 GR. InterLock SP",
+		"boreDiameter": 0.277,
+		"g1": 0.4,
+		"g7": 0,
+		"weight": 130,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "f3ac7a8c-fb94-417d-85c9-d08926b30528",
+		"displayName": "HORNADY 270 CAL 130 GR. SST",
+		"boreDiameter": 0.277,
+		"g1": 0.46,
+		"g7": 0,
+		"weight": 130,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "fcd5d821-94a0-4f6d-b3e1-fa59bfbb7453",
+		"displayName": "HORNADY 270 CAL 140 GR. InterLock BTSP",
+		"boreDiameter": 0.277,
+		"g1": 0.48,
+		"g7": 0,
+		"weight": 140,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "62ce2ef5-36b3-481b-884e-0d5447bc3168",
+		"displayName": "HORNADY 270 CAL 140 GR. SST",
+		"boreDiameter": 0.277,
+		"g1": 0.49,
+		"g7": 0,
+		"weight": 140,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "840e49ee-9de4-474b-9637-1bf50a5eb3dd",
+		"displayName": "HORNADY 270 CAL 145 GR. ELD-X",
+		"boreDiameter": 0.277,
+		"g1": 0.536,
+		"g7": 0.27,
+		"weight": 145,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "baca1a85-27d6-454b-88de-87986ae78447",
+		"displayName": "HORNADY 270 CAL 150 GR. InterBond",
+		"boreDiameter": 0.277,
+		"g1": 0.52,
+		"g7": 0,
+		"weight": 150,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "baba9b80-c207-4e00-921c-946640cc2e15",
+		"displayName": "HORNADY 270 CAL 150 GR. InterLock SP",
+		"boreDiameter": 0.277,
+		"g1": 0.46,
+		"g7": 0,
+		"weight": 150,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "e4ae6510-a50e-4f43-888c-2387c56bd18a",
+		"displayName": "HORNADY 270 CAL 150 GR. SST",
+		"boreDiameter": 0.277,
+		"g1": 0.52,
+		"g7": 0,
+		"weight": 150,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "3c4a2778-c03f-452b-8d61-b913cf85e732",
+		"displayName": "HORNADY 270/6.8 100 GR. CX",
+		"boreDiameter": 0.277,
+		"g1": 0.262,
+		"g7": 0,
+		"weight": 100,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "a8efbbfd-3e30-4593-971a-707373ddbfc4",
+		"displayName": "HORNADY 6.8mm 100 GR. GMX",
+		"boreDiameter": 0.277,
+		"g1": 0.27,
+		"g7": 0,
+		"weight": 100,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "3563e450-b54e-416e-8b9c-60419524784d",
+		"displayName": "HORNADY 6.8mm 110 GR. BTHP with Cannelure",
+		"boreDiameter": 0.277,
+		"g1": 0.36,
+		"g7": 0,
+		"weight": 110,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "cb54c88a-1421-41e5-bbf8-d453a64b64f7",
+		"displayName": "HORNADY 6.8mm 110 GR. V-MAX with Cannelure",
+		"boreDiameter": 0.277,
+		"g1": 0.37,
+		"g7": 0,
+		"weight": 110,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "fbec1473-fd68-4310-8973-d8242920a7a4",
+		"displayName": "HORNADY 6.8mm 120 GR. SST",
+		"boreDiameter": 0.277,
+		"g1": 0.4,
+		"g7": 0,
+		"weight": 120,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "2462a46e-4532-4c04-931f-532641b81f1e",
+		"displayName": "HORNADY 7 MM 160 GR CX",
+		"boreDiameter": 0.284,
+		"g1": 0.596,
+		"g7": 0.3,
+		"weight": 160,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "c399b094-ab49-4453-99bd-0f256e384429",
+		"displayName": "HORNADY 7mm 120 GR. FTX",
+		"boreDiameter": 0.284,
+		"g1": 0.32,
+		"g7": 0,
+		"weight": 120,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "6fdafa98-f520-4fd9-911a-09750435a6b5",
+		"displayName": "HORNADY 7mm 120 GR. V-MAX",
+		"boreDiameter": 0.284,
+		"g1": 0.36,
+		"g7": 0,
+		"weight": 120,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "e3613bc2-336d-4ff6-9b01-31117fc8aafd",
+		"displayName": "HORNADY 7mm 139 GR. CX",
+		"boreDiameter": 0.284,
+		"g1": 0.429,
+		"g7": 0.216,
+		"weight": 139,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "e5c2d14d-b752-451b-a1a0-c6204eff7a62",
+		"displayName": "HORNADY 7mm 139 GR. GMX",
+		"boreDiameter": 0.284,
+		"g1": 0.48,
+		"g7": 0,
+		"weight": 139,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "b96c3f76-db00-4945-95a4-7498c6506d61",
+		"displayName": "HORNADY 7mm 139 GR. InterBond",
+		"boreDiameter": 0.284,
+		"g1": 0.48,
+		"g7": 0,
+		"weight": 139,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "05cd40cd-3f46-42a2-85f8-7c7327d9fcce",
+		"displayName": "HORNADY 7mm 139 GR. InterLock BTSP",
+		"boreDiameter": 0.284,
+		"g1": 0.45,
+		"g7": 0,
+		"weight": 139,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "9693ecd5-6081-4e65-a324-9c3878861a1e",
+		"displayName": "HORNADY 7mm 139 GR. InterLock SP",
+		"boreDiameter": 0.284,
+		"g1": 0.39,
+		"g7": 0,
+		"weight": 139,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "b640ba48-8a19-492d-a3fb-07203e4e5740",
+		"displayName": "HORNADY 7mm 139 GR. SST",
+		"boreDiameter": 0.284,
+		"g1": 0.48,
+		"g7": 0,
+		"weight": 139,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "a40094ff-b615-4461-9f05-eb28512f72e2",
+		"displayName": "HORNADY 7mm 150 ELD-X",
+		"boreDiameter": 0.284,
+		"g1": 0.574,
+		"g7": 0.289,
+		"weight": 150,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "57ef8f1d-35c1-4ad7-b192-8e23e362273b",
+		"displayName": "HORNADY 7mm 150 GR. CX",
+		"boreDiameter": 0.284,
+		"g1": 0.455,
+		"g7": 0.229,
+		"weight": 150,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "d02b3b7d-4995-4335-8010-df00e0b17b4c",
+		"displayName": "HORNADY 7mm 150 GR. ELD-X",
+		"boreDiameter": 0.284,
+		"g1": 0.574,
+		"g7": 0.289,
+		"weight": 150,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "1d1c6476-1e83-4354-b102-90db17f3ca2f",
+		"displayName": "HORNADY 7mm 154 GR. InterBond",
+		"boreDiameter": 0.284,
+		"g1": 0.52,
+		"g7": 0,
+		"weight": 154,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "a8f7bb48-4ac8-4c1c-8cb3-6fef5df84eba",
+		"displayName": "HORNADY 7mm 154 GR. InterLock SP",
+		"boreDiameter": 0.284,
+		"g1": 0.43,
+		"g7": 0,
+		"weight": 154,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "d3849b1e-14bd-4af1-9328-55a994371390",
+		"displayName": "HORNADY 7mm 154 GR. SST",
+		"boreDiameter": 0.284,
+		"g1": 0.52,
+		"g7": 0,
+		"weight": 154,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "a207c45d-1d81-4df8-82d7-86fe9760c2fa",
+		"displayName": "HORNADY 7mm 162 GR. BTHP Match",
+		"boreDiameter": 0.284,
+		"g1": 0.61,
+		"g7": 0,
+		"weight": 162,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "1f264979-175b-4680-9274-2e6598a5bdfd",
+		"displayName": "HORNADY 7mm 162 GR. ELD Match",
+		"boreDiameter": 0.284,
+		"g1": 0.67,
+		"g7": 0.338,
+		"weight": 162,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "489dd628-70fc-4d37-878a-f55304ad6ebc",
+		"displayName": "HORNADY 7mm 162 GR. ELD-X",
+		"boreDiameter": 0.284,
+		"g1": 0.631,
+		"g7": 0.318,
+		"weight": 162,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "61e34db6-c6c8-4dae-a348-28b31f0cb963",
+		"displayName": "HORNADY 7mm 162 GR. InterLock BTSP",
+		"boreDiameter": 0.284,
+		"g1": 0.51,
+		"g7": 0,
+		"weight": 162,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "5b023d85-7ba6-4df8-8de6-c372cf6ceadd",
+		"displayName": "HORNADY 7mm 162 GR. SST",
+		"boreDiameter": 0.284,
+		"g1": 0.55,
+		"g7": 0,
+		"weight": 162,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "fe03f83d-1fcc-4d6a-874e-4764edd1e0f6",
+		"displayName": "HORNADY 7MM 166 GR A-TIP",
+		"boreDiameter": 0.284,
+		"g1": 0.664,
+		"g7": 0.332,
+		"weight": 166,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "1090f793-d188-40a8-b0aa-754e52b8ace1",
+		"displayName": "HORNADY 7mm 175 GR. ELD-X",
+		"boreDiameter": 0.284,
+		"g1": 0.689,
+		"g7": 0.347,
+		"weight": 175,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "a884ab29-6f02-4b55-a117-b52f0c0fcbbf",
+		"displayName": "HORNADY 7mm 175 GR. InterLock SP",
+		"boreDiameter": 0.284,
+		"g1": 0.46,
+		"g7": 0,
+		"weight": 175,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "8fc8774e-a04b-47f8-94a1-5b6d40228f82",
+		"displayName": "HORNADY 7mm 180 GR. ELD Match",
+		"boreDiameter": 0.284,
+		"g1": 0.777,
+		"g7": 0.391,
+		"weight": 180,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "8ea1dae1-e900-4195-9807-400acf9d0b7d",
+		"displayName": "HORNADY 7MM 190 A-TIP",
+		"boreDiameter": 0.284,
+		"g1": 0.838,
+		"g7": 0.422,
+		"weight": 190,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "1503af97-bce1-4136-9043-dddfafa77418",
+		"displayName": "HORNADY 30 CAL  230 GR. A-TIP",
+		"boreDiameter": 0.308,
+		"g1": 0.823,
+		"g7": 0.414,
+		"weight": 230,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "64bf867e-d551-40b6-b3db-52c15c52d31f",
+		"displayName": "HORNADY 30 CAL 100 GR. Short Jacket",
+		"boreDiameter": 0.308,
+		"g1": 0.15,
+		"g7": 0,
+		"weight": 100,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "34457698-d286-4f76-84bf-e3cf99c33c7c",
+		"displayName": "HORNADY 30 CAL 110 GR. CX",
+		"boreDiameter": 0.308,
+		"g1": 0.312,
+		"g7": 0,
+		"weight": 110,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "26f261a5-8fe6-458f-9722-8a3e7afc1109",
+		"displayName": "HORNADY 30 CAL 110 GR. FMJ-RN",
+		"boreDiameter": 0.308,
+		"g1": 0.17,
+		"g7": 0,
+		"weight": 110,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "bd52a0c3-99af-4928-abf8-15cb333693f6",
+		"displayName": "HORNADY 30 CAL 110 GR. GMX",
+		"boreDiameter": 0.308,
+		"g1": 0.3,
+		"g7": 0,
+		"weight": 110,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "1fa96149-1016-42cd-9469-15c227892747",
+		"displayName": "HORNADY 30 CAL 110 GR. RN",
+		"boreDiameter": 0.308,
+		"g1": 0.15,
+		"g7": 0,
+		"weight": 110,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "9ace4ff1-3629-4501-a803-193812ebfd48",
+		"displayName": "HORNADY 30 CAL 110 GR. SP",
+		"boreDiameter": 0.308,
+		"g1": 0.25,
+		"g7": 0,
+		"weight": 110,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "ba3efb89-2924-4e0c-9ee2-00d3ac1b0bc4",
+		"displayName": "HORNADY 30 CAL 110 GR. V-MAX",
+		"boreDiameter": 0.308,
+		"g1": 0.29,
+		"g7": 0,
+		"weight": 110,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "4ea6120f-2efb-4d73-8b34-b856677ff6b8",
+		"displayName": "HORNADY 30 CAL 125 GR CX",
+		"boreDiameter": 0.308,
+		"g1": 0.281,
+		"g7": 0,
+		"weight": 125,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "d23f05bf-d21b-4800-9d15-53be580f758f",
+		"displayName": "HORNADY 30 CAL 125 GR. GMX",
+		"boreDiameter": 0.308,
+		"g1": 0.29,
+		"g7": 0,
+		"weight": 125,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "33175d8d-afb9-4819-a6b9-aa7212f30529",
+		"displayName": "HORNADY 30 CAL 125 GR. HP",
+		"boreDiameter": 0.308,
+		"g1": 0.32,
+		"g7": 0,
+		"weight": 125,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "c7814092-a6f4-4557-8cae-039add79539c",
+		"displayName": "HORNADY 30 CAL 125 GR. SST",
+		"boreDiameter": 0.308,
+		"g1": 0.3,
+		"g7": 0,
+		"weight": 125,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "3e821e4d-59f5-4507-829f-5c0a82b4f797",
+		"displayName": "HORNADY 30 CAL 130 GR. SP",
+		"boreDiameter": 0.308,
+		"g1": 0.29,
+		"g7": 0,
+		"weight": 130,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "41e0d803-f513-45e4-accd-89f0945a5c08",
+		"displayName": "HORNADY 30 CAL 135 GR. FTX",
+		"boreDiameter": 0.308,
+		"g1": 0.27,
+		"g7": 0,
+		"weight": 135,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "deef89c5-c885-40db-b91a-48b6aa1ebb24",
+		"displayName": "HORNADY 30 CAL 140 GR. MonoFlex ",
+		"boreDiameter": 0.308,
+		"g1": 0.33,
+		"g7": 0,
+		"weight": 140,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "9471d6be-d4a1-496c-b7a3-dff6608c923e",
+		"displayName": "HORNADY 30 CAL 140 GR. MonoFlex ",
+		"boreDiameter": 0.308,
+		"g1": 0.27,
+		"g7": 0,
+		"weight": 140,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "dc4d3d9e-8e29-40c2-a157-d0ef3fc91a1f",
+		"displayName": "HORNADY 30 CAL 150 GR. CX",
+		"boreDiameter": 0.308,
+		"g1": 0.418,
+		"g7": 0.21,
+		"weight": 150,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "a3b86490-f149-4361-905e-69fa94650734",
+		"displayName": "HORNADY 30 CAL 150 GR. FMJ-BT",
+		"boreDiameter": 0.308,
+		"g1": 0.39,
+		"g7": 0,
+		"weight": 150,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "31674887-e186-4b2c-b706-9bc74143ef48",
+		"displayName": "HORNADY 30 CAL 150 GR. GMX",
+		"boreDiameter": 0.308,
+		"g1": 0.41,
+		"g7": 0,
+		"weight": 150,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "19c26b79-415e-4e51-8440-9275edd2f5c4",
+		"displayName": "HORNADY 30 CAL 150 GR. InterBond",
+		"boreDiameter": 0.308,
+		"g1": 0.41,
+		"g7": 0,
+		"weight": 150,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "8fe578ca-c3cb-4ac4-b6e0-2909abf7b17c",
+		"displayName": "HORNADY 30 CAL 150 GR. InterLock BTSP",
+		"boreDiameter": 0.308,
+		"g1": 0.34,
+		"g7": 0,
+		"weight": 150,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "39ca5da9-347c-4f25-ae5e-05905aaed97e",
+		"displayName": "HORNADY 30 CAL 150 GR. InterLock RN",
+		"boreDiameter": 0.308,
+		"g1": 0.18,
+		"g7": 0,
+		"weight": 150,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "a48d79be-af18-4634-be7b-b4e8ddf6b828",
+		"displayName": "HORNADY 30 CAL 150 GR. InterLock SP",
+		"boreDiameter": 0.308,
+		"g1": 0.338,
+		"g7": 0,
+		"weight": 150,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "93277db3-8c93-43ca-bcab-30465601b3af",
+		"displayName": "HORNADY 30 CAL 150 GR. SST ",
+		"boreDiameter": 0.308,
+		"g1": 0.37,
+		"g7": 0,
+		"weight": 150,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "075d212c-9395-486c-b350-a83f47853ca9",
+		"displayName": "HORNADY 30 CAL 150 GR. SST",
+		"boreDiameter": 0.308,
+		"g1": 0.41,
+		"g7": 0,
+		"weight": 150,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "ac851b5a-3a95-43d1-9e4f-fb8b78c4c244",
+		"displayName": "HORNADY 30 CAL 155 GR. A-MAX",
+		"boreDiameter": 0.308,
+		"g1": 0.43,
+		"g7": 0,
+		"weight": 155,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "b617a5d3-a5de-4a80-8bd3-493fd7c2f894",
+		"displayName": "HORNADY 30 CAL 155 GR. BTHP Match",
+		"boreDiameter": 0.308,
+		"g1": 0.4,
+		"g7": 0,
+		"weight": 155,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "253eaa33-cde0-431c-b927-ed9d7c2bd54b",
+		"displayName": "HORNADY 30 CAL 155 GR. ELD Match",
+		"boreDiameter": 0.308,
+		"g1": 0.461,
+		"g7": 0.232,
+		"weight": 155,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "2681c968-211f-4882-a7f6-904bb748eb8d",
+		"displayName": "HORNADY 30 CAL 160 GR. FTX ",
+		"boreDiameter": 0.308,
+		"g1": 0.39,
+		"g7": 0,
+		"weight": 160,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "1fc6446f-0ac1-4323-b48b-a2a434303dec",
+		"displayName": "HORNADY 30 CAL 160 GR. FTX ",
+		"boreDiameter": 0.308,
+		"g1": 0.33,
+		"g7": 0,
+		"weight": 160,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "22fa27bb-b94c-4664-b7f4-808b44ab898b",
+		"displayName": "HORNADY 30 CAL 165 GR. CX",
+		"boreDiameter": 0.308,
+		"g1": 0.44,
+		"g7": 0.221,
+		"weight": 165,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "8a6e892c-10b5-4c3c-a217-88d5a6f96bad",
+		"displayName": "HORNADY 30 CAL 165 GR. GMX",
+		"boreDiameter": 0.308,
+		"g1": 0.44,
+		"g7": 0,
+		"weight": 165,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "27949abb-3b4e-4990-8456-0ada82960602",
+		"displayName": "HORNADY 30 CAL 165 GR. InterBond",
+		"boreDiameter": 0.308,
+		"g1": 0.44,
+		"g7": 0,
+		"weight": 165,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "f28f89bb-d7b5-4b16-90ec-bb31ce358c6f",
+		"displayName": "HORNADY 30 CAL 165 GR. InterLock BTSP",
+		"boreDiameter": 0.308,
+		"g1": 0.43,
+		"g7": 0,
+		"weight": 165,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "bebf831a-be7d-4728-b855-bbfd6ec8c8d2",
+		"displayName": "HORNADY 30 CAL 165 GR. InterLock SP",
+		"boreDiameter": 0.308,
+		"g1": 0.38,
+		"g7": 0,
+		"weight": 165,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "4e202c25-2f83-421e-89e3-947e65d41c00",
+		"displayName": "HORNADY 30 CAL 165 GR. SST",
+		"boreDiameter": 0.308,
+		"g1": 0.44,
+		"g7": 0,
+		"weight": 165,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "e650dadd-fee7-4b14-8fc3-4e9ac0e54ddb",
+		"displayName": "HORNADY 30 CAL 168 GR AEROMATCH",
+		"boreDiameter": 0.308,
+		"g1": 0.44,
+		"g7": 0.221,
+		"weight": 168,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "1322adf6-88d5-4eab-93a9-5edab5ca0ba0",
+		"displayName": "HORNADY 30 CAL 168 GR. A-MAX",
+		"boreDiameter": 0.308,
+		"g1": 0.47,
+		"g7": 0,
+		"weight": 168,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "cde9e361-e095-4c46-82fd-1419d7741d53",
+		"displayName": "HORNADY 30 CAL 168 GR. BTHP Match",
+		"boreDiameter": 0.308,
+		"g1": 0.45,
+		"g7": 0,
+		"weight": 168,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "d1c43259-2e72-4631-8896-db7ffdccae39",
+		"displayName": "HORNADY 30 CAL 168 GR. ELD Match",
+		"boreDiameter": 0.308,
+		"g1": 0.523,
+		"g7": 0.263,
+		"weight": 168,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "60409048-31e6-479b-aef5-e7b0edb68986",
+		"displayName": "HORNADY 30 CAL 170 GR. InterLock FP",
+		"boreDiameter": 0.308,
+		"g1": 0.18,
+		"g7": 0,
+		"weight": 170,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "247daf41-9f01-403f-a618-a5b1210bb9ee",
+		"displayName": "HORNADY 30 CAL 175 GR AEROMATCH",
+		"boreDiameter": 0.308,
+		"g1": 0.44,
+		"g7": 0.242,
+		"weight": 175,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "7ead2ad5-d585-4416-a45d-8b9106c50506",
+		"displayName": "HORNADY 30 CAL 175 GR. SUB-X",
+		"boreDiameter": 0.308,
+		"g1": 0.3,
+		"g7": 0,
+		"weight": 175,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "be1d0685-618e-48ad-83e3-306bd136fe55",
+		"displayName": "HORNADY 30 CAL 176 GR. A-TIP",
+		"boreDiameter": 0.308,
+		"g1": 0.564,
+		"g7": 0.284,
+		"weight": 176,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "ea92d0a2-dc42-4b9f-be65-1c6818dce8b8",
+		"displayName": "HORNADY 30 CAL 178 GR. BTHP Match",
+		"boreDiameter": 0.308,
+		"g1": 0.53,
+		"g7": 0,
+		"weight": 178,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "ff30c816-5328-4627-b3f5-861420fd3ba7",
+		"displayName": "HORNADY 30 CAL 178 GR. ELD Match",
+		"boreDiameter": 0.308,
+		"g1": 0.547,
+		"g7": 0.275,
+		"weight": 178,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "309bf489-56ff-4699-a3c9-9d0ad56ec506",
+		"displayName": "HORNADY 30 CAL 178 GR. ELD-X",
+		"boreDiameter": 0.308,
+		"g1": 0.552,
+		"g7": 0.278,
+		"weight": 178,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "1be4d1b9-2477-4886-8199-5b3d1b31b7f7",
+		"displayName": "HORNADY 30 CAL 180 GR. CX",
+		"boreDiameter": 0.308,
+		"g1": 0.469,
+		"g7": 0.236,
+		"weight": 180,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "f480c9e7-40a5-4dcb-a95a-9d390061fc05",
+		"displayName": "HORNADY 30 CAL 180 GR. GMX",
+		"boreDiameter": 0.308,
+		"g1": 0.48,
+		"g7": 0,
+		"weight": 180,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "e67c159e-06fc-4222-a43f-9cd8d8ed4ca3",
+		"displayName": "HORNADY 30 CAL 180 GR. InterBond",
+		"boreDiameter": 0.308,
+		"g1": 0.48,
+		"g7": 0,
+		"weight": 180,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "06385b59-1c51-4518-833b-8c8178c61b9f",
+		"displayName": "HORNADY 30 CAL 180 GR. InterLock BTSP",
+		"boreDiameter": 0.308,
+		"g1": 0.45,
+		"g7": 0,
+		"weight": 180,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "9a21e512-3a88-426d-8f6f-694516f44134",
+		"displayName": "HORNADY 30 CAL 180 GR. InterLock RN",
+		"boreDiameter": 0.308,
+		"g1": 0.24,
+		"g7": 0,
+		"weight": 180,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "535118f9-8849-4d7b-8811-498e46de5347",
+		"displayName": "HORNADY 30 CAL 180 GR. InterLock SP",
+		"boreDiameter": 0.308,
+		"g1": 0.42,
+		"g7": 0,
+		"weight": 180,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "b2af3749-03e4-4d32-976f-0e2be2738b7e",
+		"displayName": "HORNADY 30 CAL 180 GR. SST",
+		"boreDiameter": 0.308,
+		"g1": 0.48,
+		"g7": 0,
+		"weight": 180,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "0897a113-d084-403b-a26e-099aad6e91e5",
+		"displayName": "HORNADY 30 CAL 190 GR. CX",
+		"boreDiameter": 0.308,
+		"g1": 0.575,
+		"g7": 0.289,
+		"weight": 190,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "9e4fcc56-97e8-4366-8d70-ed7976ff12d8",
+		"displayName": "HORNADY 30 CAL 190 GR. SUB-X",
+		"boreDiameter": 0.308,
+		"g1": 0.437,
+		"g7": 0,
+		"weight": 190,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "f3aad31f-0f1c-418a-bf0f-d6813ab99bf5",
+		"displayName": "HORNADY 30 CAL 195 GR. BTHP Match",
+		"boreDiameter": 0.308,
+		"g1": 0.55,
+		"g7": 0,
+		"weight": 195,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "61697c26-2ead-47f3-9cf5-6a40b25815ad",
+		"displayName": "HORNADY 30 CAL 195 GR. ELD Match",
+		"boreDiameter": 0.308,
+		"g1": 0.584,
+		"g7": 0.294,
+		"weight": 195,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "99d276e9-2806-459c-9b46-88ecec24fc8d",
+		"displayName": "HORNADY 30 CAL 200 GR. ELD-X",
+		"boreDiameter": 0.308,
+		"g1": 0.654,
+		"g7": 0.329,
+		"weight": 200,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "80dbae6f-680d-474f-a4c3-76350cc4321d",
+		"displayName": "HORNADY 30 CAL 208 GR. BTHP Match",
+		"boreDiameter": 0.308,
+		"g1": 0.62,
+		"g7": 0,
+		"weight": 208,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "7626fe2d-4fb2-4b11-8fb5-22a676893464",
+		"displayName": "HORNADY 30 CAL 208 GR. ELD Match",
+		"boreDiameter": 0.308,
+		"g1": 0.69,
+		"g7": 0.348,
+		"weight": 208,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "9e1f45db-6c49-4180-bae5-953e618bbb38",
+		"displayName": "HORNADY 30 CAL 212 GR. ELD-X",
+		"boreDiameter": 0.308,
+		"g1": 0.663,
+		"g7": 0.334,
+		"weight": 212,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "5ecdf469-d717-4003-9660-28a456503a2e",
+		"displayName": "HORNADY 30 CAL 220 GR. ELD-X",
+		"boreDiameter": 0.308,
+		"g1": 0.654,
+		"g7": 0.329,
+		"weight": 220,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "70231fe9-522c-4fd4-9493-57e5ed9fce5b",
+		"displayName": "HORNADY 30 CAL 220 GR. InterLock RN",
+		"boreDiameter": 0.308,
+		"g1": 0.3,
+		"g7": 0,
+		"weight": 220,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "da4b6368-f5f1-4b35-ad53-c40ac3a6839d",
+		"displayName": "HORNADY 30 CAL 225 GR. BTHP Match",
+		"boreDiameter": 0.308,
+		"g1": 0.67,
+		"g7": 0,
+		"weight": 225,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "8bfba503-4ab6-4b1c-8475-ef6ac33cd059",
+		"displayName": "HORNADY 30 CAL 225 GR. ELD Match",
+		"boreDiameter": 0.308,
+		"g1": 0.777,
+		"g7": 0.391,
+		"weight": 225,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "7d81d998-58f3-4258-9404-3b0fb2b38888",
+		"displayName": "HORNADY 30 CAL 250 GR. A-TIP",
+		"boreDiameter": 0.308,
+		"g1": 0.878,
+		"g7": 0.442,
+		"weight": 250,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "378c0c36-cada-47f0-b36d-13b537bc13d1",
+		"displayName": "HORNADY 30 CAL 86 GR. RN",
+		"boreDiameter": 0.308,
+		"g1": 0.1,
+		"g7": 0,
+		"weight": 86,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "27989269-08e5-4f8d-82eb-730a2d14bea6",
+		"displayName": "HORNADY 7.62 x 39 mm 123 GR. InterLock SP",
+		"boreDiameter": 0.31,
+		"g1": 0.25,
+		"g7": 0,
+		"weight": 123,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "116759ea-0fea-44ce-80cb-56ae9571eea0",
+		"displayName": "HORNADY 7.62 x 39 mm 123 GR. SST",
+		"boreDiameter": 0.31,
+		"g1": 0.29,
+		"g7": 0,
+		"weight": 123,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "86b6a181-573a-48c8-ab28-f1843b58d837",
+		"displayName": "HORNADY 303 CAL 174 GR. FMJ-BT",
+		"boreDiameter": 0.311,
+		"g1": 0.47,
+		"g7": 0,
+		"weight": 174,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "b5f7c01a-f9c2-4bb8-acd8-cded8d20de6d",
+		"displayName": "HORNADY 303 CAL 150 GR. InterLock SP",
+		"boreDiameter": 0.312,
+		"g1": 0.36,
+		"g7": 0,
+		"weight": 150,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "664f6f18-9c58-4f03-9e44-08f9bb065508",
+		"displayName": "HORNADY 303 CAL 174 GR. InterLock RN",
+		"boreDiameter": 0.312,
+		"g1": 0.26,
+		"g7": 0,
+		"weight": 174,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "e5501d1a-e605-45b0-af95-2eb89bee2666",
+		"displayName": "HORNADY 32 CAL 170 GR. InterLock FP",
+		"boreDiameter": 0.312,
+		"g1": 0.24,
+		"g7": 0,
+		"weight": 170,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "32a1f4d3-ce6e-437a-894e-77be4b0db090",
+		"displayName": "HORNADY 7.62 (.312) 255 GR. SUB-X",
+		"boreDiameter": 0.312,
+		"g1": 0.265,
+		"g7": 0,
+		"weight": 255,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "7a8976d4-5fa6-4c78-bf0f-1c34d57b1436",
+		"displayName": "HORNADY 32 CAL 165 GR. FTX ",
+		"boreDiameter": 0.321,
+		"g1": 0.31,
+		"g7": 0,
+		"weight": 165,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "a780a6ea-d0a9-4563-93b7-2876e68a14d3",
+		"displayName": "HORNADY 8mm 150 GR. InterLock SP",
+		"boreDiameter": 0.323,
+		"g1": 0.29,
+		"g7": 0,
+		"weight": 150,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "5feba047-94e6-40b1-a0ad-66c6a84dbeb3",
+		"displayName": "HORNADY 8mm 170 GR. InterLock RN",
+		"boreDiameter": 0.323,
+		"g1": 0.21,
+		"g7": 0,
+		"weight": 170,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "d7a112a4-c279-4f39-a58b-c9904e0b193d",
+		"displayName": "HORNADY 8mm 170 GR. SST",
+		"boreDiameter": 0.323,
+		"g1": 0.44,
+		"g7": 0,
+		"weight": 170,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "d6fdc980-a33e-4d4b-8c3d-886e4fdbc3ca",
+		"displayName": "HORNADY 8mm 180 GR. GMX",
+		"boreDiameter": 0.323,
+		"g1": 0.42,
+		"g7": 0,
+		"weight": 180,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "3bfb0e96-e7d3-49f7-8390-1adf76c1d57d",
+		"displayName": "HORNADY 8mm 195 GR. InterLock SP",
+		"boreDiameter": 0.323,
+		"g1": 0.41,
+		"g7": 0,
+		"weight": 195,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "d980db51-146f-4fea-9362-8142fa485633",
+		"displayName": "HORNADY 8mm 196 GR. BTHP Match",
+		"boreDiameter": 0.323,
+		"g1": 0.52,
+		"g7": 0,
+		"weight": 196,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "393ac0f5-f2c7-4fee-badd-aa5af44fa31f",
+		"displayName": "HORNADY 338 CAL 185 GR. CX",
+		"boreDiameter": 0.338,
+		"g1": 0.407,
+		"g7": 0.205,
+		"weight": 185,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "c1475782-8ba9-4f69-b91e-29c5dc5931a7",
+		"displayName": "HORNADY 338 CAL 185 GR. GMX",
+		"boreDiameter": 0.338,
+		"g1": 0.42,
+		"g7": 0,
+		"weight": 185,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "746d214b-c404-4030-8b0f-217d9fa659a8",
+		"displayName": "HORNADY 338 CAL 200 GR. FTX ",
+		"boreDiameter": 0.338,
+		"g1": 0.43,
+		"g7": 0,
+		"weight": 200,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "b012b96e-4689-4b43-9442-3d111f2246a5",
+		"displayName": "HORNADY 338 CAL 200 GR. SST",
+		"boreDiameter": 0.338,
+		"g1": 0.45,
+		"g7": 0,
+		"weight": 200,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "7153fc03-c713-4ba2-ad94-1b4719b3796f",
+		"displayName": "HORNADY 338 CAL 225 GR. CX",
+		"boreDiameter": 0.338,
+		"g1": 0.49,
+		"g7": 0.247,
+		"weight": 225,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "5aac8ee7-6394-46c7-b1fc-4ce13a55e534",
+		"displayName": "HORNADY 338 CAL 225 GR. GMX",
+		"boreDiameter": 0.338,
+		"g1": 0.47,
+		"g7": 0,
+		"weight": 225,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "33014c61-2228-4fd4-b192-b8080dd7f38d",
+		"displayName": "HORNADY 338 CAL 225 GR. InterBond",
+		"boreDiameter": 0.338,
+		"g1": 0.51,
+		"g7": 0,
+		"weight": 225,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "9c5e1d10-1d82-41d4-a87e-fdb8d8ea4961",
+		"displayName": "HORNADY 338 CAL 225 GR. InterLock SP-RP",
+		"boreDiameter": 0.338,
+		"g1": 0.39,
+		"g7": 0,
+		"weight": 225,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "a5f8af3c-fa76-4378-98d6-90c2cd3541c4",
+		"displayName": "HORNADY 338 CAL 225 GR. SST",
+		"boreDiameter": 0.338,
+		"g1": 0.51,
+		"g7": 0,
+		"weight": 225,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "a81097dd-c0eb-45be-8e4e-a081172c0d74",
+		"displayName": "HORNADY 338 CAL 230 GR. ELD-X",
+		"boreDiameter": 0.338,
+		"g1": 0.616,
+		"g7": 0.31,
+		"weight": 230,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "31a8ecf3-e4e3-4f49-8702-ef0d6cd5e558",
+		"displayName": "HORNADY 338 CAL 250 GR. BTHP Match",
+		"boreDiameter": 0.338,
+		"g1": 0.67,
+		"g7": 0,
+		"weight": 250,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "165dfb6e-78cf-4f3a-b393-7dc113ab26bc",
+		"displayName": "HORNADY 338 CAL 250 GR. InterLock RN",
+		"boreDiameter": 0.338,
+		"g1": 0.29,
+		"g7": 0,
+		"weight": 250,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "b3397766-8a09-43f8-a86e-49fcfe0c3f7a",
+		"displayName": "HORNADY 338 CAL 250 GR. InterLock SP-RP",
+		"boreDiameter": 0.338,
+		"g1": 0.43,
+		"g7": 0,
+		"weight": 250,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "86eb3a51-22c1-4efa-8acb-b8b1c390a378",
+		"displayName": "HORNADY 338 CAL 270 GR. ELD-X",
+		"boreDiameter": 0.338,
+		"g1": 0.757,
+		"g7": 0.381,
+		"weight": 270,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "7c09c3fb-bffc-4b73-a613-d7c437cf3cb6",
+		"displayName": "HORNADY 338 CAL 285 GR. ELD Match",
+		"boreDiameter": 0.338,
+		"g1": 0.829,
+		"g7": 0.417,
+		"weight": 285,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "ac8e8c9b-2178-4eeb-ad80-cbed09bf8c56",
+		"displayName": "HORNADY 338 CAL 300 GR A-TIP",
+		"boreDiameter": 0.338,
+		"g1": 0.863,
+		"g7": 0.435,
+		"weight": 300,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "bfcddf7b-cae6-4f67-9fd8-eb79db76111e",
+		"displayName": "HORNADY 348 CAL 200 GR. FTX",
+		"boreDiameter": 0.348,
+		"g1": 0.32,
+		"g7": 0,
+		"weight": 200,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "66affb88-38c6-46ea-ac1a-9aa939a3587d",
+		"displayName": "HORNADY 348 CAL 200 GR. InterLock FP",
+		"boreDiameter": 0.348,
+		"g1": 0.24,
+		"g7": 0,
+		"weight": 200,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "96868888-c9d6-4dd3-8481-9a12f7b1a4a7",
+		"displayName": "HORNADY 35 CAL 165 GR. FTX",
+		"boreDiameter": 0.355,
+		"g1": 0.25,
+		"g7": 0,
+		"weight": 165,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "53e1f3d7-3a95-4102-baf8-c2aaac511a53",
+		"displayName": "HORNADY 35 CAL 170 GR. InterLock SP",
+		"boreDiameter": 0.355,
+		"g1": 0.215,
+		"g7": 0,
+		"weight": 170,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "f1d7a7a1-a052-498b-b37b-87be0d950d96",
+		"displayName": "HORNADY 35 CAL 170 GR. SP",
+		"boreDiameter": 0.355,
+		"g1": 0.215,
+		"g7": 0,
+		"weight": 170,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "e9378e3b-9bf2-46ed-ab49-c1149fd18049",
+		"displayName": "HORNADY 38 CAL 140 GR. FTX",
+		"boreDiameter": 0.357,
+		"g1": 0.16,
+		"g7": 0,
+		"weight": 140,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "e57a2136-3630-49fe-b3b3-b803e964c66a",
+		"displayName": "HORNADY 35 CAL 200 GR. FTX",
+		"boreDiameter": 0.358,
+		"g1": 0.3,
+		"g7": 0,
+		"weight": 200,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "157ff066-aa6b-449b-b867-d5e3ecbb40b6",
+		"displayName": "HORNADY 35 CAL 200 GR. InterLock RN",
+		"boreDiameter": 0.358,
+		"g1": 0.19,
+		"g7": 0,
+		"weight": 200,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "fca4a5b5-ee2e-4c19-8c0d-de345eedaffa",
+		"displayName": "HORNADY 35 CAL 200 GR. InterLock SP",
+		"boreDiameter": 0.358,
+		"g1": 0.28,
+		"g7": 0,
+		"weight": 200,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "4cf2221f-eef9-4555-9a18-787ad15b0ef2",
+		"displayName": "HORNADY 35 CAL 250 GR. InterLock SP-RP",
+		"boreDiameter": 0.358,
+		"g1": 0.37,
+		"g7": 0,
+		"weight": 250,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "f1df0708-1aee-48ff-8ffe-5f1c1867fa0c",
+		"displayName": "HORNADY 38 CAL 158 GR. LRN",
+		"boreDiameter": 0.358,
+		"g1": 0.15,
+		"g7": 0,
+		"weight": 158,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "0d7fe688-734f-4e1a-8ac4-2737aba50122",
+		"displayName": "HORNADY 9.3mm 250 GR. GMX",
+		"boreDiameter": 0.366,
+		"g1": 0.36,
+		"g7": 0,
+		"weight": 250,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "21a2e238-d47f-4f33-ac0f-56f5b228413d",
+		"displayName": "HORNADY 9.3mm 286 GR. InterLock SP-RP",
+		"boreDiameter": 0.366,
+		"g1": 0.4,
+		"g7": 0,
+		"weight": 286,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "1a9c01e7-1db8-4ac0-8216-5a142756e780",
+		"displayName": "HORNADY 9.3mm 300 GR. DGS",
+		"boreDiameter": 0.366,
+		"g1": 0.28,
+		"g7": 0,
+		"weight": 300,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "d4bfecf6-d77a-48f8-8fc6-9a0c4ca29e6b",
+		"displayName": "HORNADY 375 CAL 250 GR. CX",
+		"boreDiameter": 0.375,
+		"g1": 0.403,
+		"g7": 0.203,
+		"weight": 250,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "33712d60-5f65-4c70-92de-b50e599b98d8",
+		"displayName": "HORNADY 375 CAL 250 GR. GMX",
+		"boreDiameter": 0.375,
+		"g1": 0.43,
+		"g7": 0,
+		"weight": 250,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "86a608dd-e3ca-4892-afb7-f05d079a78fb",
+		"displayName": "HORNADY 375 CAL 270 GR. InterLock SP-RP",
+		"boreDiameter": 0.375,
+		"g1": 0.38,
+		"g7": 0,
+		"weight": 270,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "4aca2e61-fb74-4a87-a16f-35fd292e3882",
+		"displayName": "HORNADY 375 CAL 300 GR. DGS",
+		"boreDiameter": 0.375,
+		"g1": 0.27,
+		"g7": 0,
+		"weight": 300,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "36301d29-0731-41e4-a88d-c40926a346a6",
+		"displayName": "HORNADY 375 CAL 300 GR. DGX",
+		"boreDiameter": 0.375,
+		"g1": 0.27,
+		"g7": 0,
+		"weight": 300,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "89810daa-6916-44c2-b5a0-ee518308d333",
+		"displayName": "HORNADY 375 CAL 390 GR. A-TIP",
+		"boreDiameter": 0.375,
+		"g1": 0.987,
+		"g7": 0.497,
+		"weight": 390,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "0f174143-71cd-4f07-ad7c-d9b0a5ba42b4",
+		"displayName": "HORNADY 400 CAL 400 GR. DGS",
+		"boreDiameter": 0.41,
+		"g1": 0.32,
+		"g7": 0,
+		"weight": 400,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "d9a74917-6ca7-478c-b2a1-b0bbc2352ae7",
+		"displayName": "HORNADY 400 CAL 400 GR. DGX",
+		"boreDiameter": 0.41,
+		"g1": 0.32,
+		"g7": 0,
+		"weight": 400,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "72880d89-83d2-4637-b9fa-797c08805ea0",
+		"displayName": "HORNADY 41 CAL 190 GR. FTX",
+		"boreDiameter": 0.41,
+		"g1": 0.16,
+		"g7": 0,
+		"weight": 190,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "c052431f-7a04-453b-84c3-16b7a58eb5f4",
+		"displayName": "HORNADY 405 CAL 300 GR. InterLock SP",
+		"boreDiameter": 0.411,
+		"g1": 0.25,
+		"g7": 0,
+		"weight": 300,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "125a731e-c7d0-4ef3-a95e-e3780cbc4e2b",
+		"displayName": "HORNADY 416 CAL 400 GR. DGS",
+		"boreDiameter": 0.416,
+		"g1": 0.31,
+		"g7": 0,
+		"weight": 400,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "4e1175f1-93fe-4c13-b9ac-c5dc9f4be391",
+		"displayName": "HORNADY 416 CAL 400 GR. DGX",
+		"boreDiameter": 0.416,
+		"g1": 0.31,
+		"g7": 0,
+		"weight": 400,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "9e2dbd3e-e17f-432b-91a3-35e9ffd52f8f",
+		"displayName": "HORNADY 416 CAL 500 GR A-TIP",
+		"boreDiameter": 0.416,
+		"g1": 0.976,
+		"g7": 0.492,
+		"weight": 500,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "f722b701-e20b-4e64-bfc1-138d6b271f73",
+		"displayName": "HORNADY 423 CAL 400 GR. DGS",
+		"boreDiameter": 0.423,
+		"g1": 0.31,
+		"g7": 0,
+		"weight": 400,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "c82aa2da-7557-4cc2-b0d0-f618d7a98487",
+		"displayName": "HORNADY 423 CAL 400 GR. DGX",
+		"boreDiameter": 0.423,
+		"g1": 0.31,
+		"g7": 0,
+		"weight": 400,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "bb14167c-9e2e-4c8c-aba5-f96dfba99e4f",
+		"displayName": "HORNADY 44 CAL 225 GR. FTX",
+		"boreDiameter": 0.43,
+		"g1": 0.15,
+		"g7": 0,
+		"weight": 225,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "35038d25-ec99-4da1-b74f-faae606c4863",
+		"displayName": "HORNADY 44 CAL 265 GR. FTX ",
+		"boreDiameter": 0.43,
+		"g1": 0.22,
+		"g7": 0,
+		"weight": 265,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "d1be834e-8484-498e-88de-8eec30329e43",
+		"displayName": "HORNADY 44 CAL 265 GR. InterLock FP",
+		"boreDiameter": 0.43,
+		"g1": 0.18,
+		"g7": 0,
+		"weight": 265,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "e4e8f65a-552f-457b-9fba-54089eb7cabb",
+		"displayName": "HORNADY 45 CAL 280 GR BOREDRIVER ELD-X",
+		"boreDiameter": 0.45,
+		"g1": 0.338,
+		"g7": 0,
+		"weight": 280,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "f0ceb028-ce75-47b2-a42c-347d71ccd5b2",
+		"displayName": "HORNADY 45 CAL 200 GR. FMJ-C/T",
+		"boreDiameter": 0.452,
+		"g1": 0.11,
+		"g7": 0,
+		"weight": 200,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "069bf0fd-1254-4831-b912-e9bda9a7fcab",
+		"displayName": "HORNADY 45 CAL 200 GR. FTX ",
+		"boreDiameter": 0.452,
+		"g1": 0.14,
+		"g7": 0,
+		"weight": 200,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "50004716-db08-4bf9-ac81-893ce83be63d",
+		"displayName": "HORNADY 45 CAL 225 GR. FTX ",
+		"boreDiameter": 0.452,
+		"g1": 0.14,
+		"g7": 0,
+		"weight": 225,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "0ce80731-a010-40ae-892b-de38979c8be9",
+		"displayName": "HORNADY 45 CAL 230 GR. FMJ-RN",
+		"boreDiameter": 0.452,
+		"g1": 0.18,
+		"g7": 0,
+		"weight": 230,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "34341a70-e393-440c-b3ee-b4e30c1da6e8",
+		"displayName": "HORNADY 45 CAL 245 GR. InterLock SP",
+		"boreDiameter": 0.452,
+		"g1": 0.165,
+		"g7": 0,
+		"weight": 245,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "3d40d131-860f-4732-995b-1ee00f499e00",
+		"displayName": "HORNADY 45 CAL 250 GR. FTX ",
+		"boreDiameter": 0.452,
+		"g1": 0.21,
+		"g7": 0,
+		"weight": 250,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "b32b0740-0015-4fce-ad4c-4a7fac403173",
+		"displayName": "HORNADY 45 CAL 395 GR SUB-X",
+		"boreDiameter": 0.452,
+		"g1": 0.3,
+		"g7": 0,
+		"weight": 395,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "8b85104f-4b66-4fe4-b289-1d85b6c37c73",
+		"displayName": "HORNADY 45 CAL 250 GR. MonoFlex",
+		"boreDiameter": 0.458,
+		"g1": 0.17,
+		"g7": 0,
+		"weight": 250,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "bee4ac48-7a88-46e7-945e-17c64b6fb024",
+		"displayName": "HORNADY 45 CAL 300 GR. HP",
+		"boreDiameter": 0.458,
+		"g1": 0.19,
+		"g7": 0,
+		"weight": 300,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "cbbc1073-079e-4510-b2f1-9f0c12b24933",
+		"displayName": "HORNADY 45 CAL 325 GR. FTX",
+		"boreDiameter": 0.458,
+		"g1": 0.23,
+		"g7": 0,
+		"weight": 325,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "9d7c2bb7-82c0-4eb6-a7af-7087d15b0fea",
+		"displayName": "HORNADY 45 CAL 350 GR. InterLock FP",
+		"boreDiameter": 0.458,
+		"g1": 0.19,
+		"g7": 0,
+		"weight": 350,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "264a0ca4-fa7d-445e-af9c-a4819e5f53c1",
+		"displayName": "HORNADY 45 CAL 350 GR. InterLock RN",
+		"boreDiameter": 0.458,
+		"g1": 0.18,
+		"g7": 0,
+		"weight": 350,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "26af0e20-bc5d-41a4-917b-7946048da0c4",
+		"displayName": "HORNADY 45 CAL 410 GR. SUB-X",
+		"boreDiameter": 0.458,
+		"g1": 0.285,
+		"g7": 0,
+		"weight": 410,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "a23e90fb-ea32-4560-aadb-36e4ca1e3b11",
+		"displayName": "HORNADY 45 CAL 480 GR. DGS ",
+		"boreDiameter": 0.458,
+		"g1": 0.28,
+		"g7": 0,
+		"weight": 480,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "fcf8c98e-7561-4dc0-9b4f-388ff5738eab",
+		"displayName": "HORNADY 45 CAL 480 GR. DGX ",
+		"boreDiameter": 0.458,
+		"g1": 0.28,
+		"g7": 0,
+		"weight": 480,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "e9ba51db-1810-4e94-a580-63f5643e7e53",
+		"displayName": "HORNADY 45 CAL 500 GR. DGS",
+		"boreDiameter": 0.458,
+		"g1": 0.29,
+		"g7": 0,
+		"weight": 500,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "d3f8ac97-3c73-4b0c-9d83-ce9f9c51771f",
+		"displayName": "HORNADY 45 CAL 500 GR. DGX",
+		"boreDiameter": 0.458,
+		"g1": 0.29,
+		"g7": 0,
+		"weight": 500,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "0ec82bbe-d865-4f95-bce3-305f02f8321d",
+		"displayName": "HORNADY 470 CAL 500 GR. DGS",
+		"boreDiameter": 0.474,
+		"g1": 0.29,
+		"g7": 0,
+		"weight": 500,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "da951b37-cbe7-46e6-a477-d6ecfb98a1c3",
+		"displayName": "HORNADY 470 CAL 500 GR. DGX",
+		"boreDiameter": 0.474,
+		"g1": 0.29,
+		"g7": 0,
+		"weight": 500,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "933d201f-9ebf-4b8c-8147-d67f7dac5279",
+		"displayName": "HORNADY 50 CAL 290 GR Bore Driver FTX",
+		"boreDiameter": 0.499,
+		"g1": 0.166,
+		"g7": 0,
+		"weight": 290,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "ac9038bc-ae0a-49ce-92fb-15337756ea66",
+		"displayName": "HORNADY 50 CAL 340 GR Bore Driver ELD-X",
+		"boreDiameter": 0.499,
+		"g1": 0.315,
+		"g7": 0,
+		"weight": 340,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "b31afbe1-d24f-4c7f-9555-2aace49f21d3",
+		"displayName": "HORNADY 50 CAL 525 GR. DGS ",
+		"boreDiameter": 0.505,
+		"g1": 0.27,
+		"g7": 0,
+		"weight": 525,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "866c08f3-e23a-4652-b866-7f485943fa1b",
+		"displayName": "HORNADY 50 CAL 525 GR. DGX ",
+		"boreDiameter": 0.505,
+		"g1": 0.27,
+		"g7": 0,
+		"weight": 525,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "99b7659a-d897-4555-b601-b5ff153530cd",
+		"displayName": "HORNADY 50 CAL 500 GR. FP",
+		"boreDiameter": 0.51,
+		"g1": 0.18,
+		"g7": 0,
+		"weight": 500,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "28bb19f7-a7ad-4b7a-9765-522b38eca510",
+		"displayName": "HORNADY 50 CAL 570 GR. DGS",
+		"boreDiameter": 0.51,
+		"g1": 0.29,
+		"g7": 0,
+		"weight": 570,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "59bb2117-3d9f-42f9-90d8-b3206c01c390",
+		"displayName": "HORNADY 50 CAL 570 GR. DGX",
+		"boreDiameter": 0.51,
+		"g1": 0.29,
+		"g7": 0,
+		"weight": 570,
+		"muzzleVelocity": null,
+		"sku": null
+	},
+	{
+		"id": "8fc89a7a-81f5-4a68-9a34-3e41e73c781b",
+		"displayName": "HORNADY 50 CAL 750 GR. A-MAX",
+		"boreDiameter": 0.51,
+		"g1": 1.05,
+		"g7": 0.45,
+		"weight": 750,
+		"muzzleVelocity": null,
+		"sku": null
+	}
+]

@@ -1,0 +1,225 @@
+<select class="form-control custom-select" id="factoryCaliber"
+    data-url="https://www.federalpremium.com/on/demandware.store/Sites-VistaFederal-Site/default/BallisticCalculator-BulletStyles"
+    name="dwfrm_calculator_factoryCaliber">
+
+    <option id="Please Select Caliber" value="">Please Select Caliber</option>
+
+    <option id="17 Hornet" value="17 Hornet">17 Hornet</option>
+
+    <option id="204 Ruger" value="204 Ruger">204 Ruger</option>
+
+    <option id="22 Hornet" value="22 Hornet">22 Hornet</option>
+
+    <option id="22-250 Rem" value="22-250 Rem">22-250 Rem</option>
+
+    <option id="223 Rem" value="223 Rem">223 Rem</option>
+
+    <option id="224 Valkyrie" value="224 Valkyrie">224 Valkyrie</option>
+
+    <option id="243 Win" value="243 Win">243 Win</option>
+
+    <option id="257 Roberts +P" value="257 Roberts +P">257 Roberts +P</option>
+
+    <option id="25-06 Rem" value="25-06 Rem">25-06 Rem</option>
+
+    <option id="257 Weatherby Magnum" value="257 Weatherby Magnum">257 Weatherby Magnum</option>
+
+    <option id="264 Win" value="264 Win">264 Win</option>
+
+    <option id="26 Nosler" value="26 Nosler">26 Nosler</option>
+
+    <option id="270 Win" value="270 Win">270 Win</option>
+
+    <option id="280 Ack Imp" value="280 Ack Imp">280 Ack Imp</option>
+
+    <option id="280 Ackley Improved" value="280 Ackley Improved">280 Ackley Improved</option>
+
+    <option id="280 Rem" value="280 Rem">280 Rem</option>
+
+    <option id="284 Win" value="284 Win">284 Win</option>
+
+    <option id="30 Carbine" value="30 Carbine">30 Carbine</option>
+
+    <option id="300 Blackout" value="300 Blackout">300 Blackout</option>
+
+    <option id="30-06 Sprg" value="30-06 Sprg">30-06 Sprg</option>
+
+    <option id="300 PRC" value="300 PRC">300 PRC</option>
+
+    <option id="300 Savage" value="300 Savage">300 Savage</option>
+
+    <option id="300 Win Mag" value="300 Win Mag">300 Win Mag</option>
+
+    <option id="300 WSM" value="300 WSM">300 WSM</option>
+
+    <option id="30-06 Springfield" value="30-06 Springfield">30-06 Springfield</option>
+
+    <option id="303 British" value="303 British">303 British</option>
+
+    <option id="30-30 Win" value="30-30 Win">30-30 Win</option>
+
+    <option id="308 Win" value="308 Win">308 Win</option>
+
+    <option id="32 Win Special" value="32 Win Special">32 Win Special</option>
+
+    <option id="338 Federal" value="338 Federal">338 Federal</option>
+
+    <option id="35 Rem" value="35 Rem">35 Rem</option>
+
+    <option id="35 Whelen" value="35 Whelen">35 Whelen</option>
+
+    <option id="350 Legend" value="350 Legend">350 Legend</option>
+
+    <option id="360 Buckhammer" value="360 Buckhammer">360 Buckhammer</option>
+
+    <option id="375 H&amp;H Magnum" value="375 H&amp;H Magnum">375 H&amp;H Magnum</option>
+
+    <option id="400 Legend" value="400 Legend">400 Legend</option>
+
+    <option id="416 Rem Magnum" value="416 Rem Magnum">416 Rem Magnum</option>
+
+    <option id="416 Rigby" value="416 Rigby">416 Rigby</option>
+
+    <option id="444 Marlin" value="444 Marlin">444 Marlin</option>
+
+    <option id="450 Bushmaster" value="450 Bushmaster">450 Bushmaster</option>
+
+    <option id="45-70 Government" value="45-70 Government">45-70 Government</option>
+
+    <option id="458 Lott" value="458 Lott">458 Lott</option>
+
+    <option id="458 Win Magnum" value="458 Win Magnum">458 Win Magnum</option>
+
+    <option id="470 Nitro Express" value="470 Nitro Express">470 Nitro Express</option>
+
+    <option id="500 Nitro Express" value="500 Nitro Express">500 Nitro Express</option>
+
+    <option id="6.5 Creedmoor" value="6.5 Creedmoor">6.5 Creedmoor</option>
+
+    <option id="6.5 Grendel" value="6.5 Grendel">6.5 Grendel</option>
+
+    <option id="6.5 PRC" value="6.5 PRC">6.5 PRC</option>
+
+    <option id="6.5-284 Norma" value="6.5-284 Norma">6.5-284 Norma</option>
+
+    <option id="6.5-300 WBY Mag" value="6.5-300 WBY Mag">6.5-300 WBY Mag</option>
+
+    <option id="6.8 Rem SPC" value="6.8 Rem SPC">6.8 Rem SPC</option>
+
+    <option id="6mm Creedmoor" value="6mm Creedmoor">6mm Creedmoor</option>
+
+    <option id="7.62x51mm NATO" value="7.62x51mm NATO">7.62x51mm NATO</option>
+
+    <option id="7mm Backcountry" value="7mm Backcountry">7mm Backcountry</option>
+
+    <option id="7mm Mauser" value="7mm Mauser">7mm Mauser</option>
+
+    <option id="7MM PRC" value="7MM PRC">7MM PRC</option>
+
+    <option id="7mm-08 Rem" value="7mm-08 Rem">7mm-08 Rem</option>
+
+    <option id="8mm Mauser" value="8mm Mauser">8mm Mauser</option>
+
+    <option id="9.3x74R" value="9.3x74R">9.3x74R</option>
+
+    <option id="10mm Auto" value="10mm Auto">10mm Auto</option>
+
+    <option id="25 Auto" value="25 Auto">25 Auto</option>
+
+    <option id="30 Super Carry" value="30 Super Carry">30 Super Carry</option>
+
+    <option id="32 Auto" value="32 Auto">32 Auto</option>
+
+    <option id="32 H&amp;R Magnum" value="32 H&amp;R Magnum">32 H&amp;R Magnum</option>
+
+    <option id="327 Federal Magnum" value="327 Federal Magnum">327 Federal Magnum</option>
+
+    <option id="357 Magnum" value="357 Magnum">357 Magnum</option>
+
+    <option id="357 Sig" value="357 Sig">357 Sig</option>
+
+    <option id="38 Special" value="38 Special">38 Special</option>
+
+    <option id="38 Special +P" value="38 Special +P">38 Special +P</option>
+
+    <option id="38 Super +P" value="38 Super +P">38 Super +P</option>
+
+    <option id="380 Auto" value="380 Auto">380 Auto</option>
+
+    <option id="40 S&amp;W" value="40 S&amp;W">40 S&amp;W</option>
+
+    <option id="41 Rem Magnum" value="41 Rem Magnum">41 Rem Magnum</option>
+
+    <option id="44 Rem Magnum" value="44 Rem Magnum">44 Rem Magnum</option>
+
+    <option id="44 Special" value="44 Special">44 Special</option>
+
+    <option id="45 Auto" value="45 Auto">45 Auto</option>
+
+    <option id="45 Auto +P" value="45 Auto +P">45 Auto +P</option>
+
+    <option id="45 Colt" value="45 Colt">45 Colt</option>
+
+    <option id="454 Casull" value="454 Casull">454 Casull</option>
+
+    <option id="460 S&amp;W" value="460 S&amp;W">460 S&amp;W</option>
+
+    <option id="5.7x28mm" value="5.7x28mm">5.7x28mm</option>
+
+    <option id="50 Action Express" value="50 Action Express">50 Action Express</option>
+
+    <option id="500 S&amp;W" value="500 S&amp;W">500 S&amp;W</option>
+
+    <option id="9mm Luger" value="9mm Luger">9mm Luger</option>
+
+    <option id="9mm Luger +P" value="9mm Luger +P">9mm Luger +P</option>
+
+    <option id="9mm NATO" value="9mm NATO">9mm NATO</option>
+
+    <option id="12 Gauge" value="12 Gauge">12 Gauge</option>
+
+    <option id="16 Gauge" value="16 Gauge">16 Gauge</option>
+
+    <option id="20 Gauge" value="20 Gauge">20 Gauge</option>
+
+    <option id="410 Bore" value="410 Bore">410 Bore</option>
+
+    <option id="17 HMR" value="17 HMR">17 HMR</option>
+
+    <option id="22 LR" value="22 LR">22 LR</option>
+
+    <option id="22 WMR" value="22 WMR">22 WMR</option>
+
+    <option id="7mm Rem Mag" value="7mm Rem Mag">7mm Rem Mag</option>
+
+    <option id=".308" value=".308">.308</option>
+
+    <option id="270 WSM" value="270 WSM">270 WSM</option>
+
+    <option id=".264" value=".264">.264</option>
+
+    <option id=".277" value=".277">.277</option>
+
+    <option id="7.62x39" value="7.62x39">7.62x39</option>
+
+    <option id="222 Rem" value="222 Rem">222 Rem</option>
+
+    <option id="338 Lapua Mag" value="338 Lapua Mag">338 Lapua Mag</option>
+
+    <option id="10 Gauge" value="10 Gauge">10 Gauge</option>
+
+    <option id="6.5x55 Swedish" value="6.5x55 Swedish">6.5x55 Swedish</option>
+
+    <option id="370 Sako Mag" value="370 Sako Mag">370 Sako Mag</option>
+
+    <option id="44 S&amp;W Spl" value="44 S&amp;W Spl">44 S&amp;W Spl</option>
+
+    <option id="9.3x62" value="9.3x62">9.3x62</option>
+
+    <option id="338 Win Mag" value="338 Win Mag">338 Win Mag</option>
+
+    <option id="28 Nosler" value="28 Nosler">28 Nosler</option>
+
+    <option id=".284" value=".284">.284</option>
+
+</select>

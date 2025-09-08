@@ -1,0 +1,685 @@
+{
+	"tbody": {
+		"@class": "row-hover",
+		"tr": [
+			{
+				"@class": "row-2 even",
+				"@style": "height: 71px;",
+				"td": [
+					{ "@class": "column-1", "$": "Ammo Name" },
+					{ "@class": "column-2", "$": "Barrel Length" },
+					{ "@class": "column-3", "$": "Muzzle" },
+					{ "@class": "column-4", "$": "Velocity, fps 50 yds." },
+					{ "@class": "column-5", "$": "Velocity, fps 75 yds." },
+					{ "@class": "column-6", "$": "Velocity, fps 100 yds." },
+					{ "@class": "column-7" },
+					{ "@class": "column-8" },
+					{ "@class": "column-9", "$": "Muzzle" },
+					{ "@class": "column-10", "$": "50 yds." },
+					{ "@class": "column-11", "$": "75 yds." },
+					{ "@class": "column-12", "$": "100 yds." },
+					{ "@class": "column-13" },
+					{ "@class": "column-14" },
+					{ "@class": "column-15", "$": "Muzzle " },
+					{ "@class": "column-16", "$": "50 yds." },
+					{ "@class": "column-17", "$": "75 yds." },
+					{ "@class": "column-18", "$": "100 yds." },
+					{ "@class": "column-19" },
+					{ "@class": "column-20" },
+					{ "@class": "column-21", "$": "(G1)" },
+					{ "@class": "column-22", "$": "(G7)" },
+					{ "@class": "column-23", "$": "Sect. Density" },
+					{ "@class": "column-24" }
+				]
+			},
+			{
+				"@class": "row-3 odd",
+				"@style": "height: 89px;",
+				"td": [
+					{
+						"@class": "column-1",
+						"a": {
+							"@href": "https://www.ammunitiontogo.com/product_info.php/pName/5000rds-22-lr-cci-mini-mag-40gr-cprn-ammo",
+							"$": "CCI\\\\n                Mini Mag - 40 Grain CPRN"
+						}
+					},
+					{ "@class": "column-2", "$": "24" },
+					{ "@class": "column-3", "$": "1235" },
+					{ "@class": "column-4", "$": "1092" },
+					{ "@class": "column-5", "$": "1040" },
+					{ "@class": "column-6", "$": "998" },
+					{ "@class": "column-7" },
+					{ "@class": "column-8" },
+					{ "@class": "column-9", "$": "135" },
+					{ "@class": "column-10", "$": "106" },
+					{ "@class": "column-11", "$": "96" },
+					{ "@class": "column-12", "$": "88" },
+					{ "@class": "column-13" },
+					{ "@class": "column-14" },
+					{ "@class": "column-15", "$": "-" },
+					{ "@class": "column-16", "$": "1.3" },
+					{ "@class": "column-17", "$": "0" },
+					{ "@class": "column-18", "$": "-3.3" },
+					{ "@class": "column-19" },
+					{ "@class": "column-20" },
+					{ "@class": "column-21", "$": "0.134" },
+					{ "@class": "column-22", "$": "0.079" },
+					{ "@class": "column-23", "$": "0.115" },
+					{ "@class": "column-24" }
+				]
+			},
+			{
+				"@class": "row-4 even",
+				"@style": "height: 89px;",
+				"td": [
+					{
+						"@class": "column-1",
+						"a": {
+							"@href": "https://www.ammunitiontogo.com/product_info.php/pName/5000rds-22-lr-remington-22-thunderbolt-40gr-lrn-ammo",
+							"$": "Remington\\\\n                Thunderbolt - 40 Gr. LRN"
+						}
+					},
+					{ "@class": "column-2", "$": "24" },
+					{ "@class": "column-3", "$": "1255" },
+					{ "@class": "column-4", "$": "1116" },
+					{ "@class": "column-5", "$": "1064" },
+					{ "@class": "column-6", "$": "1020" },
+					{ "@class": "column-7" },
+					{ "@class": "column-8" },
+					{ "@class": "column-9", "$": "140" },
+					{ "@class": "column-10", "$": "111" },
+					{ "@class": "column-11", "$": "100" },
+					{ "@class": "column-12", "$": "93" },
+					{ "@class": "column-13" },
+					{ "@class": "column-14" },
+					{ "@class": "column-15", "$": "-" },
+					{ "@class": "column-16", "$": "1.2" },
+					{ "@class": "column-17", "$": "0" },
+					{ "@class": "column-18", "$": "-3.09" },
+					{ "@class": "column-19" },
+					{ "@class": "column-20" },
+					{ "@class": "column-21", "$": "0.143" },
+					{ "@class": "column-22", "$": "0.088" },
+					{ "@class": "column-23", "$": "0.115" },
+					{ "@class": "column-24" }
+				]
+			},
+			{
+				"@class": "row-5 odd",
+				"@style": "height: 53px;",
+				"td": [
+					{
+						"@class": "column-1",
+						"a": {
+							"@href": "https://www.ammunitiontogo.com/product_info.php/pName/5000rds-22-lr-cci-mini-mag-36gr-cphp-ammo",
+							"$": "CCI\\\\n                - 36 Gr. CPHP"
+						}
+					},
+					{ "@class": "column-2", "$": "24" },
+					{ "@class": "column-3", "$": "1260" },
+					{ "@class": "column-4", "$": "1104" },
+					{ "@class": "column-5", "$": "1048" },
+					{ "@class": "column-6", "$": "1003" },
+					{ "@class": "column-7" },
+					{ "@class": "column-8" },
+					{ "@class": "column-9", "$": "127" },
+					{ "@class": "column-10", "$": "97" },
+					{ "@class": "column-11", "$": "88" },
+					{ "@class": "column-12", "$": "80" },
+					{ "@class": "column-13" },
+					{ "@class": "column-14" },
+					{ "@class": "column-15", "$": "-" },
+					{ "@class": "column-16", "$": "1.2" },
+					{ "@class": "column-17", "$": "0" },
+					{ "@class": "column-18", "$": "-3.2" },
+					{ "@class": "column-19" },
+					{ "@class": "column-20" },
+					{ "@class": "column-21", "$": "0.129" },
+					{ "@class": "column-22", "$": "0.077" },
+					{ "@class": "column-23", "$": "0.103" },
+					{ "@class": "column-24" }
+				]
+			},
+			{
+				"@class": "row-6 even",
+				"@style": "height: 89px;",
+				"td": [
+					{
+						"@class": "column-1",
+						"a": {
+							"@href": "https://www.ammunitiontogo.com/product_info.php/pName/5000rds-22-lr-cci-velocitor-40gr-cphp-ammo",
+							"$": "CCI\\\\n                Velocitor - 40 Gr. CPHP"
+						}
+					},
+					{ "@class": "column-2", "$": "24" },
+					{ "@class": "column-3", "$": "1435" },
+					{ "@class": "column-4", "$": "1230" },
+					{ "@class": "column-5", "$": "1149" },
+					{ "@class": "column-6", "$": "1084" },
+					{ "@class": "column-7" },
+					{ "@class": "column-8" },
+					{ "@class": "column-9", "$": "183" },
+					{ "@class": "column-10", "$": "134" },
+					{ "@class": "column-11", "$": "117" },
+					{ "@class": "column-12", "$": "104" },
+					{ "@class": "column-13" },
+					{ "@class": "column-14" },
+					{ "@class": "column-15", "$": "-" },
+					{ "@class": "column-16", "$": "0.9" },
+					{ "@class": "column-17", "$": "0" },
+					{ "@class": "column-18", "$": "-2.5" },
+					{ "@class": "column-19" },
+					{ "@class": "column-20" },
+					{ "@class": "column-21", "$": "0.128" },
+					{ "@class": "column-22", "$": "0.086" },
+					{ "@class": "column-23", "$": "0.115" },
+					{ "@class": "column-24" }
+				]
+			},
+			{
+				"@class": "row-7 odd",
+				"@style": "height: 71px;",
+				"td": [
+					{
+						"@class": "column-1",
+						"a": {
+							"@href": "https://www.ammunitiontogo.com/product_info.php/pName/5550rds-22-lr-winchester-36gr-cphp-ammo",
+							"$": "Winchester\\\\n                36 Gr. CPHP"
+						}
+					},
+					{ "@class": "column-2", "$": "24" },
+					{ "@class": "column-3", "$": "1280" },
+					{ "@class": "column-4", "$": "1092" },
+					{ "@class": "column-5", "$": "1029" },
+					{ "@class": "column-6", "$": "979" },
+					{ "@class": "column-7" },
+					{ "@class": "column-8" },
+					{ "@class": "column-9", "$": "131" },
+					{ "@class": "column-10", "$": "95" },
+					{ "@class": "column-11", "$": "85" },
+					{ "@class": "column-12", "$": "77" },
+					{ "@class": "column-13" },
+					{ "@class": "column-14" },
+					{ "@class": "column-15", "$": "-" },
+					{ "@class": "column-16", "$": "1.8" },
+					{ "@class": "column-17", "$": "0" },
+					{ "@class": "column-18", "$": "-3.8" },
+					{ "@class": "column-19" },
+					{ "@class": "column-20" },
+					{ "@class": "column-21", "$": "0.105" },
+					{ "@class": "column-22", "$": "0.059" },
+					{ "@class": "column-23", "$": "0.103" },
+					{ "@class": "column-24" }
+				]
+			},
+			{
+				"@class": "row-8 even",
+				"@style": "height: 53px;",
+				"td": [
+					{
+						"@class": "column-1",
+						"a": {
+							"@href": "https://www.ammunitiontogo.com/product_info.php/pName/500rds-22-lr-cci-quiet-40gr-lrn-ammo",
+							"$": "CCI\\\\n                Quiet - 40 Gr. LRN"
+						}
+					},
+					{ "@class": "column-2", "$": "24" },
+					{ "@class": "column-3", "$": "710" },
+					{ "@class": "column-4", "$": "674" },
+					{ "@class": "column-5", "$": "656" },
+					{ "@class": "column-6", "$": "640" },
+					{ "@class": "column-7" },
+					{ "@class": "column-8" },
+					{ "@class": "column-9", "$": "45" },
+					{ "@class": "column-10", "$": "40" },
+					{ "@class": "column-11", "$": "38" },
+					{ "@class": "column-12", "$": "36" },
+					{ "@class": "column-13" },
+					{ "@class": "column-14" },
+					{ "@class": "column-15", "$": "-" },
+					{ "@class": "column-16", "$": "0" },
+					{ "@class": "column-17", "$": "-6.4" },
+					{ "@class": "column-18", "$": "-17.8" },
+					{ "@class": "column-19" },
+					{ "@class": "column-20" },
+					{ "@class": "column-21", "$": "0.123" },
+					{ "@class": "column-22", "$": "0.072" },
+					{ "@class": "column-23", "$": "0.115" },
+					{ "@class": "column-24" }
+				]
+			},
+			{
+				"@class": "row-9 odd",
+				"@style": "height: 89px;",
+				"td": [
+					{
+						"@class": "column-1",
+						"a": {
+							"@href": "https://www.ammunitiontogo.com/product_info.php/pName/6300rds-22-lr-remington-golden-bullet-36gr-hp-ammo",
+							"$": "Remington\\\\n                Golden Bullet - 36 Gr. HP"
+						}
+					},
+					{ "@class": "column-2", "$": "24" },
+					{ "@class": "column-3", "$": "1280" },
+					{ "@class": "column-4", "$": "1117" },
+					{ "@class": "column-5", "$": "1060" },
+					{ "@class": "column-6", "$": "1010" },
+					{ "@class": "column-7" },
+					{ "@class": "column-8" },
+					{ "@class": "column-9", "$": "131" },
+					{ "@class": "column-10", "$": "100" },
+					{ "@class": "column-11", "$": "90" },
+					{ "@class": "column-12", "$": "82" },
+					{ "@class": "column-13" },
+					{ "@class": "column-14" },
+					{ "@class": "column-15", "$": "-" },
+					{ "@class": "column-16", "$": "1.19" },
+					{ "@class": "column-17", "$": "0" },
+					{ "@class": "column-18", "$": "-3.08" },
+					{ "@class": "column-19" },
+					{ "@class": "column-20" },
+					{ "@class": "column-21", "$": "0.127" },
+					{ "@class": "column-22", "$": "0.078" },
+					{ "@class": "column-23", "$": "0.103" },
+					{ "@class": "column-24" }
+				]
+			},
+			{
+				"@class": "row-10 even",
+				"@style": "height: 53px;",
+				"td": [
+					{
+						"@class": "column-1",
+						"a": {
+							"@href": "https://www.ammunitiontogo.com/product_info.php/pName/5000rds-22-lr-cci-standard-velocity-40gr-lrn-ammo",
+							"$": "CCI\\\\n                - 40 Gr. LRN"
+						}
+					},
+					{ "@class": "column-2", "$": "24" },
+					{ "@class": "column-3", "$": "1070" },
+					{ "@class": "column-4", "$": "977" },
+					{ "@class": "column-5", "$": "940" },
+					{ "@class": "column-6", "$": "908" },
+					{ "@class": "column-7" },
+					{ "@class": "column-8" },
+					{ "@class": "column-9", "$": "102" },
+					{ "@class": "column-10", "$": "85" },
+					{ "@class": "column-11", "$": "79" },
+					{ "@class": "column-12", "$": "73" },
+					{ "@class": "column-13" },
+					{ "@class": "column-14" },
+					{ "@class": "column-15", "$": "-" },
+					{ "@class": "column-16", "$": "0" },
+					{ "@class": "column-17", "$": "-2.6" },
+					{ "@class": "column-18", "$": "-7.6" },
+					{ "@class": "column-19" },
+					{ "@class": "column-20" },
+					{ "@class": "column-21", "$": "0.123" },
+					{ "@class": "column-22", "$": "0.056" },
+					{ "@class": "column-23", "$": "0.115" },
+					{ "@class": "column-24" }
+				]
+			},
+			{
+				"@class": "row-11 odd",
+				"@style": "height: 53px;",
+				"td": [
+					{
+						"@class": "column-1",
+						"a": {
+							"@href": "https://www.ammunitiontogo.com/product_info.php/pName/3250rds-22-lr-federal-champion-training-40gr-lrn-ammo",
+							"$": "Federal\\\\n                - 40 Gr. LRN"
+						}
+					},
+					{ "@class": "column-2", "$": "24" },
+					{ "@class": "column-3", "$": "1200" },
+					{ "@class": "column-4", "$": "1075" },
+					{ "@class": "column-5", "$": "1013" },
+					{ "@class": "column-6", "$": "991" },
+					{ "@class": "column-7" },
+					{ "@class": "column-8" },
+					{ "@class": "column-9", "$": "128" },
+					{ "@class": "column-10", "$": "103" },
+					{ "@class": "column-11", "$": "91" },
+					{ "@class": "column-12", "$": "87" },
+					{ "@class": "column-13" },
+					{ "@class": "column-14" },
+					{ "@class": "column-15", "$": "-" },
+					{ "@class": "column-16", "$": "0" },
+					{ "@class": "column-17", "$": "-2" },
+					{ "@class": "column-18", "$": "-6.2" },
+					{ "@class": "column-19" },
+					{ "@class": "column-20" },
+					{ "@class": "column-21", "$": "0.143" },
+					{ "@class": "column-22", "$": "0.08" },
+					{ "@class": "column-23", "$": "0.115" },
+					{ "@class": "column-24" }
+				]
+			},
+			{
+				"@class": "row-12 even",
+				"@style": "height: 71px;",
+				"td": [
+					{
+						"@class": "column-1",
+						"a": {
+							"@href": "https://www.ammunitiontogo.com/product_info.php/pName/5000rds-22-lr-cci-stinger-32gr-cphp-ammo",
+							"$": "CCI\\\\n                Stinger - 32 Gr. CPHP"
+						}
+					},
+					{ "@class": "column-2", "$": "24" },
+					{ "@class": "column-3", "$": "1640" },
+					{ "@class": "column-4", "$": "1292" },
+					{ "@class": "column-5", "$": "1162" },
+					{ "@class": "column-6", "$": "1066" },
+					{ "@class": "column-7" },
+					{ "@class": "column-8" },
+					{ "@class": "column-9", "$": "191" },
+					{ "@class": "column-10", "$": "119" },
+					{ "@class": "column-11", "$": "96" },
+					{ "@class": "column-12", "$": "81" },
+					{ "@class": "column-13" },
+					{ "@class": "column-14" },
+					{ "@class": "column-15", "$": "-" },
+					{ "@class": "column-16", "$": "0.7" },
+					{ "@class": "column-17", "$": "0" },
+					{ "@class": "column-18", "$": "-2.3" },
+					{ "@class": "column-19" },
+					{ "@class": "column-20" },
+					{ "@class": "column-21", "$": "0.085" },
+					{ "@class": "column-22", "$": "0.054" },
+					{ "@class": "column-23", "$": "0.092" },
+					{ "@class": "column-24" }
+				]
+			},
+			{
+				"@class": "row-13 odd",
+				"@style": "height: 71px;",
+				"td": [
+					{
+						"@class": "column-1",
+						"a": {
+							"@href": "https://www.ammunitiontogo.com/product_info.php/pName/5000rds-22-lr-winchester-usa-game-target-36gr-cphp-ammo",
+							"$": "Winchester\\\\n                USA - 36 Gr. CPHP"
+						}
+					},
+					{ "@class": "column-2", "$": "24" },
+					{ "@class": "column-3", "$": "1280" },
+					{ "@class": "column-4", "$": "1092" },
+					{ "@class": "column-5", "$": "1029" },
+					{ "@class": "column-6", "$": "979" },
+					{ "@class": "column-7" },
+					{ "@class": "column-8" },
+					{ "@class": "column-9", "$": "131" },
+					{ "@class": "column-10", "$": "95" },
+					{ "@class": "column-11", "$": "85" },
+					{ "@class": "column-12", "$": "77" },
+					{ "@class": "column-13" },
+					{ "@class": "column-14" },
+					{ "@class": "column-15", "$": "-" },
+					{ "@class": "column-16", "$": "0" },
+					{ "@class": "column-17", "$": "-1.9" },
+					{ "@class": "column-18", "$": "-5.8" },
+					{ "@class": "column-19" },
+					{ "@class": "column-20" },
+					{ "@class": "column-21", "$": "0.105" },
+					{ "@class": "column-22", "$": "0.059" },
+					{ "@class": "column-23", "$": "0.103" },
+					{ "@class": "column-24" }
+				]
+			},
+			{
+				"@class": "row-14 even",
+				"@style": "height: 71px;",
+				"td": [
+					{
+						"@class": "column-1",
+						"a": {
+							"@href": "https://www.ammunitiontogo.com/product_info.php/pName/5000rds-22-lr-winchester-wildcat-40gr-lrn-ammo",
+							"$": "Winchester\\\\n                Wildcat - 40 Gr. LRN"
+						}
+					},
+					{ "@class": "column-2", "$": "24" },
+					{ "@class": "column-3", "$": "1255" },
+					{ "@class": "column-4", "$": "1116" },
+					{ "@class": "column-5", "$": "1064" },
+					{ "@class": "column-6", "$": "1020" },
+					{ "@class": "column-7" },
+					{ "@class": "column-8" },
+					{ "@class": "column-9", "$": "140" },
+					{ "@class": "column-10", "$": "111" },
+					{ "@class": "column-11", "$": "100" },
+					{ "@class": "column-12", "$": "93" },
+					{ "@class": "column-13" },
+					{ "@class": "column-14" },
+					{ "@class": "column-15", "$": "-" },
+					{ "@class": "column-16", "$": "0" },
+					{ "@class": "column-17", "$": "-1.8" },
+					{ "@class": "column-18", "$": "-5.5" },
+					{ "@class": "column-19" },
+					{ "@class": "column-20" },
+					{ "@class": "column-21", "$": "0.143" },
+					{ "@class": "column-22", "$": "0.088" },
+					{ "@class": "column-23", "$": "0.115" },
+					{ "@class": "column-24" }
+				]
+			},
+			{
+				"@class": "row-15 odd",
+				"@style": "height: 89px;",
+				"td": [
+					{
+						"@class": "column-1",
+						"a": {
+							"@href": "https://www.ammunitiontogo.com/product_info.php/pName/5000rds-22-lr-cci-suppressor-45gr-lhp-ammo",
+							"$": "CCI\\\\n                Suppressor - 45 Gr. LHP"
+						}
+					},
+					{ "@class": "column-2", "$": "24" },
+					{ "@class": "column-3", "$": "970" },
+					{ "@class": "column-4", "$": "906" },
+					{ "@class": "column-5", "$": "878" },
+					{ "@class": "column-6", "$": "852" },
+					{ "@class": "column-7" },
+					{ "@class": "column-8" },
+					{ "@class": "column-9", "$": "94" },
+					{ "@class": "column-10", "$": "82" },
+					{ "@class": "column-11", "$": "77" },
+					{ "@class": "column-12", "$": "73" },
+					{ "@class": "column-13" },
+					{ "@class": "column-14" },
+					{ "@class": "column-15", "$": "-" },
+					{ "@class": "column-16", "$": "4.5" },
+					{ "@class": "column-17", "$": "3.7" },
+					{ "@class": "column-18", "$": "0" },
+					{ "@class": "column-19" },
+					{ "@class": "column-20" },
+					{ "@class": "column-21", "$": "0.128" },
+					{ "@class": "column-22", "$": "0.061" },
+					{ "@class": "column-23", "$": "0.129" },
+					{ "@class": "column-24" }
+				]
+			},
+			{
+				"@class": "row-16 even",
+				"@style": "height: 71px;",
+				"td": [
+					{
+						"@class": "column-1",
+						"a": {
+							"@href": "https://www.ammunitiontogo.com/product_info.php/pName/5000rds-22-lr-remington-22-subsonic-38gr-lhp-ammo",
+							"$": "Remington\\\\n                Subsonic - 38 Gr. LHP"
+						}
+					},
+					{ "@class": "column-2", "$": "24" },
+					{ "@class": "column-3", "$": "1050" },
+					{ "@class": "column-4", "$": "966" },
+					{ "@class": "column-5", "$": "932" },
+					{ "@class": "column-6", "$": "903" },
+					{ "@class": "column-7" },
+					{ "@class": "column-8" },
+					{ "@class": "column-9", "$": "93" },
+					{ "@class": "column-10", "$": "79" },
+					{ "@class": "column-11", "$": "73" },
+					{ "@class": "column-12", "$": "69" },
+					{ "@class": "column-13" },
+					{ "@class": "column-14" },
+					{ "@class": "column-15", "$": "-" },
+					{ "@class": "column-16", "$": "1.8" },
+					{ "@class": "column-17", "$": "0" },
+					{ "@class": "column-18", "$": "-4.3" },
+					{ "@class": "column-19" },
+					{ "@class": "column-20" },
+					{ "@class": "column-21", "$": "0.127" },
+					{ "@class": "column-22", "$": "0.057" },
+					{ "@class": "column-23", "$": "0.109" },
+					{ "@class": "column-24" }
+				]
+			},
+			{
+				"@class": "row-17 odd",
+				"@style": "height: 71px;",
+				"td": [
+					{
+						"@class": "column-1",
+						"a": {
+							"@href": "https://www.ammunitiontogo.com/product_info.php/pName/100rds-22-lr-winchester-45gr-cprn-ammo",
+							"$": "Winchester\\\\n                45 Gr. CPRN"
+						}
+					},
+					{ "@class": "column-2", "$": "24" },
+					{ "@class": "column-3", "$": "1090" },
+					{ "@class": "column-4", "$": "1021" },
+					{ "@class": "column-5", "$": "992" },
+					{ "@class": "column-6", "$": "967" },
+					{ "@class": "column-7" },
+					{ "@class": "column-8" },
+					{ "@class": "column-9", "$": "119" },
+					{ "@class": "column-10", "$": "104" },
+					{ "@class": "column-11", "$": "98" },
+					{ "@class": "column-12", "$": "93" },
+					{ "@class": "column-13" },
+					{ "@class": "column-14" },
+					{ "@class": "column-15", "$": "-" },
+					{ "@class": "column-16", "$": "1.56" },
+					{ "@class": "column-17", "$": "0" },
+					{ "@class": "column-18", "$": "-3.7" },
+					{ "@class": "column-19" },
+					{ "@class": "column-20" },
+					{ "@class": "column-21", "$": "0.188" },
+					{ "@class": "column-22", "$": "0.088" },
+					{ "@class": "column-23", "$": "0.129" },
+					{ "@class": "column-24" }
+				]
+			},
+			{
+				"@class": "row-18 even",
+				"@style": "height: 53px;",
+				"td": [
+					{
+						"@class": "column-1",
+						"a": {
+							"@href": "https://www.ammunitiontogo.com/product_info.php/pName/500rds-22-lr-cci-copper-22-21gr-copper-hp-ammo",
+							"$": "CCI\\\\n                Copper - 21 Gr. HP "
+						}
+					},
+					{ "@class": "column-2", "$": "24" },
+					{ "@class": "column-3", "$": "1850" },
+					{ "@class": "column-4", "$": "1153" },
+					{ "@class": "column-5", "$": "989" },
+					{ "@class": "column-6", "$": "890" },
+					{ "@class": "column-7" },
+					{ "@class": "column-8" },
+					{ "@class": "column-9", "$": "160" },
+					{ "@class": "column-10", "$": "62" },
+					{ "@class": "column-11", "$": "46" },
+					{ "@class": "column-12", "$": "37" },
+					{ "@class": "column-13" },
+					{ "@class": "column-14" },
+					{ "@class": "column-15", "$": "-" },
+					{ "@class": "column-16", "$": "2.5" },
+					{ "@class": "column-17", "$": "2.3" },
+					{ "@class": "column-18", "$": "0" },
+					{ "@class": "column-19" },
+					{ "@class": "column-20" },
+					{ "@class": "column-21", "$": "0.042" },
+					{ "@class": "column-22", "$": "0.022" },
+					{ "@class": "column-23", "$": "0.06" },
+					{ "@class": "column-24" }
+				]
+			},
+			{
+				"@class": "row-19 odd",
+				"@style": "height: 71px;",
+				"td": [
+					{
+						"@class": "column-1",
+						"a": {
+							"@href": "https://www.ammunitiontogo.com/product_info.php/pName/50rds-22-lr-aguila-colibri-20gr-lrn-ammo",
+							"$": "Aguila\\\\n                Colibri - 20 Gr. LRN"
+						}
+					},
+					{ "@class": "column-2", "$": "24" },
+					{ "@class": "column-3", "$": "420" },
+					{ "@class": "column-4", "$": "392" },
+					{ "@class": "column-5", "$": "379" },
+					{ "@class": "column-6", "$": "376" },
+					{ "@class": "column-7" },
+					{ "@class": "column-8" },
+					{ "@class": "column-9", "$": "8" },
+					{ "@class": "column-10", "$": "7" },
+					{ "@class": "column-11", "$": "6" },
+					{ "@class": "column-12", "$": "6" },
+					{ "@class": "column-13" },
+					{ "@class": "column-14" },
+					{ "@class": "column-15", "$": "-" },
+					{ "@class": "column-16", "$": "0" },
+					{ "@class": "column-17", "$": "-19.9" },
+					{ "@class": "column-18", "$": "-55" },
+					{ "@class": "column-19" },
+					{ "@class": "column-20" },
+					{ "@class": "column-21", "$": "0.097" },
+					{ "@class": "column-22" },
+					{ "@class": "column-23", "$": "0.57" },
+					{ "@class": "column-24" }
+				]
+			},
+			{
+				"@class": "row-20 even",
+				"@style": "height: 89px;",
+				"td": [
+					{
+						"@class": "column-1",
+						"a": {
+							"@href": "https://www.ammunitiontogo.com/product_info.php/pName/50rds-22-lr-federal-gold-medal-match-40gr-solid-ammo",
+							"$": "Federal\\\\n                Gold Medal - 40 Gr. Match"
+						}
+					},
+					{ "@class": "column-2", "$": "24" },
+					{ "@class": "column-3", "$": "1080" },
+					{ "@class": "column-4", "$": "994" },
+					{ "@class": "column-5", "$": "959" },
+					{ "@class": "column-6", "$": "930" },
+					{ "@class": "column-7" },
+					{ "@class": "column-8" },
+					{ "@class": "column-9", "$": "104" },
+					{ "@class": "column-10", "$": "88" },
+					{ "@class": "column-11", "$": "82" },
+					{ "@class": "column-12", "$": "77" },
+					{ "@class": "column-13" },
+					{ "@class": "column-14" },
+					{ "@class": "column-15", "$": "-" },
+					{ "@class": "column-16", "$": "0" },
+					{ "@class": "column-17", "$": "-2.5" },
+					{ "@class": "column-18", "$": "-7.3" },
+					{ "@class": "column-19" },
+					{ "@class": "column-20" },
+					{ "@class": "column-21", "$": "0.138" },
+					{ "@class": "column-22" },
+					{ "@class": "column-23", "$": "0.115" },
+					{ "@class": "column-24" }
+				]
+			}
+		]
+	}
+}

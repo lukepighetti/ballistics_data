@@ -1,0 +1,147 @@
+<table id="tablepress-196" class="tablepress tablepress-id-196">
+    <thead>
+        <tr class="row-1">
+            <th class="column-1">MAKER</th>
+            <th class="column-2">NAME (If red, click for full HAM review)</th>
+            <th class="column-3">WEIGHT</th>
+            <th class="column-4">HEAD DIA.</th>
+            <th class="column-5">BALLISTIC
+                COEFFICIENT</th>
+            <th class="column-6">SECTION DENSITY</th>
+            <th class="column-7">FORM FACTOR</th>
+            <th class="column-8">MUZZLE VELOCITY</th>
+            <th class="column-9">30 YARD VELOCITY</th>
+        </tr>
+    </thead>
+    <tbody class="row-striping row-hover">
+        <tr class="row-2">
+            <td class="column-1">Benjamin</td>
+            <td class="column-2">Airgun Ammunition</td>
+            <td class="column-3">27.8</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.036</td>
+            <td class="column-6">0.064</td>
+            <td class="column-7">1.77</td>
+            <td class="column-8">753 FPS</td>
+            <td class="column-9">678 FPS</td>
+        </tr>
+        <tr class="row-3">
+            <td class="column-1">Benjamin</td>
+            <td class="column-2">Match Grade Single Die</td>
+            <td class="column-3">27.9</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.049</td>
+            <td class="column-6">0.064</td>
+            <td class="column-7">1.30</td>
+            <td class="column-8">923 FPS</td>
+            <td class="column-9">844 FPS</td>
+        </tr>
+        <tr class="row-4">
+            <td class="column-1">H &amp;N</td>
+            <td class="column-2">Baracuda</td>
+            <td class="column-3">30.86</td>
+            <td class="column-4">6.35</td>
+            <td class="column-5">0.041</td>
+            <td class="column-6">0.071</td>
+            <td class="column-7">1.72</td>
+            <td class="column-8">843 FPS</td>
+            <td class="column-9">768 FPS</td>
+        </tr>
+        <tr class="row-5">
+            <td class="column-1">H &amp;N</td>
+            <td class="column-2">Crow Magnum</td>
+            <td class="column-3">26.23</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.022</td>
+            <td class="column-6">0.060</td>
+            <td class="column-7">2.73</td>
+            <td class="column-8">743 FPS</td>
+            <td class="column-9">626 FPS</td>
+        </tr>
+        <tr class="row-6">
+            <td class="column-1">H &amp;N</td>
+            <td class="column-2">Field Target Trophy</td>
+            <td class="column-3">19.91</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.024</td>
+            <td class="column-6">0.046</td>
+            <td class="column-7">1.90</td>
+            <td class="column-8">834 FPS</td>
+            <td class="column-9">712 FPS</td>
+        </tr>
+        <tr class="row-7">
+            <td class="column-1">H &amp;N</td>
+            <td class="column-2">Silver Point</td>
+            <td class="column-3">24.38</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.019</td>
+            <td class="column-6">0.056</td>
+            <td class="column-7">2.93</td>
+            <td class="column-8">760 FPS</td>
+            <td class="column-9">622 FPS</td>
+        </tr>
+        <tr class="row-8">
+            <td class="column-1">H &amp;N</td>
+            <td class="column-2">Spitzkugel</td>
+            <td class="column-3">24.85</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.021</td>
+            <td class="column-6">0.057</td>
+            <td class="column-7">2.70</td>
+            <td class="column-8">762 FPS</td>
+            <td class="column-9">638 FPS</td>
+        </tr>
+        <tr class="row-9">
+            <td class="column-1">JSB</td>
+            <td class="column-2">
+                <a
+                    href="https://hardairmagazine.com/reviews/jsb-exact-king-25-39-grain-25-caliber-pellet-test-review/"
+                    rel="noopener noreferrer" target="_blank">EXACT King Diabolo</a>
+            </td>
+            <td class="column-3">25.39</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.038</td>
+            <td class="column-6">0.058</td>
+            <td class="column-7">1.53</td>
+            <td class="column-8">771 FPS</td>
+            <td class="column-9">698 FPS</td>
+        </tr>
+        <tr class="row-10">
+            <td class="column-1">JSB</td>
+            <td class="column-2">Exact King Heavy Mk II</td>
+            <td class="column-3">33.95</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.046</td>
+            <td class="column-6">0.078</td>
+            <td class="column-7">1.69</td>
+            <td class="column-8">654 FPS</td>
+            <td class="column-9">603 FPS</td>
+        </tr>
+        <tr class="row-11">
+            <td class="column-1">JSB</td>
+            <td class="column-2">
+                <a
+                    href="https://hardairmagazine.com/reviews/jsb-hades-26-54-grain-25-caliber-pellet-test-review/"
+                    rel="noopener noreferrer" target="_blank">Hades</a>
+            </td>
+            <td class="column-3">26.54</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.026</td>
+            <td class="column-6">0.061</td>
+            <td class="column-7">2.35</td>
+            <td class="column-8">915 FPS</td>
+            <td class="column-9">791 FPS</td>
+        </tr>
+        <tr class="row-12">
+            <td class="column-1">Predator</td>
+            <td class="column-2">GTO Alloy</td>
+            <td class="column-3">16.54</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.022</td>
+            <td class="column-6">0.038</td>
+            <td class="column-7">1.72</td>
+            <td class="column-8">914 FPS</td>
+            <td class="column-9">770 FPS</td>
+        </tr>
+    </tbody>
+</table>

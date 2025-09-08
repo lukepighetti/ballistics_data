@@ -1,0 +1,54 @@
+<table id="tablepress-197" class="tablepress tablepress-id-197">
+    <thead>
+        <tr class="row-1">
+            <th class="column-1">MAKER</th>
+            <th class="column-2">NAME (If red, click for full HAM review)</th>
+            <th class="column-3">WEIGHT</th>
+            <th class="column-4">HEAD DIA.</th>
+            <th class="column-5">BALLISTIC COEFFICIENT</th>
+            <th class="column-6">SECTION DENSITY</th>
+            <th class="column-7">FORM FACTOR</th>
+            <th class="column-8">MUZZLE VELOCITY</th>
+            <th class="column-9">30 YARD VELOCITY</th>
+        </tr>
+    </thead>
+    <tbody class="row-striping row-hover">
+        <tr class="row-2">
+            <td class="column-1">JSB</td>
+            <td class="column-2">EXACT Diabolo</td>
+            <td class="column-3">44.75</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.037</td>
+            <td class="column-6">0.071</td>
+            <td class="column-7">1.92</td>
+            <td class="column-8">865 FPS</td>
+            <td class="column-9">782 FPS</td>
+        </tr>
+        <tr class="row-3">
+            <td class="column-1">JSB</td>
+            <td class="column-2">EXACT Diabolo</td>
+            <td class="column-3">50.15</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.053</td>
+            <td class="column-6">0.080</td>
+            <td class="column-7">1.50</td>
+            <td class="column-8">610 FPS</td>
+            <td class="column-9">569 FPS</td>
+        </tr>
+        <tr class="row-4">
+            <td class="column-1">Predator</td>
+            <td class="column-2">
+                <a
+                    href="https://hardairmagazine.com/reviews/predator-polymag-44-75-grain-30-caliber-pellet-test-review/"
+                    rel="noopener noreferrer" target="_blank">Polymag</a>
+            </td>
+            <td class="column-3">44.75</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.025</td>
+            <td class="column-6">0.071</td>
+            <td class="column-7">2.84</td>
+            <td class="column-8">840 FPS</td>
+            <td class="column-9">724 FPS</td>
+        </tr>
+    </tbody>
+</table>

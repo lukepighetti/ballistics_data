@@ -1,0 +1,208 @@
+<table id="tablepress-463" class="tablepress tablepress-id-463">
+    <thead>
+        <tr class="row-1">
+            <th class="column-1">MAKER</th>
+            <th class="column-2">NAME (If red, click for full HAM review)</th>
+            <th class="column-3">WEIGHT</th>
+            <th class="column-4">HEAD DIAMETER</th>
+            <th class="column-5">BALLISTIC COEFFICIENT</th>
+            <th class="column-6">SECTIONAL DENSITY</th>
+            <th class="column-7">FORM FACTOR</th>
+            <th class="column-8">MUZZLE VELOCITY</th>
+            <th class="column-9">30 YARD VELOCITY</th>
+        </tr>
+    </thead>
+    <tbody class="row-striping row-hover">
+        <tr class="row-2">
+            <td class="column-1">Altaros</td>
+            <td class="column-2">"Ridged" Slugs</td>
+            <td class="column-3">31.0</td>
+            <td class="column-4">.217</td>
+            <td class="column-5">0.121</td>
+            <td class="column-6">0.094</td>
+            <td class="column-7">0.78</td>
+            <td class="column-8">765 FPS</td>
+            <td class="column-9">742 FPS</td>
+        </tr>
+        <tr class="row-3">
+            <td class="column-1">Altaros</td>
+            <td class="column-2">"Smooth" Slugs</td>
+            <td class="column-3">31.0</td>
+            <td class="column-4">.217</td>
+            <td class="column-5">0.119</td>
+            <td class="column-6">0.094</td>
+            <td class="column-7">0.79</td>
+            <td class="column-8">749 FPS</td>
+            <td class="column-9">726 FPS</td>
+        </tr>
+        <tr class="row-4">
+            <td class="column-1">Daystate</td>
+            <td class="column-2">
+                <a
+                    href="https://hardairmagazine.com/reviews/daystate-howler-slugs-review-20-3-grain-22-caliber/"
+                    rel="noopener" target="_blank">Howler</a>
+            </td>
+            <td class="column-3">20.3</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.060</td>
+            <td class="column-6">0.060</td>
+            <td class="column-7">0.99</td>
+            <td class="column-8">887 FPS</td>
+            <td class="column-9">829 FPS</td>
+        </tr>
+        <tr class="row-5">
+            <td class="column-1">FX</td>
+            <td class="column-2">
+                <a
+                    href="https://hardairmagazine.com/reviews/fx-hybrid-slugs-test-review-22-grain-22-caliber/"
+                    rel="noopener" target="_blank">Hybrid Slugs</a>
+            </td>
+            <td class="column-3">22</td>
+            <td class="column-4">0.217</td>
+            <td class="column-5">0.086</td>
+            <td class="column-6">0.077</td>
+            <td class="column-7">0.89</td>
+            <td class="column-8">856 FPS</td>
+            <td class="column-9">803 FPS</td>
+        </tr>
+        <tr class="row-6">
+            <td class="column-1">JSB</td>
+            <td class="column-2">
+                <a
+                    href="https://hardairmagazine.com/reviews/jsb-knock-out-slugs-review-217-cal-25-39-grain/"
+                    rel="noopener" target="_blank">Knock Out</a>
+            </td>
+            <td class="column-3">25.39</td>
+            <td class="column-4">0.217</td>
+            <td class="column-5">0.086</td>
+            <td class="column-6">0.077</td>
+            <td class="column-7">0.89</td>
+            <td class="column-8">827 FPS</td>
+            <td class="column-9">790 FPS</td>
+        </tr>
+        <tr class="row-7">
+            <td class="column-1">H &amp;N</td>
+            <td class="column-2">Slug HP 21 Grain .217</td>
+            <td class="column-3">21</td>
+            <td class="column-4">0.217</td>
+            <td class="column-5">0.070</td>
+            <td class="column-6">0.064</td>
+            <td class="column-7">0.91</td>
+            <td class="column-8">890 FPS</td>
+            <td class="column-9">838 FPS</td>
+        </tr>
+        <tr class="row-8">
+            <td class="column-1">H &amp;N</td>
+            <td class="column-2">Slug HP 23 Grain .217</td>
+            <td class="column-3">23</td>
+            <td class="column-4">0.217</td>
+            <td class="column-5">0.075</td>
+            <td class="column-6">0.070</td>
+            <td class="column-7">0.93</td>
+            <td class="column-8">860 FPS</td>
+            <td class="column-9">815 FPS</td>
+        </tr>
+        <tr class="row-9">
+            <td class="column-1">H &amp;N</td>
+            <td class="column-2">
+                <a href="https://hardairmagazine.com/reviews/hn-slug-hp-review-217-cal-25-grain/"
+                    rel="noopener" target="_blank">Slugs HP 25 Grain .217</a>
+            </td>
+            <td class="column-3">25</td>
+            <td class="column-4">0.217</td>
+            <td class="column-5">0.077</td>
+            <td class="column-6">0.076</td>
+            <td class="column-7">0.99</td>
+            <td class="column-8">833 FPS</td>
+            <td class="column-9">792 FPS</td>
+        </tr>
+        <tr class="row-10">
+            <td class="column-1">H &amp;N</td>
+            <td class="column-2">Slug HP 27 Grain .217</td>
+            <td class="column-3">27</td>
+            <td class="column-4">0.217</td>
+            <td class="column-5">0.085</td>
+            <td class="column-6">0.082</td>
+            <td class="column-7">0.97</td>
+            <td class="column-8">812 FPS</td>
+            <td class="column-9">776 FPS</td>
+        </tr>
+        <tr class="row-11">
+            <td class="column-1">H &amp;N</td>
+            <td class="column-2">Slug HP 30 Grain</td>
+            <td class="column-3">30</td>
+            <td class="column-4">0.217</td>
+            <td class="column-5">0.091</td>
+            <td class="column-6">0.086</td>
+            <td class="column-7">1.06</td>
+            <td class="column-8">783 FPS</td>
+            <td class="column-9">750 FPS</td>
+        </tr>
+        <tr class="row-12">
+            <td class="column-1">NSA</td>
+            <td class="column-2">217-HS-HP-DB 275.325 Slugs</td>
+            <td class="column-3">27.5</td>
+            <td class="column-4">0.217</td>
+            <td class="column-5">0.080</td>
+            <td class="column-6">0.077</td>
+            <td class="column-7">0.96</td>
+            <td class="column-8">791 FPS</td>
+            <td class="column-9">755 FPS</td>
+        </tr>
+        <tr class="row-13">
+            <td class="column-1">NSA</td>
+            <td class="column-2">2165-HS-DB-17.5</td>
+            <td class="column-3">17.5</td>
+            <td class="column-4">0.2165</td>
+            <td class="column-5">0.057</td>
+            <td class="column-6">0.053</td>
+            <td class="column-7">0.93</td>
+            <td class="column-8">929 FPS</td>
+            <td class="column-9">860 FPS</td>
+        </tr>
+        <tr class="row-14">
+            <td class="column-1">NSA</td>
+            <td class="column-2">217-HS-HP-DB 24.8</td>
+            <td class="column-3">24.8</td>
+            <td class="column-4">0.217</td>
+            <td class="column-5">0.073</td>
+            <td class="column-6">0.075</td>
+            <td class="column-7">1.04</td>
+            <td class="column-8">824 FPS</td>
+            <td class="column-9">782 FPS</td>
+        </tr>
+        <tr class="row-15">
+            <td class="column-1">ZAN</td>
+            <td class="column-2">Projectiles</td>
+            <td class="column-3">23.0</td>
+            <td class="column-4">.217</td>
+            <td class="column-5">0.072</td>
+            <td class="column-6">0.070</td>
+            <td class="column-7">0.97</td>
+            <td class="column-8">842 FPS</td>
+            <td class="column-9">797 FPS</td>
+        </tr>
+        <tr class="row-16">
+            <td class="column-1">ZAN</td>
+            <td class="column-2">Projectiles</td>
+            <td class="column-3">25.5</td>
+            <td class="column-4">.217</td>
+            <td class="column-5">0.075</td>
+            <td class="column-6">0.077</td>
+            <td class="column-7">1.04</td>
+            <td class="column-8">809 FPS</td>
+            <td class="column-9">769 FPS</td>
+        </tr>
+        <tr class="row-17">
+            <td class="column-1">ZAN</td>
+            <td class="column-2">Projectiles</td>
+            <td class="column-3">28.0</td>
+            <td class="column-4">.217</td>
+            <td class="column-5">0.080</td>
+            <td class="column-6">0.085</td>
+            <td class="column-7">1.06</td>
+            <td class="column-8">778 FPS</td>
+            <td class="column-9">742 FPS</td>
+        </tr>
+    </tbody>
+</table>

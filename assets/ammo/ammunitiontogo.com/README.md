@@ -1,0 +1,1 @@
+https://www.ammunitiontogo.com/lodge/22lr-ballistics/

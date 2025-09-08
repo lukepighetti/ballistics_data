@@ -1,0 +1,802 @@
+<table id="tablepress-195" class="tablepress tablepress-id-195">
+    <thead>
+        <tr class="row-1">
+            <th class="column-1">MAKER</th>
+            <th class="column-2">NAME (If red, click for full HAM review)</th>
+            <th class="column-3">WEIGHT</th>
+            <th class="column-4">HEAD DIA.</th>
+            <th class="column-5">BALLISTIC COEFFICIENT</th>
+            <th class="column-6">SECTION DENSITY</th>
+            <th class="column-7">FORM FACTOR</th>
+            <th class="column-8">MUZZLE VELOCITY</th>
+            <th class="column-9">30 YARD VELOCITY</th>
+        </tr>
+    </thead>
+    <tbody class="row-striping row-hover">
+        <tr class="row-2">
+            <td class="column-1">Air Arms</td>
+            <td class="column-2">Diabolo Field</td>
+            <td class="column-3">16.0</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.028</td>
+            <td class="column-6">0.047</td>
+            <td class="column-7">1.69</td>
+            <td class="column-8">877 FPS</td>
+            <td class="column-9">767 FPS</td>
+        </tr>
+        <tr class="row-3">
+            <td class="column-1">Beeman</td>
+            <td class="column-2">Bearcub</td>
+            <td class="column-3">14.44</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.013</td>
+            <td class="column-6">0.043</td>
+            <td class="column-7">3.28</td>
+            <td class="column-8">905 FPS</td>
+            <td class="column-9">603 FPS</td>
+        </tr>
+        <tr class="row-4">
+            <td class="column-1">Beeman</td>
+            <td class="column-2">Kodiak</td>
+            <td class="column-3">21.14</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.035</td>
+            <td class="column-6">0.062</td>
+            <td class="column-7">1.78</td>
+            <td class="column-8">791 FPS</td>
+            <td class="column-9">710 FPS</td>
+        </tr>
+        <tr class="row-5">
+            <td class="column-1">Benjamin</td>
+            <td class="column-2">
+                <a
+                    href="https://hardairmagazine.com/reviews/benjamin-match-grade-22-caliber-14-3-grain-pellets-test-review/"
+                    rel="noopener" target="_blank">Match Grade</a>
+            </td>
+            <td class="column-3">14.3</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.028</td>
+            <td class="column-6">0.042</td>
+            <td class="column-7">1.53</td>
+            <td class="column-8">950 FPS</td>
+            <td class="column-9">810 FPS</td>
+        </tr>
+        <tr class="row-6">
+            <td class="column-1">Crosman</td>
+            <td class="column-2">Destroyer</td>
+            <td class="column-3">14.3</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.017</td>
+            <td class="column-6">0.042</td>
+            <td class="column-7">2.48</td>
+            <td class="column-8">955 FPS</td>
+            <td class="column-9">765 FPS</td>
+        </tr>
+        <tr class="row-7">
+            <td class="column-1">Crosman</td>
+            <td class="column-2">Piranha</td>
+            <td class="column-3">14.3</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.014</td>
+            <td class="column-6">0.042</td>
+            <td class="column-7">3.02</td>
+            <td class="column-8">893 FPS</td>
+            <td class="column-9">688 FPS</td>
+        </tr>
+        <tr class="row-8">
+            <td class="column-1">Crosman</td>
+            <td class="column-2">Premier Copper Magnum</td>
+            <td class="column-3">14.4</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.023</td>
+            <td class="column-6">0.043</td>
+            <td class="column-7">1.85</td>
+            <td class="column-8">943 FPS</td>
+            <td class="column-9">800 FPS</td>
+        </tr>
+        <tr class="row-9">
+            <td class="column-1">Crosman</td>
+            <td class="column-2">
+                <a
+                    href="https://hardairmagazine.com/reviews/crosman-premier-domed-ultra-heavy-19-0-grain-22-caliber-pellet-test-review/"
+                    rel="noopener noreferrer" target="_blank">Premier Domed Ultra Heavy</a>
+            </td>
+            <td class="column-3">19.0</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.017</td>
+            <td class="column-6">0.056</td>
+            <td class="column-7">3.30</td>
+            <td class="column-8">898 FPS</td>
+            <td class="column-9">725 FPS</td>
+        </tr>
+        <tr class="row-10">
+            <td class="column-1">Crosman</td>
+            <td class="column-2">Premier Domed Ultra Magnum</td>
+            <td class="column-3">14.3</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.022</td>
+            <td class="column-6">0.042</td>
+            <td class="column-7">1.92</td>
+            <td class="column-8">950 FPS</td>
+            <td class="column-9">804 FPS</td>
+        </tr>
+        <tr class="row-11">
+            <td class="column-1">Crosman</td>
+            <td class="column-2">
+                <a
+                    href="https://hardairmagazine.com/reviews/crosman-premier-hollowpoint-14-3-grain-pellet-test-review/"
+                    rel="noopener noreferrer" target="_blank">Premier Hollow Point</a>
+            </td>
+            <td class="column-3">14.3</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.023</td>
+            <td class="column-6">0.042</td>
+            <td class="column-7">1.84</td>
+            <td class="column-8">914 FPS</td>
+            <td class="column-9">778 FPS</td>
+        </tr>
+        <tr class="row-12">
+            <td class="column-1">Crosman</td>
+            <td class="column-2">Premier Pointed</td>
+            <td class="column-3">14.3</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.018</td>
+            <td class="column-6">0.042</td>
+            <td class="column-7">2.34</td>
+            <td class="column-8">943 FPS</td>
+            <td class="column-9">765 FPS</td>
+        </tr>
+        <tr class="row-13">
+            <td class="column-1">Crosman</td>
+            <td class="column-2">Premier Ultra magnum</td>
+            <td class="column-3">14.4</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.024</td>
+            <td class="column-6">0.043</td>
+            <td class="column-7">1.77</td>
+            <td class="column-8">902 FPS</td>
+            <td class="column-9">773 FPS</td>
+        </tr>
+        <tr class="row-14">
+            <td class="column-1">Daystate</td>
+            <td class="column-2">
+                <a
+                    href="https://hardairmagazine.com/reviews/hn-field-target-trophy-22-caliber-14-66-grain-pellet-test-review/"
+                    rel="noopener noreferrer" target="_blank">Kaiser</a>
+            </td>
+            <td class="column-3">14.66</td>
+            <td class="column-4">5.56 MM</td>
+            <td class="column-5">0.023</td>
+            <td class="column-6">0.043</td>
+            <td class="column-7">1.88</td>
+            <td class="column-8">893 FPS</td>
+            <td class="column-9">757 FPS</td>
+        </tr>
+        <tr class="row-15">
+            <td class="column-1">Daystate</td>
+            <td class="column-2">
+                <a
+                    href="https://hardairmagazine.com/reviews/daystate-rangemaster-sovereign-15-9-grain-22-cal-pellet-test-review/"
+                    rel="noopener noreferrer" target="_blank">Sovereign Rangemaster</a>
+            </td>
+            <td class="column-3">15.9</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.029</td>
+            <td class="column-6">0.0470</td>
+            <td class="column-7">1.62</td>
+            <td class="column-8">882 FPS</td>
+            <td class="column-9">775 FPS</td>
+        </tr>
+        <tr class="row-16">
+            <td class="column-1">Diana</td>
+            <td class="column-2">
+                <a
+                    href="https://hardairmagazine.com/reviews/diana-hunter-24-69-grain-22-caliber-pellet-test-review/"
+                    rel="noopener noreferrer" target="_blank">Hunter</a>
+            </td>
+            <td class="column-3">24.69</td>
+            <td class="column-4">5.50 MM</td>
+            <td class="column-5">0.037</td>
+            <td class="column-6">0.073</td>
+            <td class="column-7">1.97</td>
+            <td class="column-8">643 FPS</td>
+            <td class="column-9">582 FPS</td>
+        </tr>
+        <tr class="row-17">
+            <td class="column-1">FX</td>
+            <td class="column-2">
+                <a
+                    href="https://hardairmagazine.com/reviews/fx-air-rifle-pellets-16-grain-22-caliber-pellet-test-review/"
+                    rel="noopener noreferrer" target="_blank">Air Rifle Pellets</a>
+            </td>
+            <td class="column-3">16</td>
+            <td class="column-4">5.52 MM</td>
+            <td class="column-5">0.032</td>
+            <td class="column-6">0.047</td>
+            <td class="column-7">1.48</td>
+            <td class="column-8">887 FPS</td>
+            <td class="column-9">789 FPS</td>
+        </tr>
+        <tr class="row-18">
+            <td class="column-1">Gamo</td>
+            <td class="column-2">
+                <a
+                    href="https://hardairmagazine.com/reviews/gamo-match-15-43-grain-22-caliber-pellet-test-review/"
+                    rel="noopener noreferrer" target="_blank">Match Diabolo</a>
+            </td>
+            <td class="column-3">15.43</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.017</td>
+            <td class="column-6">0.046</td>
+            <td class="column-7">2.68</td>
+            <td class="column-8">871 FPS</td>
+            <td class="column-9">702 FPS</td>
+        </tr>
+        <tr class="row-19">
+            <td class="column-1">Gamo</td>
+            <td class="column-2">Raptor Platinum PBA</td>
+            <td class="column-3">9.7</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.015</td>
+            <td class="column-6">0.029</td>
+            <td class="column-7">1.91</td>
+            <td class="column-8">1026 FPS</td>
+            <td class="column-9">805 FPS</td>
+        </tr>
+        <tr class="row-20">
+            <td class="column-1">Gamo</td>
+            <td class="column-2">Red Fire</td>
+            <td class="column-3">15.4</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.016</td>
+            <td class="column-6">0.045</td>
+            <td class="column-7">2.84</td>
+            <td class="column-8">860 FPS</td>
+            <td class="column-9">685 FPS</td>
+        </tr>
+        <tr class="row-21">
+            <td class="column-1">Gamo</td>
+            <td class="column-2">
+                <a
+                    href="https://hardairmagazine.com/reviews/gamo-rocket-14-3-grain-22-caliber-pellet-test-review/"
+                    rel="noopener noreferrer" target="_blank">Rocket</a>
+            </td>
+            <td class="column-3">14.3</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.019</td>
+            <td class="column-6">0.042</td>
+            <td class="column-7">2.22</td>
+            <td class="column-8">886 FPS</td>
+            <td class="column-9">725 FPS</td>
+        </tr>
+        <tr class="row-22">
+            <td class="column-1">GTO</td>
+            <td class="column-2">
+                <a
+                    href="https://hardairmagazine.com/reviews/predator-gto-11-75-grain-22-caliber-alloy-pellet-test-review/"
+                    rel="noopener noreferrer" target="_blank">Domed Alloy</a>
+            </td>
+            <td class="column-3">11.75</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.023</td>
+            <td class="column-6">0.035</td>
+            <td class="column-7">1.51</td>
+            <td class="column-8">983 FPS</td>
+            <td class="column-9">834 FPS</td>
+        </tr>
+        <tr class="row-23">
+            <td class="column-1">H &amp;N</td>
+            <td class="column-2">
+                <a
+                    href="https://hardairmagazine.com/reviews/hn-baracuda-18-18-13-grain-22-caliber-airgun-pellet-review/">Baracuda
+                    18</a>
+            </td>
+            <td class="column-3">18.13</td>
+            <td class="column-4">5.53</td>
+            <td class="column-5">0.029</td>
+            <td class="column-6">0.054</td>
+            <td class="column-7">1.38</td>
+            <td class="column-8">926 FPS</td>
+            <td class="column-9">829 FPS</td>
+        </tr>
+        <tr class="row-24">
+            <td class="column-1">H &amp;N</td>
+            <td class="column-2">Baracuda</td>
+            <td class="column-3">21.14</td>
+            <td class="column-4">5.50 MM</td>
+            <td class="column-5">0.032</td>
+            <td class="column-6">0.062</td>
+            <td class="column-7">1.95</td>
+            <td class="column-8">814 FPS</td>
+            <td class="column-9">723 FPS</td>
+        </tr>
+        <tr class="row-25">
+            <td class="column-1">H &amp;N</td>
+            <td class="column-2">Baracuda Green</td>
+            <td class="column-3">12.35</td>
+            <td class="column-4">5.50 MM</td>
+            <td class="column-5">0.023</td>
+            <td class="column-6">0.036</td>
+            <td class="column-7">1.58</td>
+            <td class="column-8">940 FPS</td>
+            <td class="column-9">801 FPS</td>
+        </tr>
+        <tr class="row-26">
+            <td class="column-1">H &amp;N</td>
+            <td class="column-2">
+                <a
+                    href="https://hardairmagazine.com/reviews/hn-baracuda-hunter-18-21-grain-22-caliber-pellet-test-review/"
+                    rel="noopener noreferrer" target="_blank">Baracuda Hunter</a>
+            </td>
+            <td class="column-3">18.21</td>
+            <td class="column-4">5.50 MM</td>
+            <td class="column-5">0.024</td>
+            <td class="column-6">0.054</td>
+            <td class="column-7">2.24</td>
+            <td class="column-8">846 FPS</td>
+            <td class="column-9">722 FPS</td>
+        </tr>
+        <tr class="row-27">
+            <td class="column-1">H &amp;N</td>
+            <td class="column-2">Baracuda Hunter Extreme</td>
+            <td class="column-3">18.52</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.023</td>
+            <td class="column-6">0.055</td>
+            <td class="column-7">2.38</td>
+            <td class="column-8">908 FPS</td>
+            <td class="column-9">773 FPS</td>
+        </tr>
+        <tr class="row-28">
+            <td class="column-1">H &amp;N</td>
+            <td class="column-2">
+                <a
+                    href="https://hardairmagazine.com/reviews/hn-baracuda-match-21-14-grain-22-caliber-pellet-test-review/"
+                    rel="noopener noreferrer" target="_blank">Baracuda Match</a>
+            </td>
+            <td class="column-3">21.14</td>
+            <td class="column-4">5.53 MM</td>
+            <td class="column-5">0.033</td>
+            <td class="column-6">0.062</td>
+            <td class="column-7">1.89</td>
+            <td class="column-8">804 FPS</td>
+            <td class="column-9">717 FPS</td>
+        </tr>
+        <tr class="row-29">
+            <td class="column-1">H &amp;N</td>
+            <td class="column-2">Baracuda Power</td>
+            <td class="column-3">21.14</td>
+            <td class="column-4">5.50 MM</td>
+            <td class="column-5">0.034</td>
+            <td class="column-6">0.062</td>
+            <td class="column-7">1.84</td>
+            <td class="column-8">772 FPS</td>
+            <td class="column-9">691 FPS</td>
+        </tr>
+        <tr class="row-30">
+            <td class="column-1">H &amp;N</td>
+            <td class="column-2">Crow Magnum</td>
+            <td class="column-3">18.21</td>
+            <td class="column-4">5.50 MM</td>
+            <td class="column-5">0.012</td>
+            <td class="column-6">0.054</td>
+            <td class="column-7">4.48</td>
+            <td class="column-8">912 FPS</td>
+            <td class="column-9">670 FPS</td>
+        </tr>
+        <tr class="row-31">
+            <td class="column-1">H &amp;N</td>
+            <td class="column-2">Excite Hammer</td>
+            <td class="column-3">14.66</td>
+            <td class="column-4">5.50 MM</td>
+            <td class="column-5">0.013</td>
+            <td class="column-6">0.043</td>
+            <td class="column-7">3.33</td>
+            <td class="column-8">944 FPS</td>
+            <td class="column-9">712 FPS</td>
+        </tr>
+        <tr class="row-32">
+            <td class="column-1">H &amp;N</td>
+            <td class="column-2">
+                <a
+                    href="https://hardairmagazine.com/reviews/hn-field-target-trophy-22-caliber-14-66-grain-pellet-test-review/"
+                    rel="noopener noreferrer" target="_blank">Field Target Trophy</a>
+            </td>
+            <td class="column-3">14.66</td>
+            <td class="column-4">5.53 MM</td>
+            <td class="column-5">0.019</td>
+            <td class="column-6">0.043</td>
+            <td class="column-7">2.28</td>
+            <td class="column-8">924 FPS</td>
+            <td class="column-9">764 FPS</td>
+        </tr>
+        <tr class="row-33">
+            <td class="column-1">H &amp;N</td>
+            <td class="column-2">Field Target Trophy Green</td>
+            <td class="column-3">10.03</td>
+            <td class="column-4">5.50 MM</td>
+            <td class="column-5">0.015</td>
+            <td class="column-6">0.030</td>
+            <td class="column-7">1.97</td>
+            <td class="column-8">1011 FPS</td>
+            <td class="column-9">792 FPS</td>
+        </tr>
+        <tr class="row-34">
+            <td class="column-1">H &amp;N</td>
+            <td class="column-2">
+                <a
+                    href="https://hardairmagazine.com/reviews/hn-hornet-16-20-grain-22-caliber-pellet-test-review/"
+                    rel="noopener noreferrer" target="_blank">Hornet</a>
+            </td>
+            <td class="column-3">16.2</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.024</td>
+            <td class="column-6">0.048</td>
+            <td class="column-7">1.99</td>
+            <td class="column-8">863 FPS</td>
+            <td class="column-9">739 FPS</td>
+        </tr>
+        <tr class="row-35">
+            <td class="column-1">H &amp;N</td>
+            <td class="column-2">Piledriver</td>
+            <td class="column-3">30</td>
+            <td class="column-4">5.50 MM</td>
+            <td class="column-5">0.083</td>
+            <td class="column-6">0.089</td>
+            <td class="column-7">1.067</td>
+            <td class="column-8">771 FPS</td>
+            <td class="column-9">737 FPS</td>
+        </tr>
+        <tr class="row-36">
+            <td class="column-1">H &amp;N</td>
+            <td class="column-2">Rabbit Magnum II</td>
+            <td class="column-3">25.62</td>
+            <td class="column-4">5.50 MM</td>
+            <td class="column-5">0.035</td>
+            <td class="column-6">0.076</td>
+            <td class="column-7">2.16</td>
+            <td class="column-8">709 FPS</td>
+            <td class="column-9">637 FPS</td>
+        </tr>
+        <tr class="row-37">
+            <td class="column-1">H &amp;N</td>
+            <td class="column-2">Silver Point</td>
+            <td class="column-3">17.13</td>
+            <td class="column-4">5.50 MM</td>
+            <td class="column-5">0.014</td>
+            <td class="column-6">0.05</td>
+            <td class="column-7">3.61</td>
+            <td class="column-8">897 FPS</td>
+            <td class="column-9">687 FPS</td>
+        </tr>
+        <tr class="row-38">
+            <td class="column-1">H &amp;N</td>
+            <td class="column-2">Sniper Light</td>
+            <td class="column-3">14</td>
+            <td class="column-4">5.50 MM</td>
+            <td class="column-5">0.018</td>
+            <td class="column-6">0.041</td>
+            <td class="column-7">2.30</td>
+            <td class="column-8">977 FPS</td>
+            <td class="column-9">790 FPS</td>
+        </tr>
+        <tr class="row-39">
+            <td class="column-1">H &amp;N</td>
+            <td class="column-2">Sniper Magnum</td>
+            <td class="column-3">17.9</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.031</td>
+            <td class="column-6">0.053</td>
+            <td class="column-7">1.70</td>
+            <td class="column-8">865 FPS</td>
+            <td class="column-9">766 FPS</td>
+        </tr>
+        <tr class="row-40">
+            <td class="column-1">H &amp;N</td>
+            <td class="column-2">Spitzkugel</td>
+            <td class="column-3">16.05</td>
+            <td class="column-4">5.50 Mm</td>
+            <td class="column-5">0.014</td>
+            <td class="column-6">0.047</td>
+            <td class="column-7">3.38</td>
+            <td class="column-8">906 FPS</td>
+            <td class="column-9">698 FPS</td>
+        </tr>
+        <tr class="row-41">
+            <td class="column-1">H &amp;N</td>
+            <td class="column-2">Sport</td>
+            <td class="column-3">13.73</td>
+            <td class="column-4">5.50 MM</td>
+            <td class="column-5">0.011</td>
+            <td class="column-6">0.041</td>
+            <td class="column-7">3.68</td>
+            <td class="column-8">911 FPS</td>
+            <td class="column-9">653 FPS</td>
+        </tr>
+        <tr class="row-42">
+            <td class="column-1">H &amp;N</td>
+            <td class="column-2">Terminator</td>
+            <td class="column-3">16.36</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.021</td>
+            <td class="column-6">0.048</td>
+            <td class="column-7">2.30</td>
+            <td class="column-8">872 FPS</td>
+            <td class="column-9">728 FPS</td>
+        </tr>
+        <tr class="row-43">
+            <td class="column-1">JSB</td>
+            <td class="column-2">EXACT Diabolo</td>
+            <td class="column-3">15.89</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.031</td>
+            <td class="column-6">0.047</td>
+            <td class="column-7">1.51</td>
+            <td class="column-8">903 FPS</td>
+            <td class="column-9">801 FPS</td>
+        </tr>
+        <tr class="row-44">
+            <td class="column-1">JSB</td>
+            <td class="column-2">
+                <a
+                    href="https://hardairmagazine.com/reviews/jsb-exact-jumbo-diabolo-15-89-grain-22-caliber-pellet-test-review/"
+                    rel="noopener noreferrer" target="_blank">Exact Jumbo Diabolo</a>
+            </td>
+            <td class="column-3">15.89</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.031</td>
+            <td class="column-6">0.047</td>
+            <td class="column-7">1.51</td>
+            <td class="column-8">912 FPS</td>
+            <td class="column-9">807 FPS</td>
+        </tr>
+        <tr class="row-45">
+            <td class="column-1">JSB</td>
+            <td class="column-2"> EXACT Jumbo Express<a
+                    href="https://hardairmagazine.com/reviews/jsb-jumbo-express-14-35-grain-22-caliber-pellet-test-review/"
+                    rel="noopener" target="_blank">EXACT Jumbo Express</a>
+            </td>
+            <td class="column-3">14.35</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.025</td>
+            <td class="column-6">0.042</td>
+            <td class="column-7">1.69</td>
+            <td class="column-8">925 FPS</td>
+            <td class="column-9">796 FPS</td>
+        </tr>
+        <tr class="row-46">
+            <td class="column-1">JSB</td>
+            <td class="column-2">
+                <a
+                    href="https://hardairmagazine.com/reviews/jsb-exact-jumbo-heavy-18-13-grain-22-caliber-pellet-test-review/"
+                    rel="noopener noreferrer" target="_blank">EXACT Jumbo Heavy</a>
+            </td>
+            <td class="column-3">18.13</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.035</td>
+            <td class="column-6">0.054</td>
+            <td class="column-7">1.53</td>
+            <td class="column-8">843 FPS</td>
+            <td class="column-9">756 FPS</td>
+        </tr>
+        <tr class="row-47">
+            <td class="column-1">JSB</td>
+            <td class="column-2">
+                <a
+                    href="https://hardairmagazine.com/reviews/jsb-jumbo-monster-grand-22-caliber-28-55-grain-pellet-test-review/"
+                    rel="noopener" target="_blank">Jumbo Monster Grand</a>
+            </td>
+            <td class="column-3">28.55</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.039</td>
+            <td class="column-6">0.084</td>
+            <td class="column-7">0.216</td>
+            <td class="column-8">792 FPS</td>
+            <td class="column-9">721 FPS</td>
+        </tr>
+        <tr class="row-48">
+            <td class="column-1">JSB</td>
+            <td class="column-2">
+                <a
+                    href="https://hardairmagazine.com/reviews/redesigned-jsb-exact-jumbo-monster-25-39-grain-pellets-22-caliber-test-review/"
+                    rel="noopener noreferrer" target="_blank">EXACT Jumbo Monster Diabolo
+                    (Redesigned)</a>
+            </td>
+            <td class="column-3">25.39</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.039</td>
+            <td class="column-6">0.075</td>
+            <td class="column-7">1.92</td>
+            <td class="column-8">718 FPS</td>
+            <td class="column-9">653 FPS</td>
+        </tr>
+        <tr class="row-49">
+            <td class="column-1">JSB</td>
+            <td class="column-2">
+                <a
+                    href="https://hardairmagazine.com/reviews/jsb-jumbo-monster-light-22-caliber-20-83-grain-pellets-test-review/"
+                    rel="noopener" target="_blank">JSB Jumbo Monster Light</a>
+            </td>
+            <td class="column-3">20.83</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.034</td>
+            <td class="column-6">0.0615</td>
+            <td class="column-7">1.79</td>
+            <td class="column-8">879 FPS</td>
+            <td class="column-9">783 FPS</td>
+        </tr>
+        <tr class="row-50">
+            <td class="column-1">JSB</td>
+            <td class="column-2">EXACT Jumbo RS Diabolo</td>
+            <td class="column-3">13.43</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.023</td>
+            <td class="column-6">0.040</td>
+            <td class="column-7">1.72</td>
+            <td class="column-8">945 FPS</td>
+            <td class="column-9">802 FPS</td>
+        </tr>
+        <tr class="row-51">
+            <td class="column-1">JSB</td>
+            <td class="column-2">MATCH Jumbo Diabolo</td>
+            <td class="column-3">13.73</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.013</td>
+            <td class="column-6">0.040</td>
+            <td class="column-7">3.12</td>
+            <td class="column-8">911 FPS</td>
+            <td class="column-9">682 FPS</td>
+        </tr>
+        <tr class="row-52">
+            <td class="column-1">JSB</td>
+            <td class="column-2">STRATON Jumbo Diabolo</td>
+            <td class="column-3">15.89</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.016</td>
+            <td class="column-6">0.047</td>
+            <td class="column-7">2.93</td>
+            <td class="column-8">896 FPS</td>
+            <td class="column-9">709 FPS</td>
+        </tr>
+        <tr class="row-53">
+            <td class="column-1">Norma</td>
+            <td class="column-2">Golden Trophy FT</td>
+            <td class="column-3">15.9</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.019</td>
+            <td class="column-6">0.047</td>
+            <td class="column-7">2.41</td>
+            <td class="column-8">935 FPS</td>
+            <td class="column-9">760 FPS</td>
+        </tr>
+        <tr class="row-54">
+            <td class="column-1">Norma</td>
+            <td class="column-2">Golden Trophy FT Heavy</td>
+            <td class="column-3">17.7</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.023</td>
+            <td class="column-6">0.052</td>
+            <td class="column-7">2.29</td>
+            <td class="column-8">913 FPS</td>
+            <td class="column-9">764 FPS</td>
+        </tr>
+        <tr class="row-55">
+            <td class="column-1">Norma</td>
+            <td class="column-2">SuperPoint Strike</td>
+            <td class="column-3">14.5</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.014</td>
+            <td class="column-6">0.043</td>
+            <td class="column-7">3.13</td>
+            <td class="column-8">942 FPS</td>
+            <td class="column-9">709 FPS</td>
+        </tr>
+        <tr class="row-56">
+            <td class="column-1">Norma</td>
+            <td class="column-2">S-Target Match</td>
+            <td class="column-3">14.0</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.012</td>
+            <td class="column-6">0.041</td>
+            <td class="column-7">3.32</td>
+            <td class="column-8">917 FPS</td>
+            <td class="column-9">678 FPS</td>
+        </tr>
+        <tr class="row-57">
+            <td class="column-1">Predator</td>
+            <td class="column-2">Polymag</td>
+            <td class="column-3">17</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.028</td>
+            <td class="column-6">0.05</td>
+            <td class="column-7">1.79</td>
+            <td class="column-8">855 FPS</td>
+            <td class="column-9">750 FPS</td>
+        </tr>
+        <tr class="row-58">
+            <td class="column-1">Predator</td>
+            <td class="column-2">Polymag Shorts</td>
+            <td class="column-3">15.89</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.023</td>
+            <td class="column-6">0.047</td>
+            <td class="column-7">2.04</td>
+            <td class="column-8">873 FPS</td>
+            <td class="column-9">741 FPS</td>
+        </tr>
+        <tr class="row-59">
+            <td class="column-1">RWS</td>
+            <td class="column-2">Hobby</td>
+            <td class="column-3">11.9</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.01</td>
+            <td class="column-6">0.035</td>
+            <td class="column-7">3.51</td>
+            <td class="column-8">942 FPS</td>
+            <td class="column-9">654 FPS</td>
+        </tr>
+        <tr class="row-60">
+            <td class="column-1">RWS</td>
+            <td class="column-2">Super-H-Point</td>
+            <td class="column-3">14.2</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.012</td>
+            <td class="column-6">0.042</td>
+            <td class="column-7">3.49</td>
+            <td class="column-8">893 FPS</td>
+            <td class="column-9">651 FPS</td>
+        </tr>
+        <tr class="row-61">
+            <td class="column-1">RWS</td>
+            <td class="column-2">
+                <a
+                    href="https://hardairmagazine.com/reviews/rws-superdome-14-5-grain-22-caliber-pellet-test-review/"
+                    rel="noopener noreferrer" target="_blank">Superdome</a>
+            </td>
+            <td class="column-3">14.5</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.012</td>
+            <td class="column-6">0.043</td>
+            <td class="column-7">3.57</td>
+            <td class="column-8">902 FPS</td>
+            <td class="column-9">660 FPS</td>
+        </tr>
+        <tr class="row-62">
+            <td class="column-1">RWS</td>
+            <td class="column-2">
+                <a
+                    href="https://hardairmagazine.com/reviews/rws-super-field-ultra-heavy-22-caliber-18-8-grain-pellet-test-review/"
+                    target="_blank" rel="noopener">Super Field Ultra Heavy</a>
+            </td>
+            <td class="column-3">18.8</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.028</td>
+            <td class="column-6">0.086</td>
+            <td class="column-7">3.06</td>
+            <td class="column-8">896 FPS</td>
+            <td class="column-9"></td>
+        </tr>
+        <tr class="row-63">
+            <td class="column-1">RWS</td>
+            <td class="column-2">Superpoint</td>
+            <td class="column-3">14.5</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.013</td>
+            <td class="column-6">0.043</td>
+            <td class="column-7">3.29</td>
+            <td class="column-8">908 FPS</td>
+            <td class="column-9">674 FPS</td>
+        </tr>
+        <tr class="row-64">
+            <td class="column-1">SIG</td>
+            <td class="column-2">Venom</td>
+            <td class="column-3">14.5</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.018</td>
+            <td class="column-6">0.0428</td>
+            <td class="column-7">2.44</td>
+            <td class="column-8">950 FPS</td>
+            <td class="column-9">751 FPS</td>
+        </tr>
+    </tbody>
+</table>

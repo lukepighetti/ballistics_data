@@ -1,0 +1,116 @@
+<table id="tablepress-465" class="tablepress tablepress-id-465">
+    <thead>
+        <tr class="row-1">
+            <th class="column-1">MAKER</th>
+            <th class="column-2">NAME (If red, click for full HAM review)</th>
+            <th class="column-3">WEIGHT</th>
+            <th class="column-4">HEAD DIAMETER</th>
+            <th class="column-5">BALLISTIC COEFFICIENT</th>
+            <th class="column-6">SECTIONAL DENSITY</th>
+            <th class="column-7">FORM FACTOR</th>
+            <th class="column-8">MUZZLE VELOCITY</th>
+            <th class="column-9">30 YARD VELOCITY</th>
+        </tr>
+    </thead>
+    <tbody class="row-striping row-hover">
+        <tr class="row-2">
+            <td class="column-1">Daystate</td>
+            <td class="column-2">Howler</td>
+            <td class="column-3">12.6</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.063</td>
+            <td class="column-6">0.058</td>
+            <td class="column-7">0.91</td>
+            <td class="column-8">949 FPS</td>
+            <td class="column-9">883 FPS</td>
+        </tr>
+        <tr class="row-3">
+            <td class="column-1">Field Target Tech</td>
+            <td class="column-2">Slug 2S Ogive H/P Cup Base 23 Grain .1775</td>
+            <td class="column-3">23.00</td>
+            <td class="column-4">0.1775</td>
+            <td class="column-5">0.043</td>
+            <td class="column-6">0.104</td>
+            <td class="column-7">2.43</td>
+            <td class="column-8">771 FPS</td>
+            <td class="column-9">707 FPS</td>
+        </tr>
+        <tr class="row-4">
+            <td class="column-1">Field Target Tech</td>
+            <td class="column-2">Slug 2S Ogive H/P Rebated Boat Tail 12.04 Grain .1775</td>
+            <td class="column-3">12.04</td>
+            <td class="column-4">0.1775</td>
+            <td class="column-5">0.014</td>
+            <td class="column-6">0.055</td>
+            <td class="column-7">3.78</td>
+            <td class="column-8">921 FPS</td>
+            <td class="column-9">704 FPS</td>
+        </tr>
+        <tr class="row-5">
+            <td class="column-1">Field Target Tech</td>
+            <td class="column-2">Slug 2S Ogive H/P Flat Point Hollow Base 14.96 Grain .1775</td>
+            <td class="column-3">14.96</td>
+            <td class="column-4">0.1775</td>
+            <td class="column-5">0.025</td>
+            <td class="column-6">0.068</td>
+            <td class="column-7">2.74</td>
+            <td class="column-8">874 FPS</td>
+            <td class="column-9">747 FPS</td>
+        </tr>
+        <tr class="row-6">
+            <td class="column-1">Field Target Tech</td>
+            <td class="column-2">Slug 2S Ogive HP Flat Base 15.04 Grain .1775</td>
+            <td class="column-3">15.04</td>
+            <td class="column-4">0.1775</td>
+            <td class="column-5">0.030</td>
+            <td class="column-6">0.068</td>
+            <td class="column-7">2.27</td>
+            <td class="column-8">873 FPS</td>
+            <td class="column-9">766 FPS</td>
+        </tr>
+        <tr class="row-7">
+            <td class="column-1">Field Target Tech</td>
+            <td class="column-2">Slug 2S Ogive Flat Pt Flat Base 15.04 Grain .1775</td>
+            <td class="column-3">15.04</td>
+            <td class="column-4">0.1775</td>
+            <td class="column-5">0.019</td>
+            <td class="column-6">0.068</td>
+            <td class="column-7">3.54</td>
+            <td class="column-8">880 FPS</td>
+            <td class="column-9">721 FPS</td>
+        </tr>
+        <tr class="row-8">
+            <td class="column-1">Field Target Tech</td>
+            <td class="column-2">Slug 1/2 Ogive HP Rebated Boat Tail 20.04 Grain .1775</td>
+            <td class="column-3">20.04</td>
+            <td class="column-4">0.1775</td>
+            <td class="column-5">0.019</td>
+            <td class="column-6">0.091</td>
+            <td class="column-7">4.73</td>
+            <td class="column-8">773 FPS</td>
+            <td class="column-9">640 FPS</td>
+        </tr>
+        <tr class="row-9">
+            <td class="column-1">Field Target Tech</td>
+            <td class="column-2">Slug 2S Modified Special FT Flat Nose Flat Base 15.02 Grain .1775</td>
+            <td class="column-3">15.02</td>
+            <td class="column-4">0.1775</td>
+            <td class="column-5">0.014</td>
+            <td class="column-6">0.068</td>
+            <td class="column-7">4.89</td>
+            <td class="column-8">883 FPS</td>
+            <td class="column-9">673 FPS</td>
+        </tr>
+        <tr class="row-10">
+            <td class="column-1">JSB</td>
+            <td class="column-2">Knock Out</td>
+            <td class="column-3">13.43</td>
+            <td class="column-4">N/a</td>
+            <td class="column-5">0.066</td>
+            <td class="column-6">0.061</td>
+            <td class="column-7">0.93</td>
+            <td class="column-8">928 FPS</td>
+            <td class="column-9">867 FPS</td>
+        </tr>
+    </tbody>
+</table>

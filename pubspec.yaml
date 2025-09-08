@@ -1,0 +1,21 @@
+name: ballistic_data
+description: A collection of data to augment the ballistic package
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  ballistic: ^1.0.3
+  path: ^1.9.0
+
+dev_dependencies:
+  http:
+  json_path:
+  lints: ^6.0.0
+  test: ^1.25.6
+  xml2json:
+
+dependency_overrides:
+  ballistic:
+    path: /users/lukepighetti/development/deicon/ballistic
