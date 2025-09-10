@@ -13,7 +13,7 @@ export 'models.dart';
 class BallisticData {
   BallisticData._();
 
-  static final allData = <BulletData>[
+  static final allData = <AmmoData>[
     ...atgData,
     ...federalData,
     ...ham22PelletsData,
@@ -23,8 +23,4 @@ class BallisticData {
     ...ham177PelletsData,
     ...ham177SlugsData,
   ];
-
-  static final ammoData = allData.whereType<AmmoData>().toList();
-
-  static final bulletData = allData.whereType<BulletData>().toList();
 }

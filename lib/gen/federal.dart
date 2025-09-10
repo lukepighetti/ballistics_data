@@ -5,6 +5,8 @@ import '../models.dart';
 final federalData = [
   AmmoData(
     bc: 0.185,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x17hornet,
     name:
         'Varmint & Predator, 17 Hornet, 20 GR., Tipped Varmint, 3610 fps 17 Hornet',
     dragTable: DragTableId.g1,
@@ -12,10 +14,11 @@ final federalData = [
     weight: Weight(20.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(3609.9999999999995, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.21,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x204ruger,
     name:
         'Varmint & Predator, 204 Ruger, 32 GR., Hornady® V-Max®, 4100 fps 204 Ruger',
     dragTable: DragTableId.g1,
@@ -23,10 +26,11 @@ final federalData = [
     weight: Weight(32.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(4100.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.109,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x22hornet,
     name:
         'Varmint & Predator, 22 Hornet, 35 GR., Tipped Varmint, 3000 fps 22 Hornet',
     dragTable: DragTableId.g1,
@@ -34,10 +38,11 @@ final federalData = [
     weight: Weight(35.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(3000.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.255,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x22250rem,
     name:
         'Varmint & Predator, 22-250 Rem, 55 GR., Hornady® V-Max®, 3670 fps 22-250 Rem',
     dragTable: DragTableId.g1,
@@ -45,10 +50,11 @@ final federalData = [
     weight: Weight(55.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(3670.0000000000005, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.209,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x223rem,
     name:
         'Barnes TSX, 223 Rem, 55 GR., Barnes Triple-Shock X Bullet (TSX), 3200 fps 223 Rem',
     dragTable: DragTableId.g1,
@@ -56,10 +62,11 @@ final federalData = [
     weight: Weight(55.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(3200.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.383,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x224valkyrie,
     name:
         'Barnes TSX, 224 Valkyrie, 78 GR., Barnes Triple-Shock X Bullet (TSX), 2850 fps 224 Valkyrie',
     dragTable: DragTableId.g1,
@@ -67,30 +74,33 @@ final federalData = [
     weight: Weight(78.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2850.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.331,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x243win,
     name: 'Custom Rifle Ammo 243 Win E1',
     dragTable: DragTableId.g1,
     diameter: Distance(0.243, DistanceUnit.inch),
     weight: Weight(80.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(3330.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.357,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x257roberts,
     name: 'Custom Rifle Ammo 257 Roberts +P E3',
     dragTable: DragTableId.g1,
     diameter: Distance(0.257, DistanceUnit.inch),
     weight: Weight(100.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(3100.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.336,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x2506rem,
     name:
         'Barnes TSX, 25-06 Rem, 100 GR., Barnes Triple-Shock X Bullet (TSX), 3210 fps 25-06 Rem',
     dragTable: DragTableId.g1,
@@ -98,40 +108,11 @@ final federalData = [
     weight: Weight(100.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(3210.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
-  ),
-  AmmoData(
-    bc: 0.465,
-    name: 'Custom Rifle Ammo 257 Weatherby Magnum E4',
-    dragTable: DragTableId.g1,
-    diameter: Distance(0.257, DistanceUnit.inch),
-    weight: Weight(110.0, WeightUnit.grain),
-    type: AmmoType.rifle,
-    muzzleVelocity: Velocity(0.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
-  ),
-  AmmoData(
-    bc: 0.412,
-    name: 'Custom Rifle Ammo 264 Win E6',
-    dragTable: DragTableId.g1,
-    diameter: Distance(0.264, DistanceUnit.inch),
-    weight: Weight(120.0, WeightUnit.grain),
-    type: AmmoType.rifle,
-    muzzleVelocity: Velocity(0.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
-  ),
-  AmmoData(
-    bc: 0.412,
-    name: 'Custom Rifle Ammo 26 Nosler E6',
-    dragTable: DragTableId.g1,
-    diameter: Distance(0.264, DistanceUnit.inch),
-    weight: Weight(120.0, WeightUnit.grain),
-    type: AmmoType.rifle,
-    muzzleVelocity: Velocity(0.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.374,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x270win,
     name:
         'Barnes TSX, 270 Win, 130 GR., Barnes Triple-Shock X Bullet (TSX), 3060 fps 270 Win',
     dragTable: DragTableId.g1,
@@ -139,20 +120,22 @@ final federalData = [
     weight: Weight(130.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(3060.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.566,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x280ackleyimproved,
     name: 'Custom Rifle Ammo 280 Ack Imp E15',
     dragTable: DragTableId.g1,
     diameter: Distance(0.284, DistanceUnit.inch),
     weight: Weight(168.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2830.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.566,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x280ackleyimproved,
     name:
         'Berger Hybrid Hunter, 280 Ackley Improved, 168 GR., Berger Hybrid, 2800 fps 280 Ackley Improved',
     dragTable: DragTableId.g1,
@@ -160,30 +143,33 @@ final federalData = [
     weight: Weight(168.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2800.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.485,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x280rem,
     name: 'Fusion Rifle, 280 Rem, 140 GR., Fusion Soft Point, 2990 fps 280 Rem',
     dragTable: DragTableId.g1,
     diameter: Distance(0.284, DistanceUnit.inch),
     weight: Weight(140.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2990.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.412,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x284win,
     name: 'Custom Rifle Ammo 284 Win E9',
     dragTable: DragTableId.g1,
     diameter: Distance(0.284, DistanceUnit.inch),
     weight: Weight(140.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2960.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.165,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x30carbine,
     name:
         'American Eagle Rifle, 30 Carbine, 110 GR., Full Metal Jacket, 1990 fps 30 Carbine',
     dragTable: DragTableId.g1,
@@ -191,10 +177,11 @@ final federalData = [
     weight: Weight(110.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(1990.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.251,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x300blackout,
     name:
         'Power-Shok Copper Rifle, 300 Blackout, 120 GR., Copper HP, 2100 fps 300 Blackout',
     dragTable: DragTableId.g1,
@@ -202,30 +189,22 @@ final federalData = [
     weight: Weight(120.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2100.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.525,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x3006springfield,
     name: 'Custom Rifle Ammo 30-06 Sprg E15',
     dragTable: DragTableId.g1,
     diameter: Distance(0.308, DistanceUnit.inch),
     weight: Weight(168.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2875.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
-  ),
-  AmmoData(
-    bc: 0.484,
-    name: 'Custom Rifle Ammo 300 PRC E20',
-    dragTable: DragTableId.g1,
-    diameter: Distance(0.308, DistanceUnit.inch),
-    weight: Weight(180.0, WeightUnit.grain),
-    type: AmmoType.rifle,
-    muzzleVelocity: Velocity(0.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.313,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x300savage,
     name:
         'Power-Shok Rifle, 300 Savage, 150 GR., Jacketed Soft Point, 2630 fps 300 Savage',
     dragTable: DragTableId.g1,
@@ -233,10 +212,11 @@ final federalData = [
     weight: Weight(150.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2630.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.383,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x300savage,
     name:
         'Power-Shok Rifle, 300 Savage, 180 GR., Jacketed Soft Point, 2350 fps 300 Savage',
     dragTable: DragTableId.g1,
@@ -244,10 +224,11 @@ final federalData = [
     weight: Weight(180.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2350.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.398,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x300winmag,
     name:
         'Barnes TSX, 300 Win Mag, 165 GR., Barnes Triple-Shock X Bullet (TSX), 3050 fps 300 Win Mag',
     dragTable: DragTableId.g1,
@@ -255,10 +236,11 @@ final federalData = [
     weight: Weight(165.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(3050.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.453,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x300winmag,
     name:
         'Barnes TSX, 300 Win Mag, 180 GR., Barnes Triple-Shock X Bullet (TSX), 2960 fps 300 Win Mag',
     dragTable: DragTableId.g1,
@@ -266,10 +248,11 @@ final federalData = [
     weight: Weight(180.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2960.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.398,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x300wsm,
     name:
         'Barnes TSX, 300 WSM, 165 GR., Barnes Triple-Shock X Bullet (TSX), 3130 fps 300 WSM',
     dragTable: DragTableId.g1,
@@ -277,10 +260,11 @@ final federalData = [
     weight: Weight(165.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(3130.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.453,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x300wsm,
     name:
         'Barnes TSX, 300 WSM, 180 GR., Barnes Triple-Shock X Bullet (TSX), 2980 fps 300 WSM',
     dragTable: DragTableId.g1,
@@ -288,10 +272,11 @@ final federalData = [
     weight: Weight(180.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2980.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.398,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x3006springfield,
     name:
         'Barnes TSX, 30-06 Springfield, 165 GR., Barnes Triple-Shock X Bullet (TSX), 2800 fps 30-06 Springfield',
     dragTable: DragTableId.g1,
@@ -299,10 +284,11 @@ final federalData = [
     weight: Weight(165.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2800.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.453,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x3006springfield,
     name:
         'Barnes TSX, 30-06 Springfield, 180 GR., Barnes Triple-Shock X Bullet (TSX), 2700 fps 30-06 Springfield',
     dragTable: DragTableId.g1,
@@ -310,10 +296,11 @@ final federalData = [
     weight: Weight(180.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2700.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.356,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x303british,
     name:
         'Power-Shok Rifle, 303 British, 150 GR., Jacketed Soft Point, 2690 fps 303 British',
     dragTable: DragTableId.g1,
@@ -321,10 +308,11 @@ final federalData = [
     weight: Weight(150.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2690.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.328,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x303british,
     name:
         'Power-Shok Rifle, 303 British, 180 GR., Jacketed Soft Point, 2460 fps 303 British',
     dragTable: DragTableId.g1,
@@ -332,10 +320,11 @@ final federalData = [
     weight: Weight(180.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2460.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.184,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x3030win,
     name:
         'Barnes TSX, 30-30 Win, 150 GR., Barnes Triple-Shock X Bullet (TSX), 2220 fps 30-30 Win',
     dragTable: DragTableId.g1,
@@ -343,20 +332,22 @@ final federalData = [
     weight: Weight(150.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2220.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.42,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x308win,
     name: 'Custom Rifle Ammo 308 Win E13',
     dragTable: DragTableId.g1,
     diameter: Distance(0.308, DistanceUnit.inch),
     weight: Weight(150.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2820.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.24,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x32winspecial,
     name:
         'Power-Shok Rifle, 32 Win Special, 170 GR., Jacketed Soft Point, 2250 fps 32 Win Special',
     dragTable: DragTableId.g1,
@@ -364,20 +355,22 @@ final federalData = [
     weight: Weight(170.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2250.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.432,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x338federal,
     name: 'Custom Rifle Ammo 338 Federal E21',
     dragTable: DragTableId.g1,
     diameter: Distance(0.338, DistanceUnit.inch),
     weight: Weight(185.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2750.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.192,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x35rem,
     name:
         'Power-Shok Rifle, 35 Rem, 200 GR., Jacketed Soft Point, 2080 fps 35 Rem',
     dragTable: DragTableId.g1,
@@ -385,10 +378,11 @@ final federalData = [
     weight: Weight(200.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2080.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.343,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x35whelen,
     name:
         'Fusion Rifle, 35 Whelen, 200 GR., Fusion Soft Point, 2800 fps 35 Whelen',
     dragTable: DragTableId.g1,
@@ -396,10 +390,11 @@ final federalData = [
     weight: Weight(200.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2800.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.259,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x350legend,
     name:
         'Fusion Rifle, 350 Legend, 160 GR., Fusion Soft Point, 2300 fps 350 Legend',
     dragTable: DragTableId.g1,
@@ -407,10 +402,11 @@ final federalData = [
     weight: Weight(160.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2300.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.263,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x360buckhammer,
     name:
         'HammerDown Rifle, 360 Buckhammer, 220 GR., Bonded Soft Point, 2000 fps 360 Buckhammer',
     dragTable: DragTableId.g1,
@@ -418,10 +414,11 @@ final federalData = [
     weight: Weight(220.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2000.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.323,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x375hhmagnum,
     name:
         'Power-Shok Rifle, 375 H&H Magnum, 270 GR., Jacketed Soft Point, 2690 fps 375 H&H Magnum',
     dragTable: DragTableId.g1,
@@ -429,10 +426,11 @@ final federalData = [
     weight: Weight(270.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2690.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.323,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x375hhmagnum,
     name:
         'Power-Shok Rifle, 375 H&H Magnum, 300 GR., Jacketed Soft Point, 2530 fps 375 H&H Magnum',
     dragTable: DragTableId.g1,
@@ -440,10 +438,11 @@ final federalData = [
     weight: Weight(300.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2530.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.207,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x400legend,
     name:
         'Power-Shok Rifle, 400 Legend, 210 GR., Soft Point, 2250 fps 400 Legend',
     dragTable: DragTableId.g1,
@@ -451,10 +450,11 @@ final federalData = [
     weight: Weight(210.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2250.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.367,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x416remmagnum,
     name:
         'Safari Swift A-Frame, 416 Rem Magnum, 400 GR., Swift A-Frame, 2400 fps 416 Rem Magnum',
     dragTable: DragTableId.g1,
@@ -462,10 +462,11 @@ final federalData = [
     weight: Weight(400.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2400.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.367,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x416rigby,
     name:
         'Safari Swift A-Frame, 416 Rigby, 400 GR., Swift A-Frame, 2350 fps 416 Rigby',
     dragTable: DragTableId.g1,
@@ -473,10 +474,11 @@ final federalData = [
     weight: Weight(400.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2350.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.193,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x444marlin,
     name:
         'HammerDown Rifle, 444 Marlin, 270 GR., Bonded Soft Point, 2225 fps 444 Marlin',
     dragTable: DragTableId.g1,
@@ -484,10 +486,11 @@ final federalData = [
     weight: Weight(270.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2225.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.18,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x450bushmaster,
     name:
         'Fusion Rifle, 450 Bushmaster, 260 GR., Fusion Soft Point, 2200 fps 450 Bushmaster',
     dragTable: DragTableId.g1,
@@ -495,10 +498,11 @@ final federalData = [
     weight: Weight(260.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2200.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.29,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x4570government,
     name:
         'HammerDown Rifle, 45-70 Government, 300 GR., Bonded Soft Point, 1850 fps 45-70 Government',
     dragTable: DragTableId.g1,
@@ -506,10 +510,11 @@ final federalData = [
     weight: Weight(300.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(1850.0000000000002, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.282,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x458lott,
     name:
         'Safari Trophy Bonded Bear Claw, 458 Lott, 500 GR., Trophy Bonded Bear Claw, 2300 fps 458 Lott',
     dragTable: DragTableId.g1,
@@ -517,10 +522,11 @@ final federalData = [
     weight: Weight(500.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2300.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.361,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x458winmagnum,
     name:
         'Safari Swift A-Frame, 458 Win Magnum, 500 GR., Swift A-Frame, 2090 fps 458 Win Magnum',
     dragTable: DragTableId.g1,
@@ -528,10 +534,11 @@ final federalData = [
     weight: Weight(500.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2090.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.299,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x470nitroexpress,
     name:
         'Safari Trophy Bonded Bear Claw, 470 Nitro Express, 500 GR., Trophy Bonded Bear Claw, 2150 fps 470 Nitro Express',
     dragTable: DragTableId.g1,
@@ -539,10 +546,11 @@ final federalData = [
     weight: Weight(500.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2150.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.306,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x500nitroexpress,
     name:
         'Safari Swift A-Frame, 500 Nitro Express, 570 GR., Swift A-Frame, 2100 fps 500 Nitro Express',
     dragTable: DragTableId.g1,
@@ -550,10 +558,11 @@ final federalData = [
     weight: Weight(570.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2100.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.365,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x65creedmoor,
     name:
         'Barnes TSX, 6.5 Creedmoor, 130 GR., Barnes Triple-Shock X Bullet (TSX), 2825 fps 6.5 Creedmoor',
     dragTable: DragTableId.g1,
@@ -561,10 +570,11 @@ final federalData = [
     weight: Weight(130.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2825.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.34,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x65grendel,
     name:
         'Fusion MSR, 6.5 Grendel, 120 GR., Fusion Soft Point, 2600 fps 6.5 Grendel',
     dragTable: DragTableId.g1,
@@ -572,30 +582,22 @@ final federalData = [
     weight: Weight(120.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2600.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.625,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x65prc,
     name: 'ELD-X, 6.5 PRC, 143 GR., ELD-X, 2900 fps 6.5 PRC',
     dragTable: DragTableId.g1,
     diameter: Distance(0.264, DistanceUnit.inch),
     weight: Weight(143.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2900.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
-  ),
-  AmmoData(
-    bc: 0.412,
-    name: 'Custom Rifle Ammo 6.5x300 WBY Mag E6',
-    dragTable: DragTableId.g1,
-    diameter: Distance(0.264, DistanceUnit.inch),
-    weight: Weight(120.0, WeightUnit.grain),
-    type: AmmoType.rifle,
-    muzzleVelocity: Velocity(0.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.378,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x68remspc,
     name:
         'Fusion MSR, 6.8 Rem SPC, 115 GR., Fusion Soft Point, 2470 fps 6.8 Rem SPC',
     dragTable: DragTableId.g1,
@@ -603,10 +605,11 @@ final federalData = [
     weight: Weight(115.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2470.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.278,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x68remspc,
     name:
         'Fusion MSR, 6.8 Rem SPC, 90 GR., Fusion Soft Point, 2850 fps 6.8 Rem SPC',
     dragTable: DragTableId.g1,
@@ -614,10 +617,11 @@ final federalData = [
     weight: Weight(90.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2850.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.536,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x6mmcreedmoor,
     name:
         'Gold Medal Berger, 6mm Creedmoor, 105 GR., Berger Hybrid, 2950 fps 6mm Creedmoor',
     dragTable: DragTableId.g1,
@@ -625,10 +629,11 @@ final federalData = [
     weight: Weight(105.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2950.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.568,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x6mmcreedmoor,
     name:
         'Gold Medal Berger, 6mm Creedmoor, 109 GR., Berger Hybrid, 2900 fps 6mm Creedmoor',
     dragTable: DragTableId.g1,
@@ -636,10 +641,11 @@ final federalData = [
     weight: Weight(109.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2900.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.505,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x762x51mmnato,
     name:
         'Gold Medal Sierra MatchKing, 7.62x51mm NATO, 175 GR., Sierra Matchking Boat-Tail Hollow Point, 2600 fps 7.62x51mm NATO',
     dragTable: DragTableId.g1,
@@ -647,10 +653,11 @@ final federalData = [
     weight: Weight(175.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2600.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.513,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x7mmbackcountry,
     name:
         'Barnes LRX, 7mm Backcountry, 168 GR., Barnes LRX, 3150 fps 7mm Backcountry',
     dragTable: DragTableId.g1,
@@ -658,10 +665,11 @@ final federalData = [
     weight: Weight(168.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(3150.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.426,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x7mmmauser,
     name:
         'Power-Shok Rifle, 7mm Mauser, 140 GR., Jacketed Soft Point, 2660 fps 7mm Mauser',
     dragTable: DragTableId.g1,
@@ -669,10 +677,11 @@ final federalData = [
     weight: Weight(140.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2660.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.272,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x7mmmauser,
     name:
         'Power-Shok Rifle, 7mm Mauser, 175 GR., Jacketed Soft Point, 2390 fps 7mm Mauser',
     dragTable: DragTableId.g1,
@@ -680,20 +689,22 @@ final federalData = [
     weight: Weight(175.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2390.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.689,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x7mmprc,
     name: 'ELD-X, 7MM PRC, 175 GR., ELD-X, 3000 fps 7MM PRC',
     dragTable: DragTableId.g1,
     diameter: Distance(0.284, DistanceUnit.inch),
     weight: Weight(175.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(3000.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.394,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x7mm08rem,
     name:
         'Barnes TSX, 7mm-08 Rem, 140 GR., Barnes Triple-Shock X Bullet (TSX), 2820 fps 7mm-08 Rem',
     dragTable: DragTableId.g1,
@@ -701,10 +712,11 @@ final federalData = [
     weight: Weight(140.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2820.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.354,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x8mmMauser,
     name:
         'Power-Shok Rifle, 8mm Mauser, 170 GR., Jacketed Soft Point, 2250 fps 8mm Mauser',
     dragTable: DragTableId.g1,
@@ -712,10 +724,11 @@ final federalData = [
     weight: Weight(170.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2250.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.385,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x93x74r,
     name:
         'Safari Swift A-Frame, 9.3x74R, 286 GR., Swift A-Frame, 2360 fps 9.3x74R',
     dragTable: DragTableId.g1,
@@ -723,10 +736,11 @@ final federalData = [
     weight: Weight(286.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2360.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.134,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x10mmauto,
     name:
         'Trophy Bonded Bear Claw Handgun, 10mm Auto, 180 GR., Bonded Soft Point, 1275 fps 10mm Auto',
     dragTable: DragTableId.g1,
@@ -734,10 +748,11 @@ final federalData = [
     weight: Weight(180.0, WeightUnit.grain),
     type: AmmoType.pistol,
     muzzleVelocity: Velocity(1275.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.11,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x25auto,
     name:
         'American Eagle Handgun, 25 Auto, 50 GR., Full Metal Jacket, 760 fps 25 Auto',
     dragTable: DragTableId.g1,
@@ -745,10 +760,11 @@ final federalData = [
     weight: Weight(50.0, WeightUnit.grain),
     type: AmmoType.pistol,
     muzzleVelocity: Velocity(760.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.165,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x30supercarry,
     name:
         'American Eagle Handgun, 30 Super Carry, 100 GR., Full Metal Jacket, 1250 fps 30 Super Carry',
     dragTable: DragTableId.g1,
@@ -756,10 +772,11 @@ final federalData = [
     weight: Weight(100.0, WeightUnit.grain),
     type: AmmoType.pistol,
     muzzleVelocity: Velocity(1250.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.165,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x30supercarry,
     name:
         'Champion Training, 30 Super Carry, 90 GR., Full Metal Jacket, 1300 fps 30 Super Carry',
     dragTable: DragTableId.g1,
@@ -767,10 +784,11 @@ final federalData = [
     weight: Weight(90.0, WeightUnit.grain),
     type: AmmoType.pistol,
     muzzleVelocity: Velocity(1300.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.12,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x32auto,
     name:
         'American Eagle Handgun, 32 Auto, 71 GR., Full Metal Jacket, 900 fps 32 Auto',
     dragTable: DragTableId.g1,
@@ -778,10 +796,11 @@ final federalData = [
     weight: Weight(71.0, WeightUnit.grain),
     type: AmmoType.pistol,
     muzzleVelocity: Velocity(899.9999999999999, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.144,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x32hrmagnum,
     name:
         'Personal Defense Hydra-Shok Deep, 32 H&R Magnum, 85 GR., Hydra-Shok Deep Jacketed Hollow Point, 1025 fps 32 H&R Magnum',
     dragTable: DragTableId.g1,
@@ -789,10 +808,11 @@ final federalData = [
     weight: Weight(85.0, WeightUnit.grain),
     type: AmmoType.pistol,
     muzzleVelocity: Velocity(1025.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.195,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x327federalmagnum,
     name:
         'HammerDown Handgun, 327 Federal Magnum, 127 GR., Bonded Hollow Point, 1650 fps 327 Federal Magnum',
     dragTable: DragTableId.g1,
@@ -800,10 +820,11 @@ final federalData = [
     weight: Weight(127.0, WeightUnit.grain),
     type: AmmoType.pistol,
     muzzleVelocity: Velocity(1650.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.18,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x357magnum,
     name:
         'Barnes Expander Handgun, 357 Magnum, 140 GR., Barnes Expander, 1400 fps 357 Magnum',
     dragTable: DragTableId.g1,
@@ -811,10 +832,11 @@ final federalData = [
     weight: Weight(140.0, WeightUnit.grain),
     type: AmmoType.pistol,
     muzzleVelocity: Velocity(1400.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.15,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x357sig,
     name:
         'American Eagle Handgun, 357 Sig, 125 GR., Full Metal Jacket, 1350 fps 357 Sig',
     dragTable: DragTableId.g1,
@@ -822,10 +844,11 @@ final federalData = [
     weight: Weight(125.0, WeightUnit.grain),
     type: AmmoType.pistol,
     muzzleVelocity: Velocity(1350.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.17,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x38special,
     name:
         'American Eagle Handgun, 38 Special, 130 GR., Full Metal Jacket, 890 fps 38 Special',
     dragTable: DragTableId.g1,
@@ -833,10 +856,11 @@ final federalData = [
     weight: Weight(130.0, WeightUnit.grain),
     type: AmmoType.pistol,
     muzzleVelocity: Velocity(889.9999999999999, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.15,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x38special,
     name:
         'Personal Defense Hydra-Shok Deep, 38 Special +P, 130 GR., Hydra-Shok Deep Jacketed Hollow Point, 900 fps 38 Special +P',
     dragTable: DragTableId.g1,
@@ -844,10 +868,11 @@ final federalData = [
     weight: Weight(130.0, WeightUnit.grain),
     type: AmmoType.pistol,
     muzzleVelocity: Velocity(899.9999999999999, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.12,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x38super,
     name:
         'American Eagle Handgun, 38 Super +P, 115 GR., Jacketed Hollow Point, 1130 fps 38 Super +P',
     dragTable: DragTableId.g1,
@@ -855,10 +880,11 @@ final federalData = [
     weight: Weight(115.0, WeightUnit.grain),
     type: AmmoType.pistol,
     muzzleVelocity: Velocity(1130.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.1,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x380auto,
     name:
         'American Eagle Handgun, 380 Auto, 95 GR., Full Metal Jacket, 980 fps 380 Auto',
     dragTable: DragTableId.g1,
@@ -866,10 +892,11 @@ final federalData = [
     weight: Weight(95.0, WeightUnit.grain),
     type: AmmoType.pistol,
     muzzleVelocity: Velocity(980.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.13,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x40sw,
     name:
         'American Eagle Handgun, 40 S&W, 155 GR., Full Metal Jacket, 1160 fps 40 S&W',
     dragTable: DragTableId.g1,
@@ -877,10 +904,11 @@ final federalData = [
     weight: Weight(155.0, WeightUnit.grain),
     type: AmmoType.pistol,
     muzzleVelocity: Velocity(1160.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.15,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x40sw,
     name:
         'American Eagle Handgun, 40 S&W, 165 GR., Full Metal Jacket, 1130 fps 40 S&W',
     dragTable: DragTableId.g1,
@@ -888,10 +916,11 @@ final federalData = [
     weight: Weight(165.0, WeightUnit.grain),
     type: AmmoType.pistol,
     muzzleVelocity: Velocity(1130.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.16,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x41remmagnum,
     name:
         'Barnes Expander Handgun, 41 Rem Magnum, 180 GR., Barnes Expander, 1340 fps 41 Rem Magnum',
     dragTable: DragTableId.g1,
@@ -899,10 +928,11 @@ final federalData = [
     weight: Weight(180.0, WeightUnit.grain),
     type: AmmoType.pistol,
     muzzleVelocity: Velocity(1340.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.16,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x44remmagnum,
     name:
         'Barnes Expander Handgun, 44 Rem Magnum, 225 GR., Barnes Expander, 1280 fps 44 Rem Magnum',
     dragTable: DragTableId.g1,
@@ -910,10 +940,11 @@ final federalData = [
     weight: Weight(225.0, WeightUnit.grain),
     type: AmmoType.pistol,
     muzzleVelocity: Velocity(1280.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.14,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x44special,
     name:
         'Champion Training, 44 Special, 200 GR., Semi-Wadcutter Hollow Point, 870 fps 44 Special',
     dragTable: DragTableId.g1,
@@ -921,10 +952,11 @@ final federalData = [
     weight: Weight(200.0, WeightUnit.grain),
     type: AmmoType.pistol,
     muzzleVelocity: Velocity(870.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.19,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x45auto,
     name:
         'Personal Defense HST, 45 Auto +P, 230 GR., HST Jacketed Hollow Point, 950 fps 45 Auto +P',
     dragTable: DragTableId.g1,
@@ -932,10 +964,11 @@ final federalData = [
     weight: Weight(230.0, WeightUnit.grain),
     type: AmmoType.pistol,
     muzzleVelocity: Velocity(950.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.29,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x45colt,
     name:
         'HammerDown Handgun, 45 Colt, 250 GR., Bonded Hollow Point, 1025 fps 45 Colt',
     dragTable: DragTableId.g1,
@@ -943,10 +976,11 @@ final federalData = [
     weight: Weight(250.0, WeightUnit.grain),
     type: AmmoType.pistol,
     muzzleVelocity: Velocity(1025.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.14,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x454casull,
     name:
         'Barnes Expander Handgun, 454 Casull, 250 GR., Barnes Expander, 1530 fps 454 Casull',
     dragTable: DragTableId.g1,
@@ -954,10 +988,11 @@ final federalData = [
     weight: Weight(250.0, WeightUnit.grain),
     type: AmmoType.pistol,
     muzzleVelocity: Velocity(1530.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.22,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x460sw,
     name:
         'Barnes Expander Handgun, 460 S&W, 275 GR., Barnes Expander, 1670 fps 460 S&W',
     dragTable: DragTableId.g1,
@@ -965,10 +1000,11 @@ final federalData = [
     weight: Weight(275.0, WeightUnit.grain),
     type: AmmoType.pistol,
     muzzleVelocity: Velocity(1670.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.115,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x57x28,
     name:
         'American Eagle Handgun, 5.7x28mm, 40 GR., Full Metal Jacket, 1655 fps 5.7x28mm',
     dragTable: DragTableId.g1,
@@ -976,10 +1012,11 @@ final federalData = [
     weight: Weight(40.0, WeightUnit.grain),
     type: AmmoType.pistol,
     muzzleVelocity: Velocity(1655.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.155,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x50actionexpress,
     name:
         'Fusion Handgun, 50 Action Express, 300 GR., Fusion Soft Point, 1550 fps 50 Action Express',
     dragTable: DragTableId.g1,
@@ -987,10 +1024,11 @@ final federalData = [
     weight: Weight(300.0, WeightUnit.grain),
     type: AmmoType.pistol,
     muzzleVelocity: Velocity(1550.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.14,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x500sw,
     name:
         'Barnes Expander Handgun, 500 S&W, 275 GR., Barnes Expander, 1660 fps 500 S&W',
     dragTable: DragTableId.g1,
@@ -998,10 +1036,11 @@ final federalData = [
     weight: Weight(275.0, WeightUnit.grain),
     type: AmmoType.pistol,
     muzzleVelocity: Velocity(1660.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.15,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x9mmluger,
     name:
         'Personal Defense HST, 9mm Luger +P, 124 GR., HST Jacketed Hollow Point, 1200 fps 9mm Luger +P',
     dragTable: DragTableId.g1,
@@ -1009,10 +1048,11 @@ final federalData = [
     weight: Weight(124.0, WeightUnit.grain),
     type: AmmoType.pistol,
     muzzleVelocity: Velocity(1200.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.15,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x9mmnato,
     name:
         'Military Grade, 9mm NATO, 124 GR., Full Metal Jacket, 1260 fps 9mm NATO',
     dragTable: DragTableId.g1,
@@ -1020,42 +1060,46 @@ final federalData = [
     weight: Weight(124.0, WeightUnit.grain),
     type: AmmoType.pistol,
     muzzleVelocity: Velocity(1260.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.07,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x16gauge,
     name:
         'Power-Shok Rifled Slug, 16 Gauge, 350 GR., 2-3/4 in, 1600 fps 16 Gauge',
     dragTable: DragTableId.g1,
     diameter: Distance(0.662, DistanceUnit.inch),
     weight: Weight(350.0, WeightUnit.grain),
-    type: AmmoType.shotgun,
+    type: AmmoType.shotgunSlug,
     muzzleVelocity: Velocity(1600.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.071,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x410bore,
     name:
         'Power-Shok Rifled Slug, 410 Bore, 109 GR., 2-1/2 in, 1775 fps 410 Bore',
     dragTable: DragTableId.g1,
     diameter: Distance(0.41, DistanceUnit.inch),
     weight: Weight(109.0, WeightUnit.grain),
-    type: AmmoType.shotgun,
+    type: AmmoType.shotgunSlug,
     muzzleVelocity: Velocity(1774.9999999999998, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.11,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x17hmr,
     name: 'BYOB, 17 HMR, 17 GR., Jacketed Hollow Point, 2530 fps 17 HMR',
     dragTable: DragTableId.g1,
     diameter: Distance(0.172, DistanceUnit.inch),
     weight: Weight(17.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2530.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.111,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x22wmr,
     name:
         'Champion Training Rimfire, 22 WMR, 40 GR., Full Metal Jacket, 1880 fps 22 WMR',
     dragTable: DragTableId.g1,
@@ -1063,70 +1107,33 @@ final federalData = [
     weight: Weight(40.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(1880.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.45,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x7mmremmag,
     name: 'Custom Rifle Ammo 7mm Rem Mag E13',
     dragTable: DragTableId.g1,
     diameter: Distance(0.284, DistanceUnit.inch),
     weight: Weight(150.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(3025.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
-  ),
-  AmmoData(
-    bc: 0.52,
-    name: 'Terminal Ascent Component Bullet, .308, 175 GR. .308',
-    dragTable: DragTableId.g1,
-    diameter: Distance(0.308, DistanceUnit.inch),
-    weight: Weight(175.0, WeightUnit.grain),
-    type: AmmoType.rifle,
-    muzzleVelocity: Velocity(0.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
-  ),
-  AmmoData(
-    bc: 0.608,
-    name: 'Terminal Ascent Component Bullet, .308, 200 GR. .308',
-    dragTable: DragTableId.g1,
-    diameter: Distance(0.308, DistanceUnit.inch),
-    weight: Weight(200.0, WeightUnit.grain),
-    type: AmmoType.rifle,
-    muzzleVelocity: Velocity(0.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.392,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x270wsm,
     name: 'Custom Rifle Ammo 270 WSM E7',
     dragTable: DragTableId.g1,
     diameter: Distance(0.277, DistanceUnit.inch),
     weight: Weight(130.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(3300.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
-  ),
-  AmmoData(
-    bc: 0.532,
-    name: 'Terminal Ascent Component Bullet, .264, 130 GR. .264',
-    dragTable: DragTableId.g1,
-    diameter: Distance(0.264, DistanceUnit.inch),
-    weight: Weight(130.0, WeightUnit.grain),
-    type: AmmoType.rifle,
-    muzzleVelocity: Velocity(0.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
-  ),
-  AmmoData(
-    bc: 0.493,
-    name: 'Terminal Ascent Component Bullet, .277, 136 GR. .277',
-    dragTable: DragTableId.g1,
-    diameter: Distance(0.277, DistanceUnit.inch),
-    weight: Weight(136.0, WeightUnit.grain),
-    type: AmmoType.rifle,
-    muzzleVelocity: Velocity(0.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.298,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x762x39,
     name:
         'American Eagle Rifle, 7.62x39, 124 GR., Full Metal Jacket, 2350 fps 7.62x39',
     dragTable: DragTableId.g1,
@@ -1134,10 +1141,11 @@ final federalData = [
     weight: Weight(124.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2350.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.184,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x222rem,
     name:
         'Power-Shok Rifle, 222 Rem, 50 GR., Jacketed Soft Point, 3140 fps 222 Rem',
     dragTable: DragTableId.g1,
@@ -1145,10 +1153,11 @@ final federalData = [
     weight: Weight(50.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(3140.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.587,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x338lapua,
     name:
         'Gold Medal Sierra MatchKing, 338 Lapua Mag, 250 GR., Sierra Matchking Boat-Tail Hollow Point, 2950 fps 338 Lapua Mag',
     dragTable: DragTableId.g1,
@@ -1156,10 +1165,11 @@ final federalData = [
     weight: Weight(250.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2950.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.768,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x338lapua,
     name:
         'Gold Medal Sierra MatchKing, 338 Lapua Mag, 300 GR., Sierra Matchking Boat-Tail Hollow Point, 2580 fps 338 Lapua Mag',
     dragTable: DragTableId.g1,
@@ -1167,21 +1177,23 @@ final federalData = [
     weight: Weight(300.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2580.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.099,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x10gauge,
     name:
         'Power-Shok Rifled Slug, 10 Gauge, 766 GR., 3-1/2 in, 1280 fps 10 Gauge',
     dragTable: DragTableId.g1,
     diameter: Distance(0.775, DistanceUnit.inch),
     weight: Weight(766.0, WeightUnit.grain),
-    type: AmmoType.shotgun,
+    type: AmmoType.shotgunSlug,
     muzzleVelocity: Velocity(1280.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.44,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x65x55swedish,
     name:
         'Fusion Rifle, 6.5x55 Swedish, 140 GR., Fusion Soft Point, 2530 fps 6.5x55 Swedish',
     dragTable: DragTableId.g1,
@@ -1189,10 +1201,11 @@ final federalData = [
     weight: Weight(140.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2530.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.489,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x65x55swedish,
     name:
         'Fusion Rifle, 6.5x55 Swedish, 156 GR., Fusion Soft Point, 2500 fps 6.5x55 Swedish',
     dragTable: DragTableId.g1,
@@ -1200,10 +1213,11 @@ final federalData = [
     weight: Weight(156.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2500.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.385,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x370sakomag,
     name:
         'Safari Swift A-Frame, 370 Sako Mag, 286 GR., Swift A-Frame, 2550 fps 370 Sako Mag',
     dragTable: DragTableId.g1,
@@ -1211,10 +1225,11 @@ final federalData = [
     weight: Weight(286.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2550.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.14,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x44swspl,
     name:
         'Personal Defense Punch, 44 S&W Spl, 180 GR., Punch Jacket Hollow Point, 815 fps 44 S&W Spl',
     dragTable: DragTableId.g1,
@@ -1222,10 +1237,11 @@ final federalData = [
     weight: Weight(180.0, WeightUnit.grain),
     type: AmmoType.pistol,
     muzzleVelocity: Velocity(815.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.385,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x93x62,
     name:
         'Safari Swift A-Frame, 9.3x62, 286 GR., Swift A-Frame, 2360 fps 9.3x62',
     dragTable: DragTableId.g1,
@@ -1233,10 +1249,11 @@ final federalData = [
     weight: Weight(286.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2360.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.44,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x338winmag,
     name:
         'Trophy Bonded Tip, 338 Win Mag, 200 GR., Trophy Bonded Tip, 2930 fps 338 Win Mag',
     dragTable: DragTableId.g1,
@@ -1244,10 +1261,11 @@ final federalData = [
     weight: Weight(200.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(2930.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
   AmmoData(
     bc: 0.586,
+    company: AmmoCompany.federal,
+    cartridge: AmmoCartridge.x28nosler,
     name:
         'Terminal Ascent, 28 Nosler, 155 GR., Terminal Ascent, 3200 fps 28 Nosler',
     dragTable: DragTableId.g1,
@@ -1255,16 +1273,5 @@ final federalData = [
     weight: Weight(155.0, WeightUnit.grain),
     type: AmmoType.rifle,
     muzzleVelocity: Velocity(3200.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
-  ),
-  AmmoData(
-    bc: 0.586,
-    name: 'Terminal Ascent Component Bullet, .284, 155 GR. .284',
-    dragTable: DragTableId.g1,
-    diameter: Distance(0.284, DistanceUnit.inch),
-    weight: Weight(155.0, WeightUnit.grain),
-    type: AmmoType.rifle,
-    muzzleVelocity: Velocity(0.0, VelocityUnit.fps),
-    collection: AmmoCollection.federal,
   ),
 ];
